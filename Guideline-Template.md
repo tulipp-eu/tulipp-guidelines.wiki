@@ -1,7 +1,8 @@
 Each TULIPP guideline should contain the following sections:
 
-1. Guideline advice  
-2. Category of the guideline  
+    # Guideline advice  
+    # Category of the guideline  
+
 3. Insights that led to the guideline  
 4. Recommended implementation method of the guideline along with a solid motivation for the recommendation  
 5. Instantiation of the recommended implementation method in the reference platform  
