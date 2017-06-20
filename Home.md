@@ -13,3 +13,4 @@ To add a guideline:
 2. [[Choosing a Real-time Operating System|Choosing-a-Real-time-Operating-System]]
 3. [[Do Not Turn the FPGA Device On and Off too Frequently|Do-Not-Turn-the-FPGA-Device-On-and-Off-too-Frequently]]
 4. [[Move Data Processing as Close to the Sensor as Possible|Move-Data-Processing-as-Close-to-the-Sensor-as-Possible]]
+5. [[Should I Use a FPGA or an ASIC?|Should-I-Use-a-FPGA-or-an-ASIC?]]
