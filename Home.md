@@ -15,4 +15,3 @@ To add a guideline:
 4. [[Move Data Processing as Close to the Sensor as Possible|Move-Data-Processing-as-Close-to-the-Sensor-as-Possible]]
 5. [[Should I Use a FPGA or an ASIC?|Should-I-Use-a-FPGA-or-an-ASIC?]]
 6. [[Reordering Loops can Reduce Bandwidth Requirements|Reordering-Loops-can-Reduce-Bandwidth-Requirements]]
-7. [[Good Title | Good-Title]]
