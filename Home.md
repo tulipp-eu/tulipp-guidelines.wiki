@@ -10,3 +10,4 @@ To add a guideline:
 # Complete List of Guidelines
 
 1. [[Adjust Your Algorithm to the Underlying Architecture|Adjust-Your-Algorithm-to-the-Underlying-Architecture]]
+2  [[Choosing a Real-time Operating System|Choosing-a-Real-time-Operating-System]]
