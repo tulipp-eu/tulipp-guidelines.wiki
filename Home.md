@@ -1,6 +1,6 @@
 The purpose of this wiki it to collect guidelines generated during the TULIPP project. We expect that each partner will add on average one guideline per week between the first integration week and end of September 2017. The objective is to reach 100 guidelines by the end of September 2017.
 
-# Guideline Procedure
+# Procedure for Adding a New Guideline
 
 To add a guideline:
 1. Copy the [[guideline template|Guideline-Template]] into a new page
