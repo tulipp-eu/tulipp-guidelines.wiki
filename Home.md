@@ -2,7 +2,7 @@ The purpose of this wiki it to collect guidelines generated during the TULIPP pr
 
 **The objective is to reach 100 guidelines by the end of September 2017.**
 
-# What is a guideline
+# What is a Guideline?
 
 A guideline is some insight that occurred while working on the project. It can be a result of:
 * running experiments
