@@ -3,7 +3,7 @@ The purpose of this wiki it to collect guidelines generated during the TULIPP pr
 # Guideline Procedure
 
 To add a guideline:
-1. Copy the [guideline template|] into a new page
+1. Copy the [guideline template|Guideline-Template] into a new page
 2. Fill in the sections specified in the guideline template
 3. Add a link to the guideline in the list below 
 
