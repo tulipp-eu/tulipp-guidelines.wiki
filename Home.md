@@ -1,1 +1,12 @@
-Welcome to the tulipp-guidelines wiki!
+The purpose of this wiki it to collect guidelines generated during the TULIPP project. We expect that each partner will add on average one guideline per week between the first integration week and end of September 2017.
+
+# Guideline Procedure
+
+To add a guideline:
+1. Copy the [[guideline template|Guideline-Template]] into a new page
+2. Fill in the sections specified in the guideline template
+3. Add a link to the guideline in the list below 
+
+# Complete List of Guidelines
+
+1. Nada
