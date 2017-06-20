@@ -2,11 +2,13 @@ The purpose of this wiki it to collect guidelines generated during the TULIPP pr
 
 **The objective is to reach 100 guidelines by the end of September 2017.**
 
-Each step of the should produce a guideline:
-* From our experiments
-* From our expertise
-* From other documents
-* When we teach something to "a student"
+# What is a guideline
+
+A guideline is some insight that occurred while working on the project. It can be a result of:
+* running experiments
+* our expertise
+* reading other documents
+* teaching something to "a student"
 
 # Procedure for Adding a New Guideline
 
