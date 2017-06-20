@@ -8,7 +8,10 @@ Algorithmic design, hardware choice, code optimization.
 
 # Insights that led to the guideline
 
-Initially the algorithm for semi-global-matching (SGM) optimization [2], which is used for the stereo processing in the UAV use-case, was designed for random access of the image data. As depicted in Figure 1 the algorithm optimizes the result for each pixel along numerous concentric paths. This requires multiple, unordered access to image data and is thus not straight away suitable for the streaming processing of FPGAs.
+Initially the algorithm for semi-global-matching (SGM) optimization [1], which is used for the stereo processing in the UAV use-case, was designed for random access of the image data. As depicted in Figure 1 the algorithm optimizes the result for each pixel along numerous concentric paths. This requires multiple, unordered access to image data and is thus not straight away suitable for the streaming processing of FPGAs.
+
+**References**
+1. H. Hirschmueller, Accurate and efficient stereo processing by semi-global matching and mutual information, in IEEE Computer Society Conference on Computer Vision and Pattern Recognition (CVPR), 2005. 
 
 # Recommended implementation method of the guideline along with a solid motivation for the recommendation
 
