@@ -25,6 +25,8 @@ A literature survey on adaptations of the SGM algorithm to different architectur
 3. FPGAs have limited (fast) memory compared to CPU and GPGPU. Take care of memory consumption! 
 4. Power consumption of FPGAs depend on used frame rate and clock frequency. This allows meeting specific requirements, e.g. less power consumption with reduced temporal resolution, without changing the algorithm.
 
+![8 path aggegation vs. 4 path aggregation](https://github.com/tulipp-eu/tulipp-guidelines/wiki/images/sgm-path-aggregation.png)
+
 **GPU**
 1. GPU allows computing the SGM algorithm massively parallelized without larger changes to the algorithm.
 2. Earlier papers used OpenGL. This seems to be not an efficient option anymore, since CUDA was release in 2007. 
