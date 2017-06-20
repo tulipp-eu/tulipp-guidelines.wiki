@@ -9,4 +9,4 @@ To add a guideline:
 
 # Complete List of Guidelines
 
-1. [[Adjust-Your-Algorithm-to-the-Underlying-Architecture]]
+1. [[Adjust Your Algorithm to the Underlying Architecture|Adjust-Your-Algorithm-to-the-Underlying-Architecture]]
