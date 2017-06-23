@@ -16,12 +16,17 @@ The different functions are designed to be streaming capable using the DATFLOW p
 void func0(int *input, int *output) {
 
 static int buffer[PIXELS];
+
 #pragma HLS STREAM variable = buffer depth = 512
 
 #pragma HLS DATAFLOW
+
 func1 (input, buffer);
+
 func2(buffer, output);
+
 }
+
 }
 
 # Instantiation of the recommended implementation method in the reference platform  
