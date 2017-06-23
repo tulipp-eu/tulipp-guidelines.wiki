@@ -15,7 +15,7 @@ stages of the tool learning process, sometimes productivity can be
 enhanced by switching partially or fully to command line tools and
 scripting languages.  Most development tools, such as Xilinx SDSoC,
 can be completely controlled from the command line and scripted with
-TCL.
+TCL.  Time should be spent to learn these capabilities. 
 
 Examples of operations suited for scripts:
 
