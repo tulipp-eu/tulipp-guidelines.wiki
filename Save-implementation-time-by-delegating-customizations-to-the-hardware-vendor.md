@@ -14,7 +14,7 @@ Even the best hardware designers require several design-test iterations before t
 Novice designers presumably will take longer.
 
 The root problem here is overlooking the possibility to use the hardware vendor to make customizations.
-Vendors are often perceived as unwilling and too expensive to approach for customizations. Experience says the opposite is true. Vendors do make custom changes, often at an affordable price point if they can reuse existing designs.
+Vendors are often perceived as unwilling and too expensive for customizations. Experience says the opposite is true. Vendors do make custom changes, often at an affordable price point if they can reuse existing designs.
   
 # Recommended implementation method of the guideline along with a solid motivation for the recommendation  
 
