@@ -31,3 +31,4 @@ To add a guideline:
 10. [[Automating the Toolchain]]
 11. [[Timestamp ADC samples promptly]]
 12. [[Save implementation time by delegating customizations to the hardware vendor]]
+13. [[Selecting PSU to supply the chosen hardware]]
