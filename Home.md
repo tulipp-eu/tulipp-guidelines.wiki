@@ -15,7 +15,7 @@ A guideline is some insight that occurred while working on the project. It can b
 To add a guideline:
 1. Copy the [[guideline template|Guideline-Template]] into a new page
 2. Fill in the sections specified in the guideline template
-3. Add a link to the guideline in the list below 
+3. Add a link to the guideline in the list below
 
 # Complete List of Guidelines
 
@@ -33,4 +33,5 @@ To add a guideline:
 12. [[Save implementation time by delegating customizations to the hardware vendor]]
 13. [[Selecting PSU to supply the chosen hardware]]
 14. [[Manage to accelerate streaming capable functions in a single accelerators]]
-15. [Integrating your image processing HDL code with the platform](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Integrating-your-image-processing-HDL-code-with-the-platform)
+15. [[Integrating your image processing HDL code with the platform]]
+16. [[use hil testing rather than wait for a final hardware]]
