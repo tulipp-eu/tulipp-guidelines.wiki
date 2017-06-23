@@ -4,7 +4,7 @@ Save implementation time by delegating customizations to the hardware vendor
  
 # Category of the guideline  
 
-Component selection, embedded design
+Component selection, embedded hardware design
 
 # Insights that led to the guideline 
 
