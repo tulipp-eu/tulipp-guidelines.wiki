@@ -29,3 +29,4 @@ To add a guideline:
 8. [[Optimize nested loops with early exit by measuring the number of unconditional iterations]]
 9. [[Source Code Organization]]
 10. [[Automating the Toolchain]]
+11. [[Timestamp ADC samples promptly]]
