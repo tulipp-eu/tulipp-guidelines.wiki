@@ -32,3 +32,4 @@ To add a guideline:
 11. [[Timestamp ADC samples promptly]]
 12. [[Save implementation time by delegating customizations to the hardware vendor]]
 13. [[Selecting PSU to supply the chosen hardware]]
+14. [[Manage to accelerate streaming capable functions in a single accelerators]]
