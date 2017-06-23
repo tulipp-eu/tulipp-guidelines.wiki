@@ -27,3 +27,5 @@ To add a guideline:
 6. [[Reordering Loops can Reduce Bandwidth Requirements|Reordering-Loops-can-Reduce-Bandwidth-Requirements]]
 7. [[Upgrading to newer parts/FPGA architectures]]
 8. [[Optimize nested loops with early exit by measuring the number of unconditional iterations]]
+9. [[Source Code Organization]]
+10. [[Automating the Toolchain]]
