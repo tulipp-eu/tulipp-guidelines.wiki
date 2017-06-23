@@ -18,7 +18,7 @@ Vendors are often perceived as unwilling and too expensive for customizations. E
   
 # Recommended implementation method of the guideline along with a solid motivation for the recommendation  
 
-If a hardware does not have required features, talk to your vendor before starting to implement the missing features on your own. If the vendor's terms for customization are reasonable, delegate implementation of the missing features.
+If a hardware does not have required features, talk to your vendor before starting to implement the missing features on your own. If the vendor's terms for customization are reasonable, delegate implementation of the missing features to the vendor. 
 
 # Instantiation of the recommended implementation method in the reference platform  
 
