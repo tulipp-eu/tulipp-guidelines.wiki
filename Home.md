@@ -34,5 +34,5 @@ To add a guideline:
 13. [[Selecting PSU to supply the chosen hardware]]
 14. [[Manage to accelerate streaming capable functions in a single accelerators]]
 15. [[Integrating your image processing HDL code with the platform]]
-16. [[use hil testing rather than wait for a final hardware]]
+16. [[Use hil testing rather than wait for a final hardware]]
 17. [[How to get EMC2 Board communicate with an UAV]]
