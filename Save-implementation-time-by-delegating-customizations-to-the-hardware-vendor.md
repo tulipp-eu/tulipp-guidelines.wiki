@@ -24,17 +24,17 @@ We delegated modification X to the hardware component Y in the TULIPP reference 
 
 Set 1:
 
-X = Precision shunt resistors on PL and PL power lines
-Y = UltraScale+ MPSoC SoM
-Z = TULIPP-PI1
-V = Trenz Electronics
+- X = Precision shunt resistors on PL and PL power lines
+- Y = UltraScale+ MPSoC SoM
+- Z = TULIPP-PI1
+- V = Trenz Electronics
 
 Set 2:
 
-X = 1Msps ADC modules for sampling current drawn by PS and PL
-Y = UltraScale+ MPSoC SoM
-Z = TULIPP-PI1
-V = Trenz Electronics
+- X = 1Msps ADC modules for sampling current drawn by PS and PL
+- Y = UltraScale+ MPSoC SoM
+- Z = TULIPP-PI1
+- V = Trenz Electronics
  
  
 # Evaluation of the guideline in reference applications
