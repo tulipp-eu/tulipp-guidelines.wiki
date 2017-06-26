@@ -24,7 +24,7 @@ We delegated modification X to the hardware component Y in the TULIPP reference 
 
 Set 1:
 
-- X = Precision shunt resistors on PL and PL power lines
+- X = Precision shunt resistors on PS and PL power lines
 - Y = UltraScale+ MPSoC SoM
 - Z = TULIPP-PI1
 - V = Trenz Electronics
