@@ -12,7 +12,7 @@ Designers can decide to implement missing hardware features on their own.
 However, custom hardware implementation is a surprisingly difficult and time consuming process since it requires careful component selection, future-proof interfacing, and extensive testing.
 
 The root problem here is overlooking the possibility to use the hardware vendor to make customizations.
-Vendors are often perceived as too expensive to approach for customizations. Experience says the opposite is true. Vendors do make custom changes, often at an affordable price point if they can reuse existing designs. At the least, vendors can confirm if the required customization is a good idea at all and suggest alternatives.
+Vendors are often perceived as too expensive to approach for customizations. Experience says the opposite is true. Vendors do make custom changes, often at an affordable price point if they can reuse existing designs. At least, vendors can confirm if the required customization is a good idea at all and suggest alternatives.
   
 # Recommended implementation method of the guideline along with a solid motivation for the recommendation  
 
