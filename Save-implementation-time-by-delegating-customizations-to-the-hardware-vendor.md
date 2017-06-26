@@ -8,13 +8,11 @@ Component selection, embedded hardware design
 
 # Insights that led to the guideline 
 
-Novice designers decide to implement missing hardware features on their own.
-However, custom hardware implementation is a difficult process that requires extensive testing and careful interfacing.
-Even the best hardware designers require several design-test iterations before they sign-off.
-Novice designers presumably will take longer.
+Designers can decide to implement missing hardware features on their own.
+However, custom hardware implementation is a surprisingly difficult and time consuming process since it requires careful component selection, future-proof interfacing, and extensive testing.
 
 The root problem here is overlooking the possibility to use the hardware vendor to make customizations.
-Vendors are often perceived as unwilling and too expensive for customizations. Experience says the opposite is true. Vendors do make custom changes, often at an affordable price point if they can reuse existing designs.
+Vendors are often perceived as too expensive to approach for customizations. Experience says the opposite is true. Vendors do make custom changes, often at an affordable price point if they can reuse existing designs. At the least, vendors can confirm if the required customization is a good idea at all and suggest alternatives.
   
 # Recommended implementation method of the guideline along with a solid motivation for the recommendation  
 
@@ -23,6 +21,21 @@ If a hardware does not have required features, talk to your vendor before starti
 # Instantiation of the recommended implementation method in the reference platform  
 
 We delegated modification X to the hardware component Y in the TULIPP reference platform Z to vendor V.
+
+Set 1:
+
+X = Precision shunt resistors on PL and PL power lines
+Y = UltraScale+ MPSoC SoM
+Z = TULIPP-PI1
+V = Trenz Electronics
+
+Set 2:
+
+X = 1Msps ADC modules for sampling current drawn by PS and PL
+Y = UltraScale+ MPSoC SoM
+Z = TULIPP-PI1
+V = Trenz Electronics
+ 
  
 # Evaluation of the guideline in reference applications
 
