@@ -1,0 +1,25 @@
+# Guideline advice 
+
+Isolate functionality to power domains to reduce power consumption
+ 
+# Category of the guideline  
+
+Power measurement, power optimization
+
+# Insights that led to the guideline  
+
+Zynq UltraScale+ MPSoC has three power domains -- full-power, low-power, and PL domains. Each domain has components that can be clock-gated. Not using entire power domains saves more power than using all domains with optimized clock-gating.
+
+Reference: https://www.xilinx.com/support/documentation/white_papers/wp482-zu-pwr-perf.pdf
+
+# Recommended implementation method of the guideline along with a solid motivation for the recommendation
+
+Constrain applications to work with low-power domains.
+  
+# Instantiation of the recommended implementation method in the reference platform  
+
+TULIPP project applications X, Y and Z avoid the full-power domain entirely, and use low-power and PL domains.
+
+# Evaluation of the guideline in reference applications
+
+TODO.
