@@ -1,6 +1,6 @@
 # Guideline advice  
 
-Use a constant voltage reference device for the ADC instead of the positive supply voltage (VDD)
+Use a constant voltage reference device for the ADC instead of the internal reference based on positive supply voltage (VDD)
  
 # Category of the guideline  
 
