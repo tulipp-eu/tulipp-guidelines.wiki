@@ -1,6 +1,6 @@
 # Guideline advice
 
-To keep the possibilities for SW/HW partitioning as open as possible,
+To keep the possibilities for HW/SW partitioning as open as possible,
 compute intensive functions should be written with HLS in mind.
 Optimizations for execution on a CPU or an FPGA should come towards
 the end of the application development process, after the HW/SW
