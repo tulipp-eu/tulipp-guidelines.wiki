@@ -40,3 +40,4 @@ To add a guideline:
 19. [[Isolate designs to low-power domains to reduce power consumption]]
 20. [[Beware the parameters of external data/clocking when testing or debugging]]
 21. [[Make sure to access streamed data from within accelerated function]]
+22. [[Writing for HW]]

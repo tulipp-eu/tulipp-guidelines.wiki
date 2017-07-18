@@ -1,0 +1,65 @@
+# Guideline advice
+
+To keep the possibilities for SW/HW partitioning as open as possible,
+compute intensive functions should be written with HLS in mind.
+Optimizations for execution on a CPU or an FPGA should come towards
+the end of the application development process, after the HW/SW
+partition has been fixed.
+
+# Category of the guideline  
+
+Toolchain
+
+# Insights that led to the guideline  
+
+Work on an automatic design space exploration tool has shown that it
+is non-trivial to convert a typical C function to a form suitable for
+HLS.  Manual work is typically needed, sometimes resulting in large
+rewrites.
+
+# Recommended implementation method of the guideline along with a solid motivation for the recommendation  
+
+High level synthesis makes it possible to write HW modules to be
+executed on an FPGA using normal C code.  This is useful for SW
+programmers without HDL experience which then can produce FPGA modules
+without learning a new language.  It is also useful for experineced
+FPGA developers when full control over the resulting module is not
+needed or wanted.
+
+The programmer can not, however, write code without considering the
+limitations of the HLS tool.  In the early phases of application
+development, the final HW/SW partitioning of the application is
+likely still unknown.  By keeping HLS in mind, less work will be
+required when C functions are later chosen for HW implementation. 
+
+The following guidelines increases the possibility that your code will
+be HLS compatible:
+
+1. Organize your code such that the compute intensive parts are
+self-contained kernels.  Keep system and library calls elsewhere.
+
+2. HLS requires that C constructs are of a fixed or bounded size.
+Either use only fixed or bounded sizes in the compute kernels, or
+write the code such that it is easy to later fulfill this requirement.
+
+3. Inside the compute kernels, memory allocation should be avoided and
+stack allocated variables should be preferred.  When more memory is
+needed than can be safely allocated on the stack, #ifdef can be used
+to select between implementations using malloc and stack variables. 
+
+4. Avoid pointer casting, and if needed use only pointer casting
+between native C types
+
+5. When using pointer arrays, make sure the pointers point to a scalar
+or array of scalars.  Avoid pointer arrays pointing to additional
+pointers. 
+
+6. Do not make the compute kernels recursive
+
+For further information on writing HLS compatible code, see Xilinx
+User Guide UG902. 
+
+# Instantiation of the recommended implementation method in the reference platform  
+
+# Evaluation of the guideline in reference applications
+
