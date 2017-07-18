@@ -22,7 +22,7 @@ rewrites.
 High level synthesis makes it possible to write HW modules to be
 executed on an FPGA using normal C code.  This is useful for SW
 programmers without HDL experience which then can produce FPGA modules
-without learning a new language.  It is also useful for experineced
+without learning a new language.  It is also useful for experienced
 FPGA developers when full control over the resulting module is not
 needed or wanted.
 
