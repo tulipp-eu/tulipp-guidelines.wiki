@@ -23,7 +23,7 @@ To add a guideline:
 2. [[Choosing a Real-time Operating System|Choosing-a-Real-time-Operating-System]]
 3. [[Do Not Turn the FPGA Device On and Off too Frequently|Do-Not-Turn-the-FPGA-Device-On-and-Off-too-Frequently]]
 4. [[Move Data Processing as Close to the Sensor as Possible|Move-Data-Processing-as-Close-to-the-Sensor-as-Possible]]
-5. [[Should I Use a FPGA or an ASIC?|Should-I-Use-a-FPGA-or-an-ASIC?]]
+5. [[Should I Use a FPGA or an ASIC?|Should-I-Use-a-FPGA-or-an-ASIC]]
 6. [[Reordering Loops can Reduce Bandwidth Requirements|Reordering-Loops-can-Reduce-Bandwidth-Requirements]]
 7. [[Upgrading to newer parts/FPGA architectures]]
 8. [[Optimize nested loops with early exit by measuring the number of unconditional iterations]]
