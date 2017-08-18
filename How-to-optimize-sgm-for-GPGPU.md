@@ -14,7 +14,7 @@ Furthermore, each aggregation path only uses a locally constrained subset of dat
 Implement separate kernels for each path direction of the aggregation and instantiate each kernel with the number of paths which are to run for the given path direction.
 
 # Instantiation of the recommended implementation method in the reference platform  
-TBD
+Instantiation as part of GPGPU implementation of the UAV-Use-Case.
 
 # Evaluation of the guideline in reference applications
 TBD
