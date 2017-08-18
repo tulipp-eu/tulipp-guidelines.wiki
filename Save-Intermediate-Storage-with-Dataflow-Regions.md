@@ -1,0 +1,35 @@
+# Guideline advice  
+
+When writing HW modules using Xilinx HLS, a streaming architecture is
+often the most efficient choice.
+
+To avoid large intermediate buffers between sub-modules (which can
+easily require more than can fit in the FPGA), use the DATAFLOW
+pragma.  Performance will most likely also improve. 
+
+# Category of the guideline  
+
+HLS
+
+# Insights that led to the guideline  
+
+Experimentation with Xilinx HLS examples. 
+
+# Recommended implementation method of the guideline along with a solid motivation for the recommendation  
+
+Even though HLS gives the impression that any C code should work well,
+it is crucial for performance that the designer thinks HW architecture
+when designing.
+
+One limitation of the FPGA compared to a CPU is available memory.
+On-chip memory is usually very limited.  When designing a HW module
+where one sub-module is calculating a large intermediate result
+(e.g. a large image), and another sub-module continues on this
+intermediate result, a dataflow architecture (with the DATAFLOW
+pragma) will enable the sub-modules to run in parallel and reduce the
+necessary intermediate storage to only a one-element FIFO
+(e.g. holding a single pixel).
+
+# Instantiation of the recommended implementation method in the reference platform  
+
+# Evaluation of the guideline in reference applications
