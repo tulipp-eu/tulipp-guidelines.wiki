@@ -6,11 +6,12 @@ In order to efficiently map the path aggregation of the semi-global-matching (SG
 code optimization, SGM, GPGPU
 
 # Insights that led to the guideline  
-Implementing the algorithm for GPGPU requires a paradigm shift with respect to the path aggregation of the SGM optimization. A recursive path traversal starting from each pixel for which the disparity is to be estimated is very inefficient for massively parallel architectures, as the image data is not accessed in a contiguous manner, making hardware optimizations very difficult.
+Implementing the algorithm for GPGPU requires a paradigm shift with respect to the path aggregation of the SGM optimization. A recursive path traversal starting from each pixel, for which the disparity is to be estimated, is very inefficient for massively parallel architectures. This is due to the fact that the image data is not accessed in a contiguous manner, making hardware optimizations very difficult. A redesign of the algorithm is required, [[removing the recursion in the path traversal|Remove-recursion-when-aiming-to-parallelize-code]].
 
+Furthermore, each aggregation path only uses a locally constrained subset of data, i.e. the aggregated cost on the path itself. Hence, each aggregation path can run in parallel on different processing units
 
 # Recommended implementation method of the guideline along with a solid motivation for the recommendation  
-TBD
+Implement separate kernels for each path direction of the aggregation and instantiate each kernel with the number of paths which are to run for the given path direction.
 
 # Instantiation of the recommended implementation method in the reference platform  
 TBD
