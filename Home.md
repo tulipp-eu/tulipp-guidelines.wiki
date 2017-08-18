@@ -45,3 +45,4 @@ To add a guideline:
 24. [[How to optimize sgm for GPGPU|How-to-optimize-sgm-for-GPGPU]]
 25. [[Save Intermediate Storage with Dataflow Regions]]
 26. [[When to use conditional branching]]
+27. [[Do not use floating point computation on FPGA]]
