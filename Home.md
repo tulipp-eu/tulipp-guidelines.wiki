@@ -44,3 +44,4 @@ To add a guideline:
 23. [[Remove recursion when aiming to parallelize code|Remove-recursion-when-aiming-to-parallelize-code]]
 24. [[How to optimize sgm for GPGPU|How-to-optimize-sgm-for-GPGPU]]
 25. [[Save Intermediate Storage with Dataflow Regions]]
+26. [[When to use conditional branching]]
