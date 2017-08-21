@@ -46,3 +46,4 @@ To add a guideline:
 25. [[Save Intermediate Storage with Dataflow Regions]]
 26. [[When to use conditional branching]]
 27. [[Do not use floating point computation on FPGA]]
+28. [[Avoid LibTIFF library and use raw image format]]
