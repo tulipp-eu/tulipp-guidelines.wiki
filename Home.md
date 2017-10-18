@@ -47,3 +47,4 @@ To add a guideline:
 26. [[When to use conditional branching]]
 27. [[Do not use floating point computation on FPGA]]
 28. [[Avoid LibTIFF library and use raw image format]]
+29. [[Use EMVA1288 to compare cameras]]
