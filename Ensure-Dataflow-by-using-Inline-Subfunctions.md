@@ -8,7 +8,7 @@ Code Optimization
 
 # Insights that led to the guideline  
 
-When trying to export code into subfunctions, the dataflow can be interrupted. Streaming the data in every function often comes with additional work.  Inline-Subfunctions propose a simple alternative to reduce the complexity of the code, making it more comprehensible while also ensuring dataflow.
+When trying to export code into subfunctions, the dataflow can be interrupted. Streaming the data in every function often comes with additional work.  Inline-Subfunctions propose a simple alternative for reducing the complexity of the code, making it more comprehensible while also ensuring dataflow.
 
 # Recommended implementation method of the guideline along with a solid motivation for the recommendation  
 
@@ -18,7 +18,7 @@ If streaming data to a subfunction appears to be too complex, try using:
 This removes the function as a separate entity in the hierarchy. After inlining, the function is dissolved into the calling function and no longer appears as a separate level of hierarchy in the RTL. In some cases, inlining a function allows operations within the function to be shared and optimized more effectively with surrounding operations.
 
 _**However:**_
-An inlined function cannot be shared. This can increase area required for implementing the RTL.
+An inlined function cannot be shared. This can increase area required for implementing the RTL. The function also does not show up in the hierarchy of the HLS report.
 
 For more information about inlining subfunctions see [SDx Pragma Reference Guide](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2017_2/ug1253-sdx-pragma-reference.pdf).
 
