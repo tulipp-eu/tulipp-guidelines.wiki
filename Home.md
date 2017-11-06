@@ -48,4 +48,4 @@ To add a guideline:
 29. [[Use EMVA1288 to compare cameras]]
 30. [[Low latency image processing over TCP IP data stream]]
 31. [[Major challengers to integrating hard real time image processing using neural networks in MPSoCs]]
-
+32. [[Ensure Dataflow by using Inline Subfunctions]]
