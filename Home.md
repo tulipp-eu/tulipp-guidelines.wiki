@@ -49,3 +49,4 @@ To add a guideline:
 30. [[Low latency image processing over TCP IP data stream]]
 31. [[Major challengers to integrating hard real time image processing using neural networks in MPSoCs]]
 32. [[Ensure Dataflow by using Inline Subfunctions]]
+33. [Data logging using SD Card](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Data-Logging-using-SD-Card)
