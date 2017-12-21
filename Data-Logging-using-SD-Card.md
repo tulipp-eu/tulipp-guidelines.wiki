@@ -70,7 +70,7 @@ if (result != 0) {
 # Instantiation of the recommended implementation method in the reference platform  
 
 # Evaluation of the guideline in reference applications
-The guideline was used to save two images, each of the size 1024*768*2 Byte, which equals 3 Mb. The storing process took around ~500ms, running on the ZYNQ UltraScale+.
+The guideline was used to save two images, each of the size 1024x768x2 Bytes, which equals 3 Mb. The storing process took around ~500ms, running on the ZYNQ UltraScale+.
 
 
 
