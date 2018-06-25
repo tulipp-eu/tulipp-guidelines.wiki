@@ -1,7 +1,7 @@
 # Guideline advice  
-When using streamed data as in/output to a hardware accelerated function, it is important to perform a read/write operation in each loop operation. No conditional access to the streamed data.
+When using streamed data as in/output to a hardware accelerated function, it is important to perform a read/write operation in each loop operation. No conditional access to the streamed data is allowed.
 
-# Category of the guideline 
+# Category of the guideline
 code optimization, FPGA design, HLS
 
 # Insights that led to the guideline  
@@ -41,7 +41,7 @@ func(unsigned char* in_left, unsigned char* in_right, unsigned char* out)
     for(x = 0; x < IMG_WIDTH; x++)
     {
        unsigned char px_l, px_r, px_out;
-       
+
        // correct access
        px_l = in_left[y * IMG_WIDTH + x];
        px_r = in_right[y * IMG_WIDTH + x];
