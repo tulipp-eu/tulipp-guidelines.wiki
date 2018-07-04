@@ -15,6 +15,12 @@ To add a guideline:
 2. Fill in the sections specified in the guideline template
 3. Add a link to the guideline in the list below
 
+# Procedure for Reviewing a Guideline
+1. Copy the [[guideline review template|Guideline-Review-Template]] into a new page
+2. Fill in the sections specified in the review template
+3. Add a link to the review at the bottom of the page of the guideline that you reviewed
+4. Notify the person responsible for the guideline that the review is available
+
 # Complete List of Guidelines
 
 1. [[Adjust Your Algorithm to the Underlying Architecture|Adjust-Your-Algorithm-to-the-Underlying-Architecture]]
