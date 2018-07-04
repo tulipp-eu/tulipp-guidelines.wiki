@@ -16,6 +16,8 @@ To add a guideline:
 3. Add a link to the guideline in the list below
 
 # Procedure for Reviewing a Guideline
+
+To review a guideline:
 1. Copy the [[guideline review template|Guideline-Review-Template]] into a new page
 2. Fill in the sections specified in the review template
 3. Add a link to the review at the bottom of the page of the guideline that you reviewed
