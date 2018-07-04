@@ -1,15 +1,31 @@
+## Markdown Template
+
 Copy the following markdown code into a new page to start a new guideline.
 
+    ## Guideline Information 
+    | Item | Value | 
+    | --- | --- | 
+    | Guideline Responsible (Name, Affiliation) | |
+    | Guideline Reviewer (Name, Affiliation) |  |
+    | Guideline Audience (Category) |  |
+    | Guideline Expertise (Category) |  |
     ## Guideline advice  
-    ## Category of the guideline  
     ## Insights that led to the guideline  
     ## Recommended implementation method of the guideline along with a solid motivation for the recommendation  
     ## Instantiation of the recommended implementation method in the reference platform  
     ## Evaluation of the guideline in reference applications
 
-The page should look like this:
-> ## Guideline advice  
-> ## Category of the guideline  
+## Guideline Example
+
+The page should look like this (Categories are defined in the [[guideline review template|Guideline-Review-Template]]):
+> ## Guideline Information 
+> | Item | Value |
+> | --- | --- | 
+> | Guideline Responsible (Name, Affiliation) | Magnus Jahre, NTNU |
+> | Guideline Reviewer (Name, Affiliation) | Philippe Millet, Thales |
+> | Guideline Audience (One or more categories) | HW designers; OS designers |
+> | Guideline Expertise (One or more categories) | Application Developers |
+> ## Guideline advice
 > ## Insights that led to the guideline  
 > ## Recommended implementation method of the guideline along with a solid motivation for the recommendation  
 > ## Instantiation of the recommended implementation method in the reference platform  
