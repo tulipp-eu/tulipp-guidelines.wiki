@@ -6,8 +6,10 @@
 
 | Item | Outcome |
 | --- | --- | 
-| Guideline complies with template | Yes/No |
+| Guideline complies with [[guideline template|Guideline-Template]] | Yes/No |
 | Name of guideline responsible with affiliation is clearly stated | Yes/No |
+
+> Select Yes or No in the table above.
 
 ## Is the audience of the guideline correctly specified?
 
