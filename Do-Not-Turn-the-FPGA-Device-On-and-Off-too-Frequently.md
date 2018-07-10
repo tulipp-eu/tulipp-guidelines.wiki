@@ -6,6 +6,15 @@ Turning FPGA devices off to save active power may turn out to be counter-product
 
 Low-power FPGA design, power measurement
 
+# Audience of the guideline
+System architect
+
+# Author and guideline responsible
+Magnus Jahre (NTNU)
+
+# Guideline reviewers
+Timoteo García Bertoa (SUN)
+
 # Insights that led to the guideline
 
 It is traditional wisdom to turn off unused GPUs and CPUs to save power. However, this wisdom does not transfer to FPGA designs since they have to be reconfigured when powered on. Reconfiguration consumes extra power.
