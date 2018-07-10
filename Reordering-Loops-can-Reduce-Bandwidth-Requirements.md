@@ -10,9 +10,18 @@ For CPU implementations, this means to maximize the utilization of the memory ca
 
 Code optimization
 
+# Audience of the guideline
+Toolchain designers, Application developers
+
+# Author and guideline responsible
+Magnus Peterson (SYN)
+
+# Guideline reviewers
+Ariel Podlubne (TUD)
+
 # Insights that led to the guideline  
 
-There is a large difference in memroy bandwidth and latency for internal  FPGA/cache memory compared to external accesses, so the more the cache/internal FPGA memory can be used, the better.
+There is a large difference in memory bandwidth and latency for internal  FPGA/cache memory compared to external accesses, so the more the cache/internal FPGA memory can be used, the better.
 
 # Recommended implementation method of the guideline along with a solid motivation for the recommendation
 
