@@ -10,6 +10,15 @@ This is a route to take if your aim to develop a system for eventual volume prod
 
 Critical components selection, i.e. the central processor unit (CPU)
 
+# Audience of the guideline
+HW designers, System architect
+
+# Author and guideline responsible
+Flemming Christensen (SUN)
+
+# Guideline reviewers
+Magnus Jahre (NTNU)
+
 # Insights that led to the guideline
 
 If you have chosen an FPGA (Zynq SoC) like the TULIPP Starter Kit, you should check what IP cores are available and take them into account in your toolchain and development environment.
