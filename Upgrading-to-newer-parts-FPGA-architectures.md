@@ -1,9 +1,21 @@
 # Guideline advice  
 Upgrading the system, replacing the FPGA for another one  that belongs to another family, or a newer part, may reflect minor changes that can damage the hardware in case the user doesn't take the appropriate care.  
+
 # Category of the guideline  
 hardware, upgrade, fpga architecture
+
+# Audience of the guideline
+HW designers
+
+# Author and guideline responsible
+Timoteo García Bertoa (SUN)
+
+# Guideline reviewers
+Igor Tchouchenkov (FHG)
+
 # Insights that led to the guideline 
 Hardware upgrades can cause incompatibilities in software due to configuration files, which are recognizable and therefore easy to fix, but sometimes can lead into damaging the hardware. From 7 series to Ultrascale, the distribution of the logic varies, making some types of logic interface using different IO standards, requiring different range of voltage. Likewise, even from one FPGA part to another, sharing the same pinout, FPGA banks might be different, and accept different ranges of voltage. This can make the user think its applying the correct voltage when in reality is killing the device.
+
 # Recommended implementation method of the guideline along with a solid motivation for the recommendation  
 The user should always take in consideration the different approaches a new family of FPGAs or a new part have when interfacing I/O. Software can detect incompatibilities when trying to write a bitstream for a different part, assuming the same pinout, recognizing different I/O standards or incompatible FPGA banks, but not always. The physical configuration in hardware through jumpers, etc, is as important as the appropiate changes in sofware to adapt the new hardware to the system.
 # Instantiation of the recommended implementation method in the reference platform  
