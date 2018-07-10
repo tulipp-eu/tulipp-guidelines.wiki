@@ -6,6 +6,15 @@ Move data processing as close to the sensor as possible. (Pre-) Processing a vid
 
 Image processing, low-power, sensor data, video stream
 
+# Audience of the guideline
+Application developers, System architect
+
+# Author and guideline responsible
+Lester Kalms (TUD)
+
+# Guideline reviewers
+Magnus Peterson (SYN)
+
 # Insights that led to the guideline
 
 In the TULIPP reference platform, sensor data can be connected to the processing system or to the FPGA part directly. (Pre-) Processing the sensor data in the FPGA, reduces latency and increases throughput, due to the parallel nature of FPGAs.
