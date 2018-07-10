@@ -2,11 +2,18 @@
 Loops with early exit that are themselves within other loops should be profiled to see if the early exit always happens after a certain number of iterations. If so, the ordering of the loops can be changed to allow for streaming those initial iterations.
 
 # Category of the guideline
-
 Code optimization
 
-# Insights that led to the guideline
+# Audience of the guideline
+Application developers
 
+# Author and guideline responsible
+Magnus Peterson (SYN)
+
+# Guideline reviewers
+Philippe Millet (THL)
+
+# Insights that led to the guideline
 The implementation of Viola-Jones in the Automotive use case is sped up by two orders of magnitude by using a Cascade. This means that after each stage in the detection, if the score is below a threshold, the detection is false and the loop exits. There are 2000 stages in total but 95% of detections exit before stage 100. However, this is not easy to implement on an FPGA. Thinking about this problem led to this insight.
 
 # Recommended implementation method of the guideline along with a solid motivation for the recommendation
