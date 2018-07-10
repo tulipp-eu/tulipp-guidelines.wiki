@@ -8,11 +8,11 @@ Application developers; System architects
 
 # Author and guideline responsible
 
-FHG
+Boitumelo Ruf (FHG)
 
 # Guideline reviewers
 
-???
+Lester Kalms (TUD)
 
 # Insights that led to the guideline
 
@@ -28,7 +28,7 @@ Initially the algorithm for semi-global-matching (SGM) optimization [1], which i
 **FPGA**
 1. FPGAs yield best performance per power.
 2. FPGAs have limited (fast) memory compared to CPU and GPGPU. Take care of memory consumption!
-3. Power consumption of FPGAs depend on used frame rate and clock frequency. This allows meeting specific requirements, e.g. less power consumption with reduced temporal resolution, without changing the algorithm.
+3. Power consumption of FPGAs depends on used frame rate and clock frequency. This allows meeting specific requirements, e.g. less power consumption with reduced temporal resolution, without changing the algorithm.
 
 **GPU**
 1. GPUs are more flexibile than FPGAs
@@ -40,16 +40,16 @@ Initially the algorithm for semi-global-matching (SGM) optimization [1], which i
 
 # Instantiation of the recommended implementation method in the reference platform
 
-A literature survey on adaptations of the SGM algorithm to different architectures yield helpful insights for implementation of the algorithm for the UAV use-case. An extensive list of the survey is given in Appendix A. Note that a reduction of the algorithms complexity, in order to adjust it to the underlining Hardware, might reduce its accuracy.
+A literature survey on adaptations of the SGM algorithm to different architectures yields helpful insights for implementation of the algorithm for the UAV use-case. An extensive list of the survey is given in Appendix A. Note that a reduction of the algorithms complexity, in order to adjust it to the underlining Hardware, might reduce its accuracy.
 
 **FPGA**
 In order to utilize the streaming characteristics of FPGAs, the aggregation paths should be restricted to the already processed pixels, i.e. 4-5 paths (upper left, upper, upper right, left and current pixel). This reduces complexity and accuracy of the algorithm, but increases computational speed significantly.
 
-![8 path aggegation vs. 4 path aggregation](https://github.com/tulipp-eu/tulipp-guidelines/wiki/images/sgm-path-aggregation.png)
+![8 paths aggregation vs. 4 paths aggregation](https://github.com/tulipp-eu/tulipp-guidelines/wiki/images/sgm-path-aggregation.png)
 
 **GPU**
 GPU allows computing the SGM algorithm massively parallelized without larger changes to the algorithm.
 
 # Evaluation of the guideline in reference applications
 
-Evaluation of the guideline in the reference alpplication is planned while the Tulipp project.
+Evaluation of the guideline in the reference application is planned during the Tulipp project.
