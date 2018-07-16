@@ -6,18 +6,19 @@ By rearranging the order of the loops, you can in many cases reduce the required
 
 For CPU implementations, this means to maximize the utilization of the memory cache, for FPGA based systems it means to find a structure where most data accesses use the FPGA internal memory.
 
-# Category of the guideline
+# Category of the guideline, keywords
 
-Code optimization
+- Code optimization
 
 # Audience of the guideline
-Toolchain designers, Application developers
+- Toolchain designers
+- Application developers
 
 # Author and guideline responsible
-Magnus Peterson (SYN)
+- Magnus Peterson (SYN)
 
 # Guideline reviewers
-Ariel Podlubne (TUD)
+- Ariel Podlubne (TUD)
 
 # Insights that led to the guideline  
 
@@ -38,3 +39,5 @@ This guideline will be addressed in all use case implementations.
 # Evaluation of the guideline in reference applications
 
 Memory utilization and algorithm processing speed will be monitored and evaluated during the implementation phases.
+
+# References
