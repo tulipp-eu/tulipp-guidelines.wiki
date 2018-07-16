@@ -1,8 +1,20 @@
 # Guideline advice  
 When using streamed data as in/output to a hardware accelerated function, it is important to perform a read/write operation in each loop operation. No conditional access to the streamed data is allowed.
 
-# Category of the guideline
-code optimization, FPGA design, HLS
+# Category of the guideline, keywords
+- code optimization
+- FPGA design
+- HLS
+
+# Audience of the guideline
+- Application developers
+- System architect
+
+# Author and guideline responsible
+- Boitumelo Ruf (FHG)
+
+# Guideline reviewers
+- Philippe Millet (THL)
 
 # Insights that led to the guideline  
 The stereo algorithm for the UAV use case requires a simultaneous input of two images. A first test, was to load two images and display the upper half of the left image and the lower half of the right image simultaneously. The data of the input images was streamed into the accelerated function and accessed conditionally depending on the current row index. Executing the code with synthesized HW functions only showed a black screen, as the board didn't start up properly. Remedy was to access all input data within each loop iteration and perform a conditional variable selection.
@@ -61,3 +73,5 @@ Instantiation as part of the uav use case.
 
 # Evaluation of the guideline in reference applications
 Evaluation as sandbox test application
+
+# References
