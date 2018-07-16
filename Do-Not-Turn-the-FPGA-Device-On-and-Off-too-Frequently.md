@@ -32,3 +32,5 @@ Not all vendors provide power measurement capability on-board. This is true for 
 # Evaluation of the guideline in reference applications
 
 Evaluation is planned within RTOS power management, within FPGA device selection, and within reference applications. When done, we will report evaluation in detail.
+
+# References
