@@ -6,18 +6,18 @@ An FPGA can also provide pre/-post processing on images. It’s actually possibl
 
 This is a route to take if your aim to develop a system for eventual volume production, as then possible to create an “Application-Specific-Integrated-Circuit” [ASIC]
 
-# Category of the guideline
-
-Critical components selection, i.e. the central processor unit (CPU)
+# Category of the guideline, keywords
+- Critical components selection, i.e. the central processor unit (CPU)
 
 # Audience of the guideline
-HW designers, System architect
+- HW designers
+- System architect
 
 # Author and guideline responsible
-Flemming Christensen (SUN)
+- Flemming Christensen (SUN)
 
 # Guideline reviewers
-Magnus Jahre (NTNU)
+- Magnus Jahre (NTNU)
 
 # Insights that led to the guideline
 
@@ -43,3 +43,5 @@ In terms of priority of approach, then it depends on budget, timescales and pers
 # Evaluation of the guideline in reference applications
 
 The TULIPP toolchain will contain a few examples of IP-Cores that has been selected to support our Use-Cases.
+
+# References
