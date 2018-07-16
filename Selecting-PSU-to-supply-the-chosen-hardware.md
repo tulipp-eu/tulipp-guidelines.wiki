@@ -1,7 +1,7 @@
 # Guideline advice  
 The user should choose the appropiate PSU when testing the corresponding application on the hardware. For low-powered boards, PC PSUs are not always providing the correct voltages.
 
-# Category of the guideline  
+# Category of the guideline, keywords
 - Power
 - PSU
 - hardware
