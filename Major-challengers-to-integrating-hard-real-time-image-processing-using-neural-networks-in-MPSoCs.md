@@ -2,9 +2,19 @@
 
 Integrate Convolutional Neural Networks in low-power embedded computer vision with hard real-time constraints
   
-# Category of the guideline 
+# Category of the guideline, keywords
+- Neural Networks
+- Computer vision
+- Deep-learning
 
-Neural Networks, Computer vision, Deep-learning
+# Audience of the guideline
+- Application developers
+
+# Author and guideline responsible
+- Alvin Sashala Naik (THL)
+
+# Guideline reviewers
+- Pedro Machado (SUN)
 
 # Insights that led to the guideline  
 
@@ -22,3 +32,5 @@ TBD
 # Evaluation of the guideline in reference applications
 
 TBD
+
+# References
