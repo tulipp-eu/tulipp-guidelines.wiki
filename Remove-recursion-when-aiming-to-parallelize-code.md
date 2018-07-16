@@ -17,7 +17,7 @@ Use loops instead of recursive function calls when aiming to optimize code for p
 - Antonio Paolillo (HIP)
 
 # Insights that led to the guideline  
-A key-aspect of the SGM algorithm is the aggregation along concentric paths which centre in the currently processed pixel. In [[[1]|Remove-recursion-when-aiming-to-parallelize-code#literature]] a recursive path traversal is proposed. Yet, recursive function calls are very inefficient when it comes to running on parallel hardware. Moreover APIs such as CUDA, OpenCL or Vivado HLS do not support recursive function calls.
+A key-aspect of the SGM algorithm is the aggregation along concentric paths which centre in the currently processed pixel. In [[[1]|Remove-recursion-when-aiming-to-parallelize-code#References]] a recursive path traversal is proposed. Yet, recursive function calls are very inefficient when it comes to running on parallel hardware. Moreover APIs such as CUDA, OpenCL or Vivado HLS do not support recursive function calls.
 
 # Recommended implementation method of the guideline along with a solid motivation for the recommendation  
 Hence, instead of implementing recursive function calls use loops instead. This requires temporary buffers or variables to store the parameters which are passed to the recursive function between consecutive loop iterations.
