@@ -15,6 +15,8 @@ Copy the following markdown code into a new page to start a new guideline.
     ## Recommended implementation method of the guideline along with a solid motivation for the recommendation  
     ## Instantiation of the recommended implementation method in the reference platform  
     ## Evaluation of the guideline in reference applications
+    ## References
+    ## Related guidelines
 
 ## Guideline Example
 
@@ -32,3 +34,7 @@ The page should look like this (Categories are defined in the [[guideline review
 > ## Recommended implementation method of the guideline along with a solid motivation for the recommendation  
 > ## Instantiation of the recommended implementation method in the reference platform  
 > ## Evaluation of the guideline in reference applications
+> ## References
+> <a name="Hirschmueller2008">[1]</a> Hrischmueller, H., "Stereo Processing by Semi-Global Matching and Mutual Information", Transactions on Pattern Analysis and Machine Intelligence (TPAMI), IEEE, vol. 30, pp. 328-341, 2008.
+> ## Related guidelines
+> [[How to optimize sgm for GPGPU|How-to-optimize-sgm-for-GPGPU]]
