@@ -4,7 +4,8 @@ Adjust your algorithm to the underlining architecture. Not all algorithms are ou
 
 # Audience of the guideline
 
-Application developers; System architects
+- Application developers
+- System architects
 
 # Author and guideline responsible
 
