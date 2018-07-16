@@ -1,10 +1,18 @@
 # Guideline advice  
-
 Use an external constant voltage reference device for the ADC instead of the internal reference based on positive supply voltage (VDD)
  
-# Category of the guideline  
+# Category of the guideline, keywords
+- ADC
+- measurement
 
-ADC, measurement
+# Audience of the guideline
+- HW designers
+
+# Author and guideline responsible
+- Asbjørn Djupdal (NTNU)
+
+# Guideline reviewers
+- Graeme Parker (SUN)
 
 # Insights that led to the guideline  
 
@@ -21,3 +29,5 @@ Lynsyn, the power measurement board, part of the power measurement utility (STHE
 # Evaluation of the guideline in reference applications
 
 TODO.
+
+# References
