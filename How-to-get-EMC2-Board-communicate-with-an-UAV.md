@@ -1,10 +1,10 @@
-# How to get EMC2 Board communicate with an UAV
-
 # Guideline advice
 The most important step for getting the EMC2 Board to work with an UAV is to establish a connection. There are different ways to do this:
 
-# Category of the guideline
-UAV control, serial I/O, UART
+# Category of the guideline, keywords
+- UAV control
+- serial I/O
+- UART
 
 # Insights that led to the guideline
 The TULIPP platform provides an environment for low power and high performance image processing. Especially users in the field of robotics can benefit from environments like this. Therefore it is really important to offer help for easy implementation of I/O ports.
