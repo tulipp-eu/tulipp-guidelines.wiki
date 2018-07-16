@@ -2,9 +2,18 @@
 
 Automate as much as practically possible with scripts. 
 
-# Category of the guideline  
+# Category of the guideline, keywords
 
 Toolchain
+
+# Audience of the guideline
+- Toolchain designers
+
+# Author and guideline responsible
+- Asbjørn Djupdal (NTNU)
+
+# Guideline reviewers
+- Antonio Paolillo (HIP)
 
 # Insights that led to the guideline  
 
@@ -39,3 +48,4 @@ example programs.
 
 # Evaluation of the guideline in reference applications
 
+# References
