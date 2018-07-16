@@ -2,18 +2,18 @@
 
 Turning FPGA devices off to save active power may turn out to be counter-productive. FPGA devices can draw a high amount of power during start-up. This can deplete energy in batteries quickly if the device is powered on and off repeatedly.
 
-# Category of the guideline
-
-Low-power FPGA design, power measurement
+# Category of the guideline, Keywords
+- Low-power FPGA design
+- power measurement
 
 # Audience of the guideline
-System architect
+- System architect
 
 # Author and guideline responsible
-Magnus Jahre (NTNU)
+- Magnus Jahre (NTNU)
 
 # Guideline reviewers
-Timoteo García Bertoa (SUN)
+- Timoteo García Bertoa (SUN)
 
 # Insights that led to the guideline
 
