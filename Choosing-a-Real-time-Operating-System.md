@@ -8,17 +8,17 @@ The chosen RTOS must be able to run on the target platform and drivers for the r
 
 # Category of the guideline
 
-Choice of (Real-Time) Operating System.
+- Choice of (Real-Time) Operating System.
   
 # Audience of the guideline
 - OS designers
 - System architect
 
 # Author and guideline responsible
-Antonio Paolillo (HIP)
+- Antonio Paolillo (HIP)
 
 # Guideline reviewers
-Philippe Millet (THL)
+- Philippe Millet (THL)
 
 # Insights that led to the guideline
 
@@ -35,3 +35,5 @@ The choice of RTOS for the reference platform (HIPPEROS) was made based on this 
 # Evaluation of the guideline in reference applications
 
 Evaluation of the guideline in the reference application is planned during the Tulipp project.
+
+# References
