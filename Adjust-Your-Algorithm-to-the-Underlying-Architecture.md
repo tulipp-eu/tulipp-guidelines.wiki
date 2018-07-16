@@ -2,7 +2,7 @@
 
 Adjust your algorithm to the underlining architecture. Not all algorithms are out of the box suitable for all kinds of accelerators (eg. FPGA or GPU). Algorithms that allow stream processing are more appropriate for FPGAs, while algorithms that require random access to memory should preferably be ported onto a GPU. Find a way to optimize and tailor your algorithm to meet the strengths of the chosen architecture.
 
-# Category of the guideline / Keywords
+# Category of the guideline, keywords
 
 - TBD
 
