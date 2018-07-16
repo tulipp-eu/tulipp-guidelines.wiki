@@ -4,7 +4,7 @@ Adjust your algorithm to the underlining architecture. Not all algorithms are ou
 
 # Category of the guideline / Keywords
 
-TBD
+- TBD
 
 # Audience of the guideline
 
