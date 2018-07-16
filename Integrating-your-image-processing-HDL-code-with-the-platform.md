@@ -2,9 +2,21 @@
 If you have a handcrafted HDL code that can do part of the processing, you want to integrate it with your SDSoC design in order to enhance acceleration and resource usage (well Handcrafted HDL is more resource efficient than High-Level Synthesis).
  
 # Category of the guideline  
-Hardware design, design optimization
+- Hardware design
+- design optimization
+
+# Audience of the guideline
+- Toolchain designers
+
+# Author and guideline responsible
+- Fatima Kishwar (SUN)
+
+# Guideline reviewers
+- Magnus Jahre (NTNU)
+
 # Insights that led to the guideline 
 Feature-based Simultaneous Localization and Mapping (SLAM) algorithm have as the first processing step the feature detection and description task. They're computationally intensive and can operate at a streaming of Data. Thus they're suitable for FPGAs. The availability of HDL based implementations for some functions like Harris or FAST corner detection algorithms require different methods if we want also to accelerate other part of the algorithm using SDSoC. 
+
 # Recommended implementation method of the guideline along with a solid motivation for the recommendation 
 The implementation of such a design depends on the requirement of the application. Certain applications needs as an input the processed data and the image data. In that case creating the Vivado platform require both AXI Video DMA(VDMA) for image acquisition and DMA for processed data (in the case of ORB descriptor, it would be the corner position and the binary descriptor of the corner).
  
@@ -13,3 +25,5 @@ There is two kind of Cameras used in TULIPP's projects, HDMI-based and Cameralin
 
 # Evaluation of the guideline in reference applications
 Yet to be done.
+
+# References
