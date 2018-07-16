@@ -9,6 +9,7 @@ Copy the following markdown code into a new page to start a new guideline.
     | Guideline Reviewer (Name, Affiliation) |  |
     | Guideline Audience (Category) |  |
     | Guideline Expertise (Category) |  |
+    | Guideline Keywords (Category) |  |
     ## Guideline advice  
     ## Insights that led to the guideline  
     ## Recommended implementation method of the guideline along with a solid motivation for the recommendation  
@@ -25,6 +26,7 @@ The page should look like this (Categories are defined in the [[guideline review
 > | Guideline Reviewer (Name, Affiliation) | Philippe Millet, Thales |
 > | Guideline Audience (One or more categories) | HW designers; OS designers |
 > | Guideline Expertise (One or more categories) | Application Developers |
+> | Guideline Keywords (One or more categories) | Sampling; Performance analysis |
 > ## Guideline advice
 > ## Insights that led to the guideline  
 > ## Recommended implementation method of the guideline along with a solid motivation for the recommendation  
