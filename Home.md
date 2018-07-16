@@ -40,7 +40,7 @@ To review a guideline:
 13. [[Selecting PSU to supply the chosen hardware]]
 14. [[Manage to accelerate streaming capable functions in a single accelerators]]
 15. [[Integrating your image processing HDL code with the platform]]
-16. [[Use hil testing rather than wait for a final hardware]]
+16. [[Use Hardware In the Loop (HIL) testing rather than wait for a final hardware]]
 17. [[How to get EMC2 Board communicate with an UAV]]
 18. [[Use an external constant voltage reference for the ADC instead of the internal reference based on positive supply voltage (VDD)]]
 19. [[Isolate designs to low-power domains to reduce power consumption]]
