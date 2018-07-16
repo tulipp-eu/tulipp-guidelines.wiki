@@ -11,7 +11,8 @@ The chosen RTOS must be able to run on the target platform and drivers for the r
 Choice of (Real-Time) Operating System.
   
 # Audience of the guideline
-OS designers, System architect
+- OS designers
+- System architect
 
 # Author and guideline responsible
 Antonio Paolillo (HIP)
