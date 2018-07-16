@@ -2,9 +2,18 @@
 
 Save implementation time by delegating customizations to the hardware vendor
  
-# Category of the guideline  
+# Category of the guideline, keywords
+- Component selection
+- embedded hardware design
 
-Component selection, embedded hardware design
+# Audience of the guideline
+- Application developers
+
+# Author and guideline responsible
+- Magnus Jahre (NTNU)
+
+# Guideline reviewers
+- Michael Grinberg (FHG)
 
 # Insights that led to the guideline 
 
@@ -40,3 +49,5 @@ Set 2:
 # Evaluation of the guideline in reference applications
 
 TODO: It is unclear how to evaluate this guideline. Perhaps a case-study of DIY Vs. vendor customization.
+
+# References
