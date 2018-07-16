@@ -1,10 +1,17 @@
 # Guideline advice
-
 Use metrics from the EMVA1288 standard to compare cameras
 
-# Category of the guideline  
-
+# Category of the guideline, keywords
 Device selection
+
+# Audience of the guideline
+- System architect
+
+# Author and guideline responsible
+- Magnus Jahre (NTNU)
+
+# Guideline reviewers
+- Flemming Christensen (SUN)
 
 # Insights that led to the guideline  
 
@@ -24,3 +31,5 @@ We selected camera A for TULIPP platform Z after comparing cameras A, B, C, D, E
 
 Performance and power consumption degraded by X and Y respectively when we choose a bad camera B for application M.
 The best camera in terms of performance and power for M is A.
+
+# References
