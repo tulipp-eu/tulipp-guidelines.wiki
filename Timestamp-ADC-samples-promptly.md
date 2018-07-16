@@ -2,9 +2,18 @@
 
 When sampling an analog signal using an ADC, timestamp the samples as close as possible to the sampling instant.
 
-# Category of the guideline  
+# Category of the guideline, keywords
+- Sampling
+- performance analysis
 
-Sampling, performance analysis
+# Audience of the guideline
+- System architect
+
+# Author and guideline responsible
+- Magnus Jahre (NTNU)
+
+# Guideline reviewers
+- Magnus Peterson (SYN)
 
 # Insights that led to the guideline  
 
@@ -21,3 +30,5 @@ The current sensor board called Lynsyn built to measure power consumption of the
 # Evaluation of the guideline in reference applications
 
 TODO: Compare timestamping accuracy for TULIPP reference application X for two cases: timestamping at host-side and timestamping at current sensor-side.
+
+# References
