@@ -1,9 +1,19 @@
 # Guideline advice  
 Conditional branching such as if-then-else is vital to most image processing applications, e.g. finding maximum similarity between pixels. While conditional branching is cheap on CPUs and FPGAs, it is to be used with caution when optimizing code for parallel GPGPU.
 
+# Category of the guideline, keywords
+- code optimization
+- GPGPU
+- FPGA
 
-# Category of the guideline
-code optimization, GPGPU, FPGA
+# Audience of the guideline
+- System architect
+
+# Author and guideline responsible
+- Boitumelo Ruf (FHG)
+
+# Guideline reviewers
+- Magnus Jahre (NTNU)
 
 # Insights that led to the guideline  
 CPUs are designed for general purpose processing and are equipped with optimization strategies such as branch prediction which allow a fast response to conditional input. In order to achieve parallel processing on CPUs the programmer instantiates different threads and processes which can run concurrently on the different processing cores. The scheduler of the CPU is free to pause the processing of certain threads in order to react to important interrupts and inputs. Hence, it is not guaranteed that all threads will run synchronously. Furthermore, due to its flexibility the CPU, unlike GPGPUs, is able to only process the branch for which the conditional directive resolved to true.
@@ -21,6 +31,6 @@ Instantiation as part of GPGPU implementation of the UAV-Use-Case.
 # Evaluation of the guideline in reference applications
 TBD
 
-# Literature
+# References
 [1] "CUDA C Programming Guide", Nvidia, 2017. <a href=http://docs.nvidia.com/cuda/pdf/CUDA_C_Programming_Guide.pdf>\[pdf\]</a>
 
