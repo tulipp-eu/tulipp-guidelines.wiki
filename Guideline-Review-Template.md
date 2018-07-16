@@ -36,9 +36,11 @@
 
 > **Note: Only the categories listed above are allowed**
 
-## Are parts of the guideline to generic or to specific?
+## Are parts of the guideline too generic or too specific?
 
 1. Please use a numbered list to refer to requested changes
+> **Note: If too specific, also check and add advices : how the guideline could be extended?**
+> **Note: If too generic, then it is meaningless. Give hints : how to improve the impact?**
 
 ## Does the guideline explicitly refer to which part of the handbook (e.g., chapter of D1.2/D1.3) it is relevant to?
 
