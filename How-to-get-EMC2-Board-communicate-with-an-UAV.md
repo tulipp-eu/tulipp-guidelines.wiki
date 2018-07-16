@@ -6,13 +6,23 @@ The most important step for getting the EMC2 Board to work with an UAV is to est
 - serial I/O
 - UART
 
+# Audience of the guideline
+- System architect
+
+# Author and guideline responsible
+- Sebastian Monka (FHG)
+
+# Guideline reviewers
+- Antonio Paolillo (HIP)
+
 # Insights that led to the guideline
 The TULIPP platform provides an environment for low power and high performance image processing. Especially users in the field of robotics can benefit from environments like this. Therefore it is really important to offer help for easy implementation of I/O ports.
 
+# Recommended implementation method of the guideline along with a solid motivation for the recommendation
+
+# Instantiation of the recommended implementation method in the reference platform
 ---
-
-# Access the UAV through the Serial Port
-
+## Access the UAV through the Serial Port
 
 ## Setting up in Vivado
 First of all you need to build a new Hardware Platform where you define all your in/- and outputs. The Zynq 7030 uses different MIO Ports which can be made „external“ by changing to EMIO in Vivado.
@@ -40,3 +50,5 @@ Place the 3 files in the Boot Folder of the sd card and power on the EMC2. While
 
 # Evaluation of the guideline in reference applications
 Will be added in the future.
+
+# References
