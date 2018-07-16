@@ -6,9 +6,18 @@ Optimizations for execution on a CPU or an FPGA should come towards
 the end of the application development process, after the HW/SW
 partition has been fixed.
 
-# Category of the guideline  
+# Category of the guideline, keywords
+- Toolchain
 
-Toolchain
+# Audience of the guideline
+- Toolchain designers
+- Application developers
+
+# Author and guideline responsible
+- Asbjørn Djupdal (NTNU)
+
+# Guideline reviewers
+- Julian Haase (TUD)
 
 # Insights that led to the guideline  
 
@@ -63,3 +72,4 @@ User Guide UG902.
 
 # Evaluation of the guideline in reference applications
 
+# References
