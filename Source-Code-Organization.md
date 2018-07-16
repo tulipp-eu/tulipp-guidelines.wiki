@@ -4,9 +4,17 @@ In projects involving both SW and HW, it is wise to consider how the code
 is organized into different source files.  Done correctly, the build
 process will be much faster. 
 
-# Category of the guideline  
+# Category of the guideline, keywords
+- Toolchain
 
-Toolchain
+# Audience of the guideline
+- Toolchain designers
+
+# Author and guideline responsible
+- Asbjørn Djupdal (NTNU)
+
+# Guideline reviewers
+- Ahmed Sadek  (TUD)
 
 # Insights that led to the guideline  
 
@@ -32,3 +40,5 @@ file, which is usually very fast compared to rebuilding the bitfile.
 Example applications follow this guideline. 
 
 # Evaluation of the guideline in reference applications
+
+# References
