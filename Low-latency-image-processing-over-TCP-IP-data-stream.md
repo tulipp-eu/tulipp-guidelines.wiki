@@ -2,9 +2,21 @@
 
 Real-time IP stream for sensor input and image processing
 
-# Category of the guideline
+# Category of the guideline, keywords
+- TCP/IP
+- Gstreamer
+- OpenCV
+- FFMPEG
 
-TCP/IP, Gstreamer, OpenCV, FFMPEG
+# Audience of the guideline
+- OS designers
+- System architect
+
+# Author and guideline responsible
+- Alvin Sashala Naik (THL)
+
+# Guideline reviewers
+- Antonio Paolillo (HIP)
 
 # Insights that led to the guideline
 
@@ -21,3 +33,5 @@ Implement different pipelines using Gstreamer (one for HMDI display and another 
 # Evaluation of the guideline in reference applications
 
 TBD
+
+# References
