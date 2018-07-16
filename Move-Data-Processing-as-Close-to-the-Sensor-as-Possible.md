@@ -2,18 +2,21 @@
 
 Move data processing as close to the sensor as possible. (Pre-) Processing a video stream with an embedded CPU consumes too much processing power, time and energy. KPIs in your real-time enabled low-power image processing platform will not be met. 
 
-# Category of the guideline  
-
-Image processing, low-power, sensor data, video stream
+# Category of the guideline, keywords
+- Image processing, 
+- low-power
+- sensor data
+- video stream
 
 # Audience of the guideline
-Application developers, System architect
+- Application developers
+- System architect
 
 # Author and guideline responsible
-Lester Kalms (TUD)
+- Lester Kalms (TUD)
 
 # Guideline reviewers
-Magnus Peterson (SYN)
+- Magnus Peterson (SYN)
 
 # Insights that led to the guideline
 
@@ -37,3 +40,4 @@ If available, use on-board methods provided by the hardware manufacturer. For ex
 
 This shows that moving the sensor as close as possible to the data processing – combined with simple optimizations – can improve your system.
 
+# References
