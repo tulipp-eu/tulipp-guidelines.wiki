@@ -1,7 +1,7 @@
 # Guideline advice
 If you have a handcrafted HDL code that can do part of the processing, you want to integrate it with your SDSoC design in order to enhance acceleration and resource usage (well Handcrafted HDL is more resource efficient than High-Level Synthesis).
  
-# Category of the guideline  
+# Category of the guideline, keywords
 - Hardware design
 - design optimization
 
