@@ -1,8 +1,17 @@
 # Guideline advice
 If process data needs to be stored (e.g. for post processing or verification) you can use the SD Card as a non volatile storage.
 
-# Category of the guideline  
-Data Logging
+# Category of the guideline, keywords
+- Data Logging
+
+# Audience of the guideline
+- System architect
+
+# Author and guideline responsible
+- Boitumelo Ruf (FHG)
+
+# Guideline reviewers
+- Magnus Peterson (SYN)
 
 # Insights that led to the guideline
 Taking on camera calibration forced us to store image information for post processing. Therefore, a method for storing was needed. Research led us to the following guide:
@@ -66,20 +75,9 @@ if (result != 0) {
 }
 ```
 
-
 # Instantiation of the recommended implementation method in the reference platform  
 
 # Evaluation of the guideline in reference applications
 The guideline was used to save two images, each of the size 1024x768x2 Bytes, which equals 3 Mb. The storing process took around ~500ms, running on the ZYNQ UltraScale+.
 
-
-
-
-
-
-
-
-
-
-
-
+# References
