@@ -3,8 +3,7 @@
 Automate as much as practically possible with scripts. 
 
 # Category of the guideline, keywords
-
-Toolchain
+- Toolchain
 
 # Audience of the guideline
 - Toolchain designers
