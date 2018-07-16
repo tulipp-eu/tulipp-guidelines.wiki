@@ -2,9 +2,18 @@
 
 Isolate functionality to power domains to reduce power consumption
  
-# Category of the guideline  
+# Category of the guideline, keywords
+- Power measurement
+- power optimization
 
-Power measurement, power optimization
+# Audience of the guideline
+- System architect
+
+# Author and guideline responsible
+- Magnus Jahre (NTNU)
+
+# Guideline reviewers
+- Philippe Millet (THL)
 
 # Insights that led to the guideline  
 
@@ -23,3 +32,5 @@ TULIPP project applications X, Y and Z avoid the full-power domain entirely, and
 # Evaluation of the guideline in reference applications
 
 TODO.
+
+# References
