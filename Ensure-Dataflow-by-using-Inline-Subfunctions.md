@@ -2,9 +2,17 @@
 
 Especially for smaller subfunctions, data streaming can become quite cumbersome. A simple alternative to ensure dataflow is to declare those functions as "inline".
 
-# Category of the guideline  
+# Category of the guideline, keywords
+- Code Optimization
 
-Code Optimization
+# Audience of the guideline
+- System architect
+
+# Author and guideline responsible
+- Boitumelo Ruf (FHG)
+
+# Guideline reviewers
+- Philippe Millet (THL)
 
 # Insights that led to the guideline  
 
@@ -30,6 +38,6 @@ Implementation Examples are provided in the referenced Guide above.
 
 While Implementing the SGM-Algorithm, inlining Subfunctions has been a solid method for exporting code into subroutines without hurting the pipeline. They can be used to help stucturizing the code.
 
-
+# References
 
 
