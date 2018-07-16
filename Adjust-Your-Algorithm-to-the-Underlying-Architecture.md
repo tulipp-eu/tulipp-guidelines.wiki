@@ -13,11 +13,11 @@ Adjust your algorithm to the underlining architecture. Not all algorithms are ou
 
 # Author and guideline responsible
 
-Boitumelo Ruf (FHG)
+- Boitumelo Ruf (FHG)
 
 # Guideline reviewers
 
-Lester Kalms (TUD)
+- Lester Kalms (TUD)
 
 # Insights that led to the guideline
 
