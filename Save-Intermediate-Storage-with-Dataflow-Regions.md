@@ -8,15 +8,21 @@ easily require more than can fit in the FPGA), use the DATAFLOW
 pragma.  Performance will most likely also improve. 
 
 # Category of the guideline  
+- HLS
 
-HLS
+# Audience of the guideline
+- System architect
+
+# Author and guideline responsible
+- Asbjørn Djupdal (NTNU)
+
+# Guideline reviewers
+- Antonio Paolillo (HIP)
 
 # Insights that led to the guideline  
-
 Experimentation with Xilinx HLS examples. 
 
 # Recommended implementation method of the guideline along with a solid motivation for the recommendation  
-
 Even though HLS gives the impression that any C code should work well,
 it is crucial for performance that the designer thinks HW architecture
 when designing.
@@ -33,3 +39,5 @@ necessary intermediate storage to only a one-element FIFO
 # Instantiation of the recommended implementation method in the reference platform  
 
 # Evaluation of the guideline in reference applications
+
+# References
