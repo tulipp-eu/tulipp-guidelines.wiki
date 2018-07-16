@@ -2,7 +2,7 @@
 Use metrics from the EMVA1288 standard to compare cameras
 
 # Category of the guideline, keywords
-Device selection
+- Device selection
 
 # Audience of the guideline
 - System architect
