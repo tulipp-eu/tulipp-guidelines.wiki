@@ -1,8 +1,17 @@
 # Guideline advice  
 Fuse as much streaming capable functions into a single accelerator as possible, to reduce the resource and latency overhead.
 
-# Category of the guideline  
-Code optimization
+# Category of the guideline, keywords
+- Code optimization
+
+# Audience of the guideline
+- Toolchain designers
+
+# Author and guideline responsible
+- Lester Kalms (TUD)
+
+# Guideline reviewers
+- Magnus Jahre (NTNU)
 
 # Insights that led to the guideline  
 Streaming between functions reduces the memory bandwidth consumption and decreases the computation time for applications implemented of FPGAs.
@@ -33,4 +42,6 @@ func2(buffer, output);
 Implementation examples are provided by the image processing library.
 
 # Evaluation of the guideline in reference applications
-TODO
+TBD
+
+# References
