@@ -37,3 +37,4 @@ The choice of RTOS for the reference platform (HIPPEROS) was made based on this 
 Evaluation of the guideline in the reference application is planned during the Tulipp project.
 
 # References
+[Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%232)
