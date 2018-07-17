@@ -4,12 +4,11 @@
 
 | Item | Outcome |
 | --- | --- | 
-| Guideline complies with the [[Guideline-Template]] | Yes/No |
-| Name of guideline responsible with affiliation is clearly stated | Yes/No |
-
-> Select Yes or No in the table above.
+| Guideline complies with the [[Guideline-Template]] | No, but I updated it!, so... Yes! |
+| Name of guideline responsible with affiliation is clearly stated | Yes |
 
 ## Is the audience of the guideline correctly specified?
+Yes
 
 > Audience is at least one of (only the name of the category should appear):
 > * **HW designers:** Dealing with the design of the hardware platform, the components choices and 
