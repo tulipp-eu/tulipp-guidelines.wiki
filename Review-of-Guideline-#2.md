@@ -49,8 +49,10 @@ European Solution: This is also to be taken into consideration because it can al
 3. Figures must be given in the deliverable to characterize the available operating systems. The guideline should describe how to use the figures in order to select the OS. 
 I feel confident that HipperOS has that kind of information because it is critical for the company to be able to convince customers that the OS is better than the others.
 
-## Does the guideline explicitly refer to which part of the handbook (e.g., chapter of D1.2/D1.3) it is relevant to?
-> If no, what part of D1.2/D1.3 should it refer to.
+## Does the guideline explicitly refer to the handbook? To which part of the deliverable is it relevant (e.g., chapter of D1.2/D1.3)?
+> If no, what parts of D1.2/D1.3 should it refer to.
+> You must evaluate and give a clear answer to help the guideline author to create a link with the handbook.
+
 The guideline definitely refers to the chapter 4 of D1.2 & D1.3.
 Both the chapter and the guideline must be extended.
 Refer to the comments above.
