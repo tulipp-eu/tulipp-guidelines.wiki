@@ -142,3 +142,5 @@ In case something does not meet the requirement, we must investigate the reason 
 6. **References**: 
 There are not reference in the guideline. Obvious references must be done to the deliverables, handbook. The website of the operating systems must also be given.
 
+## Track changes:
+1. 18/07/2018: review the guideline. Make some formatting changes in the guidelines to cope with template and update the keywords and categories.
