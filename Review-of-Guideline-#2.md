@@ -40,6 +40,10 @@ The guideline expertise is obvious for this one.
 > * **Component selection:** The guidelines is dealing with the choice of a component. 
 > The component can be hardware (e.g. a chip, an interface...) or software (e.g. an OS, a library, an API...) or both (e.g. a protocol)
 
+No. It was `Choice of (Real-Time) Operating System`, and I changed it into `Component selection`.
+To this end, I started with creating a list of keywords. 
+So we currently have only one keyword but it will grow as we review guidelines.
+
 ## Are parts of the guideline too generic or too specific?
 > **Note: If too specific, also check and add advices : how the guideline could be extended?**
 > **Note: If too generic, then it is meaningless. Give hints : how to improve the impact?**
@@ -76,4 +80,4 @@ The methodology should be explained in the book. The guideline should explain ho
 
 ## Other comments
 
-1. Please use a numbered list to refer to requested changes
+1. There are not reference in the guideline. Obvious references must be done to the deliverables, handbook. The website of the operating systems must also be given.
