@@ -31,6 +31,7 @@ Yes
 
 ## Is the expertise required to write the guideline correctly specified?
 > **Note: Only the categories listed above are allowed**
+
 Yes, well assigned.
 The guideline expertise is obvious for this one.
 
