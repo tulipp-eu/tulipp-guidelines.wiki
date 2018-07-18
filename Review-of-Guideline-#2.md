@@ -33,8 +33,8 @@ I would rather think that, since this guideline goal is the selection of an oper
 ## Is the expertise required to write the guideline correctly specified?
 > **Note: Only the categories listed above are allowed**
 
-Yes, well assigned.
-The guideline expertise is obvious for this one.
+To produce a methodology for the selection of the right operating system, I think one need to understand how an operating system is made and what are the differences between the big list of available OSes.
+This can only be done if you tried once to implement a real-time operating system or if you already used several of them. I recommend to keep "**OS designers:**" for this expertise.
 
 ## Are the keywords well selected?
 > Keywords are one of the following (only the name of the category should appear):
