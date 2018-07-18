@@ -66,8 +66,13 @@ Refer to the comments above.
 2. The book must include the list of the main competitor OS. A short list is given in this review. It might be updated.
 
 ## Does the guideline specify the work done in the project that can benefit from the guideline?
-
 > If no, do you have any suggestions on how the project can benefit from these insights?
+
+YES!
+
+This guideline is a keystone of the project because it explains how to select a crucial component: the operating system.
+Because of this crucial status, it must be updated together with the handbook to give the user a consistent information.
+The methodology should be explained in the book. The guideline should explain how to use the methodology with examples, following that methodology with one or more of the Tulipp use cases.
 
 ## Other comments
 
