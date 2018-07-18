@@ -38,12 +38,21 @@ The guideline expertise is obvious for this one.
 > **Note: If too specific, also check and add advices : how the guideline could be extended?**
 > **Note: If too generic, then it is meaningless. Give hints : how to improve the impact?**
 1. The guideline is a bit too generic. It does not help me choosing the OS. It explains a bit what should the requirements be in order to select an OS, but it keeps the reader in expectation of a real method to select the OS. E.g. why would I choose HipperOS ([link](http://www.hipperos.com/)) rather than FreeRTOS ([link](https://www.freertos.org/))? or FastOS ([link](https://crd.lbl.gov/departments/computer-science/CLaSS/research/fastos/))?
-2. 
+2. There must be a clear view of the choices for the users. What OS they can use? What are the benefit from each of them?
+The guideline should exhibit a methodology that helps in the OS selection.
+The application domain should be taken into account while it will require libraries that might be already ported to a given operating system.
+The type of supported hardware is very important too.
+The ease of porting from Linux to the operating system (i.e. the OS APIs) must also be explained.
+The memory footprints: this is linked with the supported hardware. Smaller memory size restricts the number of OS one can use.
+The latency: this is linked with the application. The capability to guaranty latencies and/or real-time deadlines can be critical for some applications, e.g. in real-time medical imaging.
+3. Figures must be given in the deliverables to characterize the operating systems. The guideline should describe how to use the figures in order to select the OS.
 
 
 ## Does the guideline explicitly refer to which part of the handbook (e.g., chapter of D1.2/D1.3) it is relevant to?
-
 > If no, what part of D1.2/D1.3 should it refer to.
+The guideline definitely refers to the chapter 4 of D1.2 & D1.3.
+Both the chapter and the guideline must be extended.
+Refer to the comments above.
 
 ## Does the guideline specify the work done in the project that can benefit from the guideline?
 
