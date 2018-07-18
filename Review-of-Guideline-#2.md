@@ -43,7 +43,9 @@ This can only be done if you tried once to implement a real-time operating syste
 > * **Component selection:** The guidelines is dealing with the choice of a component. 
 > The component can be hardware (e.g. a chip, an interface...) or software (e.g. an OS, a library, an API...) or both (e.g. a protocol)
 
-No. It was `Choice of (Real-Time) Operating System`, and I changed it into `Component selection`.
+No. 
+
+It was `Choice of (Real-Time) Operating System`, and I changed it into `Component selection`.
 To this end, I started with creating a list of keywords. 
 So we currently have only one keyword but it will grow as we review guidelines.
 
