@@ -8,7 +8,8 @@
 | Name of guideline responsible with affiliation is clearly stated | Yes |
 
 ## Is the audience of the guideline correctly specified?
-Yes
+I would rather think that, since this guideline goal is the selection of an operating system, the audience should be only "**System architects**".
+"OS designers" should not have to follow a selection methodology because they do produce an OS, so they don't have to select anything.
 
 > Audience is at least one of (only the name of the category should appear):
 > * **HW designers:** Dealing with the design of the hardware platform, the components choices and 
