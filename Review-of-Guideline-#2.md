@@ -54,6 +54,7 @@ The guideline expertise is obvious for this one.
 * **European Solution**: This is also to be taken into consideration because it can allow faster interaction with European partners but also it removes ITAR or other American controls.
 3. Figures must be given in the deliverable to characterize the available operating systems. The guideline should describe how to use the figures in order to select the OS. 
 I feel confident that HipperOS has that kind of information because it is critical for the company to be able to convince customers that the OS is better than the others.
+4. The recommendations are too generic. Concrete examples should be given to clearly explain what to do. For instance in the second paragraph: `If your design needs a high degree of reliability`, what is meant with high degree of reliability? If relevant, one could refer to safety integrity level (SIL) or DO-178B and/or explain how to determine the degree of reliability. In the guideline text it is not clear if we really mean reliability or safety.
 
 ## Does the guideline explicitly refer to the handbook? To which part of the deliverable is it relevant (e.g., chapter of D1.2/D1.3)?
 > If no, what parts of D1.2/D1.3 should it refer to.
