@@ -39,7 +39,7 @@ The guideline expertise is obvious for this one.
 > **Note: If too generic, then it is meaningless. Give hints : how to improve the impact?**
 1. The guideline is a bit too generic. It does not help me choosing the OS. It explains a bit what should the requirements be in order to select an OS, but it keeps the reader in expectation of a real method to select the OS. E.g. why would I choose HipperOS ([link](http://www.hipperos.com/)) rather than FreeRTOS ([link](https://www.freertos.org/))? or FastOS ([link](https://crd.lbl.gov/departments/computer-science/CLaSS/research/fastos/))? or PikeOS ([link](https://www.sysgo.com/products/pikeos-hypervisor/rtos-technology/))?
 2. There must be a clear view of the choices for the users. What OS they can use? What are the benefit from each of them?
-* The guideline should exhibit a **methodology ** that helps in the OS selection.
+* The guideline should exhibit a **methodology** that helps in the OS selection.
 * The **application domain** should be taken into account while it will require libraries that might be already ported to a given operating system.
 * The **type of supported hardware** is very important too.
 * The **ease of porting from Linux** to the operating system (i.e. the OS APIs) must also be explained.
