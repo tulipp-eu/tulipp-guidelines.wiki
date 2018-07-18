@@ -47,9 +47,13 @@ So we currently have only one keyword but it will grow as we review guidelines.
 ## Are parts of the guideline too generic or too specific?
 > **Note: If too specific, also check and add advices : how the guideline could be extended?**
 > **Note: If too generic, then it is meaningless. Give hints : how to improve the impact?**
-1. The guideline is a bit too generic. It does not help me choosing the OS. It explains a bit what should the requirements be in order to select an OS, but it keeps the reader in expectation of a real method to select the OS. E.g. why would I choose HipperOS ([link](http://www.hipperos.com/)) rather than FreeRTOS ([link](https://www.freertos.org/))? or FastOS ([link](https://crd.lbl.gov/departments/computer-science/CLaSS/research/fastos/))? or PikeOS ([link](https://www.sysgo.com/products/pikeos-hypervisor/rtos-technology/))? or Integrity ([link](https://www.ghs.com/RTOSLeader.html))?
+1. The guideline is a bit too generic. It does not help me choosing the OS. It explains a bit what should the requirements be in order to select an OS, but it keeps the reader in expectation of a real method to select the OS. E.g. why would I choose HipperOS ([link](http://www.hipperos.com/)) rather than FreeRTOS ([link](https://www.freertos.org/))? or FastOS ([link](https://crd.lbl.gov/departments/computer-science/CLaSS/research/fastos/))? or PikeOS ([link](https://www.sysgo.com/products/pikeos-hypervisor/rtos-technology/))? or Integrity ([link](https://www.ghs.com/RTOSLeader.html))? or Zephyr ([link](https://www.zephyrproject.org/))?
+
+A list of RTOS is available on Wikipedia ([here](https://en.wikipedia.org/wiki/Comparison_of_real-time_operating_systems)). This list can be used as a bootstrap for our own list of OS selection criteria.
 
 2. There must be a clear view of the choices for the users. What OS they can use? What are the benefit from each of them?
+
+Some information can be used or extracted from the Real-Time Operating system page on Wikipedia ([here](https://en.wikipedia.org/wiki/Real-time_operating_system)).
 
 * The guideline should exhibit a **methodology** that helps in the OS selection.
 
@@ -72,7 +76,7 @@ So we currently have only one keyword but it will grow as we review guidelines.
 3. Figures must be given in the deliverable to characterize the available operating systems. The guideline should describe how to use the figures in order to select the OS. 
 I feel confident that HipperOS has that kind of information because it is critical for the company to be able to convince customers that the OS is better than the others.
 
-4. The recommendations are too generic. Concrete examples should be given to clearly explain what to do. For instance in the second paragraph: `If your design needs a high degree of reliability`, what is meant with high degree of reliability? If relevant, one could refer to safety integrity level (SIL) or DO-178B and/or explain how to determine the degree of reliability. In the guideline text it is not clear if we really mean reliability or safety.
+4. The recommendations are too generic. Concrete examples should be given to clearly explain what to do. For instance in the second paragraph: `If your design needs a high degree of reliability`, what is meant with high degree of reliability? If relevant, one could refer to safety integrity level (SIL) , avionic software DO-178B ([link](https://en.wikipedia.org/wiki/DO-178B)), medical software ([link.1](https://en.wikipedia.org/wiki/Medical_software), [link.2](https://en.wikipedia.org/wiki/IEC_62304), [link.3](https://en.wikipedia.org/wiki/ISO_13485)),  and/or explain how to determine the degree of reliability. In the guideline text it is not clear if we really mean reliability or safety.
 
 ## Does the guideline explicitly refer to the handbook? To which part of the deliverable is it relevant (e.g., chapter of D1.2/D1.3)?
 > If no, what parts of D1.2/D1.3 should it refer to.
