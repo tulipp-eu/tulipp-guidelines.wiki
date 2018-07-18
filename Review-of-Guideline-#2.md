@@ -35,10 +35,11 @@ Yes, well assigned.
 The guideline expertise is obvious for this one.
 
 ## Are parts of the guideline too generic or too specific?
-
-1. Please use a numbered list to refer to requested changes
 > **Note: If too specific, also check and add advices : how the guideline could be extended?**
 > **Note: If too generic, then it is meaningless. Give hints : how to improve the impact?**
+1. The guideline is a bit too generic. It does not help me choosing the OS. It explains a bit what should the requirements be in order to select an OS, but it keeps the reader in expectation of a real method to select the OS. E.g. why would I choose HipperOS [link](http://www.hipperos.com/) rather than FreeRTOS ([link](https://www.freertos.org/))? or FastOS ([link](https://crd.lbl.gov/departments/computer-science/CLaSS/research/fastos/), )?
+2. 
+
 
 ## Does the guideline explicitly refer to which part of the handbook (e.g., chapter of D1.2/D1.3) it is relevant to?
 
