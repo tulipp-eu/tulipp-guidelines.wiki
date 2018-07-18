@@ -43,7 +43,7 @@ The guideline expertise is obvious for this one.
 ## Are parts of the guideline too generic or too specific?
 > **Note: If too specific, also check and add advices : how the guideline could be extended?**
 > **Note: If too generic, then it is meaningless. Give hints : how to improve the impact?**
-1. The guideline is a bit too generic. It does not help me choosing the OS. It explains a bit what should the requirements be in order to select an OS, but it keeps the reader in expectation of a real method to select the OS. E.g. why would I choose HipperOS ([link](http://www.hipperos.com/)) rather than FreeRTOS ([link](https://www.freertos.org/))? or FastOS ([link](https://crd.lbl.gov/departments/computer-science/CLaSS/research/fastos/))? or PikeOS ([link](https://www.sysgo.com/products/pikeos-hypervisor/rtos-technology/))?
+1. The guideline is a bit too generic. It does not help me choosing the OS. It explains a bit what should the requirements be in order to select an OS, but it keeps the reader in expectation of a real method to select the OS. E.g. why would I choose HipperOS ([link](http://www.hipperos.com/)) rather than FreeRTOS ([link](https://www.freertos.org/))? or FastOS ([link](https://crd.lbl.gov/departments/computer-science/CLaSS/research/fastos/))? or PikeOS ([link](https://www.sysgo.com/products/pikeos-hypervisor/rtos-technology/))? or Integrity ([link](https://www.ghs.com/RTOSLeader.html))?
 2. There must be a clear view of the choices for the users. What OS they can use? What are the benefit from each of them?
 * The guideline should exhibit a **methodology** that helps in the OS selection.
 * The **application domain** should be taken into account while it will require libraries that might be already ported to a given operating system.
@@ -60,8 +60,9 @@ I feel confident that HipperOS has that kind of information because it is critic
 > You must evaluate and give a clear answer to help the guideline author to create a link with the handbook.
 
 The guideline definitely refers to the chapter 4 of D1.2 & D1.3.
-Both the chapter and the guideline must be extended.
+1. Both the chapter and the guideline must be extended.
 Refer to the comments above.
+2. The book must include the list of the main competitor OS. A short list is given in this review. It might be updated.
 
 ## Does the guideline specify the work done in the project that can benefit from the guideline?
 
