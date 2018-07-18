@@ -69,7 +69,7 @@ Some information can be used or extracted from the Real-Time Operating system pa
 
 * **European Solution**: This is also to be taken into consideration because it can allow faster interaction with European partners but also it removes ITAR or other American controls.
 
-* **Price & License**: is often a important factor together with the license because it can impact what the customer can do with the operating system and the impact of the final costs. One selection criteria must be the availability of evaluation licenses.
+* **Price & License**: is often a important factor together with the license because it can impact what the customer can do with the operating system and impacts the final production costs. One selection criteria must be the availability of evaluation licenses.
 
 * **Support**: for critical applications and industrial applications the support from the vendor is crucial. Or at least there must be an expert somewhere that can answer the questions. One way is to have a in-house expert that will spend time, take the knowledge and understand the OS as if he created it. Another way is to have support, either from an ecosystem or from a company that sells the OS.
 
