@@ -43,7 +43,7 @@
 > **Note: If too generic, then it is meaningless. Give hints : how to improve the impact?**
 
 ## Does the guideline explicitly refer to the handbook? To which part of the deliverable is it relevant (e.g., chapter of D1.2/D1.3)?
-> If no, what part of D1.2/D1.3 should it refer to.
+> If no, what parts of D1.2/D1.3 should it refer to.
 > You must evaluate and give a clear answer to help the guideline author to create a link with the handbook.
 
 ## Does the guideline specify the work done in the project that can benefit from the guideline?
