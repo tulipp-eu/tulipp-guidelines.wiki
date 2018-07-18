@@ -5,7 +5,7 @@
 | Guideline Reviewer (Name, Affiliation) | Philippe Millet, Thales |
 | Guideline Audience (Category) | OS designers, System architect |
 | Guideline Expertise (Category) | OS designers |
-| Guideline Keywords (Category) | Choice of (Real-Time) Operating System |
+| Guideline Keywords (Category) | Component selection |
 
 ## Guideline advice  
 The RTOS should be chosen based on the application requirement. You need to choose the RTOS to be used based on the requirements regarding performance, safety/reliability, timing, resources utilization and required devices and services. If your design requires high performance, meaning that you need to use a multicore CPU and/or hardware accelerators (e.g. FPGAs), it is recommended to use an RTOS that supports those devices.
