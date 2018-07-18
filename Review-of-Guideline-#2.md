@@ -108,12 +108,13 @@ The advice should be to follow the methodology.
 
 2. **Insights that led to the guideline**: 
 The current insight: 
-> This recommendation is based on theoretical and experimental background information regarding real-time systems for critical applications.
+`This recommendation is based on theoretical and experimental background information regarding real-time systems for critical applications.`
 
 Is not actually an insight...
 I propose the following:
+
 _Former embedded application where developed "bare metal", i.e. directly on the hard. 
-While this allows to directly access the hardware, it does not abstract it which lead to the need to completely redo the application when changing the hardware. 
+While this allows to directly access the hardware, it does not abstract it which lead to the need to completely redo the application when changing the hardware.
 With time, libraries can be defined with the most used elements but it is still difficult to manage their consistency.
 Operating systems are more and more used in the embedded application domain while it allows to abstract the hardware and capitalize from the number of application using it, which in turn makes it more and more reliable.
 There are a lot of available operating systems and one can even still choose to develop the application bare metal.
