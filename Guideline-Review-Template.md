@@ -36,6 +36,11 @@
 
 > **Note: Only the categories listed above are allowed**
 
+## Are the keywords well selected?
+> Keywords are one of the following (only the name of the category should appear):
+> * **Component selection:** The guidelines is dealing with the choice of a component. 
+> The component can be hardware (e.g. a chip, an interface...) or software (e.g. an OS, a library, an API...) or both (e.g. a protocol)
+
 ## Are parts of the guideline too generic or too specific?
 
 1. Please use a numbered list to refer to requested changes
