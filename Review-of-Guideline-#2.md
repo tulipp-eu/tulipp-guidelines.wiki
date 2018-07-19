@@ -32,25 +32,25 @@ It was `Choice of (Real-Time) Operating System`, and I changed it into `Componen
 
 2. There must be a clear view of the choices for the users. What OS they can use? What are the benefit from each of them?
 
-Some information can be used or extracted from the Real-Time Operating system page on Wikipedia ([here](https://en.wikipedia.org/wiki/Real-time_operating_system)).
+    Some information can be used or extracted from the Real-Time Operating system page on Wikipedia ([here](https://en.wikipedia.org/wiki/Real-time_operating_system)).
 
-* The guideline should exhibit a **methodology** that helps in the OS selection.
+    * The guideline should exhibit a **methodology** that helps in the OS selection.
 
-* The **application domain** should be taken into account while it will require libraries that might be already ported to a given operating system.
+    * The **application domain** should be taken into account while it will require libraries that might be already ported to a given operating system.
 
-* The **type of supported hardware** is very important too.
+    * The **type of supported hardware** is very important too.
 
-* The **ease of porting from Linux** to the operating system (i.e. the OS APIs) must also be explained.
+    * The **ease of porting from Linux** to the operating system (i.e. the OS APIs) must also be explained.
 
-* The **memory footprints**: this is linked with the supported hardware. Smaller memory size restricts the number of OS one can use.
+    * The **memory footprints**: this is linked with the supported hardware. Smaller memory size restricts the number of OS one can use.
 
-* The **latency**: this is linked with the application. The capability to guaranty latencies and/or real-time deadlines can be critical for some applications, e.g. in real-time medical imaging.
+    * The **latency**: this is linked with the application. The capability to guaranty latencies and/or real-time deadlines can be critical for some applications, e.g. in real-time medical imaging.
 
-* **European Solution**: This is also to be taken into consideration because it can allow faster interaction with European partners but also it removes ITAR or other American controls.
+    * **European Solution**: This is also to be taken into consideration because it can allow faster interaction with European partners but also it removes ITAR or other American controls.
 
-* **Price & License**: is often a important factor together with the license because it can impact what the customer can do with the operating system and impacts the final production costs. One selection criteria must be the availability of evaluation licenses.
+    * **Price & License**: is often a important factor together with the license because it can impact what the customer can do with the operating system and impacts the final production costs. One selection criteria must be the availability of evaluation licenses.
 
-* **Support**: for critical applications and industrial applications the support from the vendor is crucial. Or at least there must be an expert somewhere that can answer the questions. One way is to have a in-house expert that will spend time, take the knowledge and understand the OS as if he created it. Another way is to have support, either from an ecosystem or from a company that sells the OS.
+    * **Support**: for critical applications and industrial applications the support from the vendor is crucial. Or at least there must be an expert somewhere that can answer the questions. One way is to have a in-house expert that will spend time, take the knowledge and understand the OS as if he created it. Another way is to have support, either from an ecosystem or from a company that sells the OS.
 
 3. Figures must be given in the deliverable to characterize the available operating systems. The guideline should describe how to use the figures in order to select the OS. 
 I feel confident that HipperOS has that kind of information because it is critical for the company to be able to convince customers that the OS is better than the others.
