@@ -88,16 +88,16 @@ The advice should be short and would be to follow the methodology proposed in ou
 The current insight: 
 `This recommendation is based on theoretical and experimental background information regarding real-time systems for critical applications.`
 
-Is not actually an insight...
-I propose the following:
+    Is not actually an insight...
+    I propose the following:
 
-_Former embedded application where developed "bare metal", i.e. directly on the hard. 
-While this allows to directly access the hardware, it does not abstract it which lead to the need to completely redo the application when changing the hardware.
-With time, libraries can be defined with the most used elements but it is still difficult to manage their consistency.
-Operating systems are more and more used in the embedded application domain while it allows to abstract the hardware and capitalize from the number of application using it, which in turn makes it more and more reliable.
-There are a lot of available operating systems and one can even still choose to develop the application bare metal.
-However when starting the development of an embedding product, one has to select the right operating system which is a difficult task while the differences between them, the key selection factors are often not clearly exhibited.
-Therefore one need key information on the available operating systems and a methodology to select the right one._
+    _Former embedded application where developed "bare metal", i.e. directly on the hard. 
+    While this allows to directly access the hardware, it does not abstract it which lead to the need to completely redo the application when changing the hardware.
+    With time, libraries can be defined with the most used elements but it is still difficult to manage their consistency.
+    Operating systems are more and more used in the embedded application domain while it allows to abstract the hardware and capitalize from the number of application using it, which in turn makes it more and more reliable.
+    There are a lot of available operating systems and one can even still choose to develop the application bare metal.
+    However when starting the development of an embedding product, one has to select the right operating system which is a difficult task while the differences between them, the key selection factors are often not clearly exhibited.
+    Therefore one need key information on the available operating systems and a methodology to select the right one._
 
 3. **Recommended implementation method of the guideline along with a solid motivation for the recommendation**:
 This is where we explain the methodology.
