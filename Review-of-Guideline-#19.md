@@ -8,8 +8,6 @@
 | Name of guideline responsible with affiliation is clearly stated | Yes |
 
 ## Is the audience of the guideline correctly specified?
-
-
 > Audience is at least one of (only the name of the category should appear):
 > * **HW designers:** Dealing with the design of the hardware platform, the components choices and 
 > the interfaces according to system requirements.  
@@ -29,9 +27,25 @@
 > 
 > **Note: Stating audiences outside of these groups is not allowed**
 
+The current specified audience is **System architect**.
+Since we are dealing with power domains and MPSoC, I would think that this advice is first indented for FPGA programmers (i.e. HW designers).
+It might be helpful though for System architects but only for them to know that this is possible. Only HW designers will have to actually deal with it and implement the power management on the device.
+
+So, I would say the following:
+| Item | Value | 
+| --- | --- | 
+| Guideline Audience (Category) | HW designers, System architect |
+
+
 ## Is the expertise required to write the guideline correctly specified?
 > **Note: Only the categories listed above are allowed**  
 
+The required expertise is currently not specified and should definitely be **HW designers**.
+
+So, I would say the following:
+| Item | Value | 
+| --- | --- | 
+| Guideline Expertise (Category) | HW designers |
 
 ## Are the keywords well selected?
 > Keywords are one of the following (only the name of the category should appear):
