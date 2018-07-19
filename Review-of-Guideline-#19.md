@@ -28,8 +28,8 @@
 > **Note: Stating audiences outside of these groups is not allowed**
 
 The current specified audience is **System architect**.
-Since we are dealing with power domains and MPSoC, I would think that this advice is first indented for FPGA programmers (i.e. HW designers).
-It might be helpful though for System architects but only for them to know that this is possible. Only HW designers will have to actually deal with it and implement the power management on the device.
+Since we are dealing with power domains and MPSoC, I would think that this advice is first indented for FPGA programmers (i.e. **HW designers**).
+It might be helpful though for System architects but only for them to know that this is possible. Only **HW designers** will have to actually deal with it and implement the power management on the device. So, they have to know it exists and how to manage it.
 
 So, I would say the following:
 
