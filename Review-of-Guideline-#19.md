@@ -96,7 +96,12 @@ This allows energy saving and should be considered and used in energy-efficient 
 _then explain what it means, what we can expect from this solution and why it is important for the platform_ 
 
 3. **Recommended implementation method of the guideline along with a solid motivation for the recommendation**:
-
+The current method is way too short.
+The method must explain what will be done:
+- at HW level to integrate the device and the impact on the other devices.
+- at OS level to use the feature and/or exhibit the feature as a service through an API to the toolchain and/or the application programmers and how to schedule it against application needs.
+- at Toolchain level to guide the user in the correct use of the hardware features.
+- at the application level to make sure the user understands the impact of these features on the application execution and performances.
 
 4. **Instantiation of the recommended implementation method in the reference platform**:
 
