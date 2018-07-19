@@ -112,8 +112,7 @@ The methodology should be explained in the book. The guideline should explain ho
 ## Other comments
 
 1. **Guideline advice**:
-We already have comments on the guideline itself.
-The advice should be to follow the methodology.
+The advice should be short and would be to follow the methodology proposed in our handbook in order to select the RTOS that best fits the application needs.
 
 2. **Insights that led to the guideline**: 
 The current insight: 
