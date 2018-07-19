@@ -16,19 +16,19 @@ I would rather think that, since this guideline goal is the selection of an oper
 
 YES!
 
-To produce a methodology for the selection of the right operating system, I think one need to understand how an operating system is made and what are the differences between the big list of available OSes.
+    To produce a methodology for the selection of the right operating system, I think one need to understand how an operating system is made and what are the differences between the big list of available OSes.
 This can only be done if you tried once to implement a real-time operating system or if you already used several of them. I recommend to keep "**OS designers:**" expertise for this guideline.
 
 ## Are the keywords well selected?
 
 No. 
 
-It was `Choice of (Real-Time) Operating System`, and I changed it into `Component selection` to have a wider spectrum of topics attached to the keyword.
+    It was `Choice of (Real-Time) Operating System`, and I changed it into `Component selection` to have a wider spectrum of topics attached to the keyword.
 
 ## Are parts of the guideline too generic or too specific?
 1. The guideline is a bit too generic. It does not help me choosing the OS. It explains a bit what should the requirements be in order to select an OS, but it keeps the reader in expectation of a real method to select the OS. E.g. why would I choose HipperOS ([link](http://www.hipperos.com/)) rather than FreeRTOS ([link](https://www.freertos.org/))? or FastOS ([link](https://crd.lbl.gov/departments/computer-science/CLaSS/research/fastos/))? or PikeOS ([link](https://www.sysgo.com/products/pikeos-hypervisor/rtos-technology/))? or Integrity ([link](https://www.ghs.com/RTOSLeader.html))? or Zephyr ([link](https://www.zephyrproject.org/))?
 
-A list of RTOS is available on Wikipedia ([here](https://en.wikipedia.org/wiki/Comparison_of_real-time_operating_systems)). This list can be used as a bootstrap for our own list of OS selection criteria.
+    A list of RTOS is available on Wikipedia ([here](https://en.wikipedia.org/wiki/Comparison_of_real-time_operating_systems)). This list can be used as a bootstrap for our own list of OS selection criteria.
 
 2. There must be a clear view of the choices for the users. What OS they can use? What are the benefit from each of them?
 
