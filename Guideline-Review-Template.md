@@ -59,6 +59,7 @@
 > If no, do you have any suggestions on how the project can benefit from these insights?
 
 ## Other comments
+> **Note: give detailed comments on each part. You can also add other comments as additional list elements**
 
 1. **Guideline advice**:
 
