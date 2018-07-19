@@ -40,14 +40,12 @@ This can only be done if you tried once to implement a real-time operating syste
 
 ## Are the keywords well selected?
 > Keywords are one of the following (only the name of the category should appear):
-> * **Component selection:** The guidelines is dealing with the choice of a component. 
+> * **Component selection:** The guideline is dealing with the choice of a component. 
 > The component can be hardware (e.g. a chip, an interface...) or software (e.g. an OS, a library, an API...) or both (e.g. a protocol)
 
 No. 
 
-It was `Choice of (Real-Time) Operating System`, and I changed it into `Component selection`.
-To this end, I started with creating a list of keywords. 
-So we currently have only one keyword but it will grow as we review guidelines.
+It was `Choice of (Real-Time) Operating System`, and I changed it into `Component selection` to have a wider spectrum of topics attached to the keyword.
 
 ## Are parts of the guideline too generic or too specific?
 > **Note: If too specific, also check and add advices : how the guideline could be extended?**
