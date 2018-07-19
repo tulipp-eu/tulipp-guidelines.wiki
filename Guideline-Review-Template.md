@@ -60,4 +60,16 @@
 
 ## Other comments
 
-1. Please use a numbered list to refer to requested changes
+1. **Guideline advice**:
+
+2. **Insights that led to the guideline**: 
+
+3. **Recommended implementation method of the guideline along with a solid motivation for the recommendation**:
+
+4. **Instantiation of the recommended implementation method in the reference platform**:
+
+5. **Evaluation of the guideline in reference applications**:
+
+6. **References**: 
+
+7. Please use a numbered list to refer to other requested changes
