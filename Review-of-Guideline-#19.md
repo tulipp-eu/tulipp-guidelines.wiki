@@ -32,6 +32,7 @@ Since we are dealing with power domains and MPSoC, I would think that this advic
 It might be helpful though for System architects but only for them to know that this is possible. Only HW designers will have to actually deal with it and implement the power management on the device.
 
 So, I would say the following:
+
 | Item | Value | 
 | --- | --- | 
 | Guideline Audience (Category) | HW designers, System architect |
@@ -43,6 +44,7 @@ So, I would say the following:
 The required expertise is currently not specified and should definitely be **HW designers**.
 
 So, I would say the following:
+
 | Item | Value | 
 | --- | --- | 
 | Guideline Expertise (Category) | HW designers |
