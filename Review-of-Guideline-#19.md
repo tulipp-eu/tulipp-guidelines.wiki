@@ -106,11 +106,11 @@ The method must explain what will be done:
 4. **Instantiation of the recommended implementation method in the reference platform**:
 The current text does not explain what we have done concretely in the project to make use of the hardware power optimization features.
 
-The first thing here would be to explain that we have chosen the Zynq MPSoC because it has this HW feature.
+    The first thing here would be to explain that we have chosen the Zynq MPSoC because it has this HW feature.
 
-Then we must explain that we have chosen the HipperOS operating system because it can handle heterogeneous many-core architectures with accelerators, has a low-memory footprint AND can handle hardware power-management features. Dedicated drivers have been written for the MPSoC and the HipperOS power-management services are using these HW features. 
+    Then we must explain that we have chosen the HipperOS operating system because it can handle heterogeneous many-core architectures with accelerators, has a low-memory footprint AND can handle hardware power-management features. Dedicated drivers have been written for the MPSoC and the HipperOS power-management services are using these HW features. 
 
-The HipperOS power-management API can be used by the user, but it is preferred to make use of the toolchain that will guide the user and evaluate the impact of a given power configuration for the application execution.
+    The HipperOS power-management API can be used by the user, but it is preferred to make use of the toolchain that will guide the user and evaluate the impact of a given power configuration for the application execution.
 
 5. **Evaluation of the guideline in reference applications**:
 We must explain how it was used in the three use cases and display some energy or power measurement results before using the HW feature and after making use of it.
