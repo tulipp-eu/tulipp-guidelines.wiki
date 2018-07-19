@@ -36,6 +36,7 @@ The page should look like this (Categories are defined in the [[guideline review
 > ## Evaluation of the guideline in reference applications
 > ## References
 > > **Hint: place two spaces at the end of the line to have a line break!**  
+
 > <a name="Hirschmueller2008">[1]</a> Hrischmueller, H., "Stereo Processing by Semi-Global Matching and Mutual Information", Transactions on Pattern Analysis and Machine Intelligence (TPAMI), IEEE, vol. 30, pp. 328-341, 2008.  
 > <a name="wp482-zu-pwr-perf-pdf">[2]</a> [Managing Power and Performance with the Zynq UltraScale+ MPSoC (.PDF)](https://www.xilinx.com/support/documentation/white_papers/wp482-zu-pwr-perf.pdf)  
 > [Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Guideline-Review-Template)  
