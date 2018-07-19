@@ -34,11 +34,12 @@ So, I would say the following:
 
 I think it is better to have the final goal as a keyword.
 What we want is to improve the power efficiency of our platform.
-Therefore I created the keyword **Power efficiency** and I recommend this one to replace the two previous ones (power optimization, power measurement) that are means to achieve the final goal.
+Therefore I created the keyword **Energy efficiency** and I recommend this one to replace the two previous ones (power optimization, power measurement) that are means to achieve the final goal.
+I chose energy rather than power for it is not important for battery to be able to save power but more important to save energy, the power being the time derivative of the energy. 
 
 | Item | Value | 
 | --- | --- | 
-| Guideline Keywords (Category) | Power efficiency |
+| Guideline Keywords (Category) | Energy efficiency |
 
 ## Are parts of the guideline too generic or too specific?
 > **Note: If too specific, also check and add advices : how the guideline could be extended?**
@@ -48,7 +49,7 @@ The guideline is at the same time too generic and too specific.
 
 **Too specific** because it only speaks about MPSoC while this technology must also exists in other devices. MPSoC should only be cited as an example.
 
-**Too generic** because it does not say much about the technic. We barely understand what we have to do. There is a reference document but does not explain what are the impact on the application and the system.
+**Too generic** because it does not say much about the technic. We barely understand what we have to do. There is a reference document but does not explain what are the impact on the application and the system. The guideline should go beyond just explaining the MPSoC hardware features and explain how to include power isolation in a platform and the impact on the platform and the application. The reader should understand why it is good to use it, what he has to do to use it and what are the impact on the whole platform design + application implementation. If the guideline explain that, then, it is definitely useful for both HW designer AND System architects. I still believe HW designer expertise only is required as only the impact of the hardware features on the other layers have to be exhibited in this guideline. Additional expertise (OS, Toolchain and maybe also System) will be needed to write how to deal with these impacts in the Tulipp handbook (i.e. D1.3).
 
 ## Does the guideline explicitly refer to the handbook? To which part of the deliverable is it relevant (e.g., chapter of D1.2/D1.3)?
 > If no, what parts of D1.2/D1.3 should it refer to.
@@ -75,7 +76,11 @@ It is also to be decided by the author if it would be worth explaining how the h
 ## Does the guideline specify the work done in the project that can benefit from the guideline?
 > If no, do you have any suggestions on how the project can benefit from these insights?
 
-
+No. There is nothing in the guideline that explain how it was used in the project to improve power efficiency.
+To benefit from these insights:
+1. the OS must have a clear API to manage power and schedule it according to the application needs
+2. The toolchain must help / guide the application programmer to use correctly (meaning at the right place) the API to configure the chip power management features.
+3. The use case owners in Tulipp should evaluate the power management HW features and OS services against their application requirements and show how much energy has been saved 
 
 ## Other comments
 
