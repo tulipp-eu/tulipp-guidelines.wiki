@@ -37,9 +37,12 @@
 > **Note: Only the categories listed above are allowed**
 
 ## Are the keywords well selected?
+> > **Note: Each time we use a new keyword, it must be added to the template to be shared by the guideline reviewers
+
 > Keywords are one of the following (only the name of the category should appear):
 > * **Component selection:** The guideline is dealing with the choice of a component. 
 > The component can be hardware (e.g. a chip, an interface...) or software (e.g. an OS, a library, an API...) or both (e.g. a protocol)
+> * **Power efficiency:** The guideline is dealing with improving what the platform can achieve with the lowest possible power consumption. To this end one will have to measure power consumption, evaluate time spent to process functions. One will also have to understand power optimization like DVFS or isolation of power domains.
 
 ## Are parts of the guideline too generic or too specific?
 
