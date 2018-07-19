@@ -11,27 +11,8 @@
 I would rather think that, since this guideline goal is the selection of an operating system, the audience should be only "**System architects**".
 "OS designers" should not have to follow a selection methodology because they do produce an OS, so they don't have to select anything.
 
-> Audience is at least one of (only the name of the category should appear):
-> * **HW designers:** Dealing with the design of the hardware platform, the components choices and 
-> the interfaces according to system requirements.  
-> * **OS designers:** Dealing with the operating system design and development facing the need to 
-> bring standard APIs for applications and making the OS work on the hardware platform while 
-> bringing the application the means to efficiently control the hardware behaviour. 
-> * **Toolchain designers:** Dealing with the application developers. They must bring a 
-> comprehensive tool that allows the application designer to efficiently map the application on 
-> the hardware. 
-> * **Application developers:** Knowing the algorithms behind an application and having the ability to 
-> develop the code on the chosen hardware. They understand the complete stack and can make 
-> use of the tool to develop faster the application.
-> * **System architects:** Dealing with the whole system definition from the definition of the 
-> constraints that comes from the final product, having in mind the targeted price of the solution 
-> and able to understand integration issues that come with any choice from the other four 
-> groups. 
-> 
-> **Note: Stating audiences outside of these groups is not allowed**
-
 ## Is the expertise required to write the guideline correctly specified?
-> **Note: Only the categories listed above are allowed**
+
 
 YES!
 
@@ -39,17 +20,12 @@ To produce a methodology for the selection of the right operating system, I thin
 This can only be done if you tried once to implement a real-time operating system or if you already used several of them. I recommend to keep "**OS designers:**" expertise for this guideline.
 
 ## Are the keywords well selected?
-> Keywords are one of the following (only the name of the category should appear):
-> * **Component selection:** The guideline is dealing with the choice of a component. 
-> The component can be hardware (e.g. a chip, an interface...) or software (e.g. an OS, a library, an API...) or both (e.g. a protocol)
 
 No. 
 
 It was `Choice of (Real-Time) Operating System`, and I changed it into `Component selection` to have a wider spectrum of topics attached to the keyword.
 
 ## Are parts of the guideline too generic or too specific?
-> **Note: If too specific, also check and add advices : how the guideline could be extended?**
-> **Note: If too generic, then it is meaningless. Give hints : how to improve the impact?**
 1. The guideline is a bit too generic. It does not help me choosing the OS. It explains a bit what should the requirements be in order to select an OS, but it keeps the reader in expectation of a real method to select the OS. E.g. why would I choose HipperOS ([link](http://www.hipperos.com/)) rather than FreeRTOS ([link](https://www.freertos.org/))? or FastOS ([link](https://crd.lbl.gov/departments/computer-science/CLaSS/research/fastos/))? or PikeOS ([link](https://www.sysgo.com/products/pikeos-hypervisor/rtos-technology/))? or Integrity ([link](https://www.ghs.com/RTOSLeader.html))? or Zephyr ([link](https://www.zephyrproject.org/))?
 
 A list of RTOS is available on Wikipedia ([here](https://en.wikipedia.org/wiki/Comparison_of_real-time_operating_systems)). This list can be used as a bootstrap for our own list of OS selection criteria.
@@ -82,9 +58,6 @@ I feel confident that HipperOS has that kind of information because it is critic
 4. The recommendations are too generic. Concrete examples should be given to clearly explain what to do. For instance in the second paragraph: `If your design needs a high degree of reliability`, what is meant with high degree of reliability? If relevant, one could refer to safety integrity level (SIL) ([link](https://en.wikipedia.org/wiki/Safety_integrity_level)), avionic software DO-178B ([link](https://en.wikipedia.org/wiki/DO-178B)), medical software ([link.1](https://en.wikipedia.org/wiki/Medical_software), [link.2](https://en.wikipedia.org/wiki/IEC_62304), [link.3](https://en.wikipedia.org/wiki/ISO_13485)),  and/or explain how to determine the degree of reliability. In the guideline text it is not clear if we really mean reliability or safety.
 
 ## Does the guideline explicitly refer to the handbook? To which part of the deliverable is it relevant (e.g., chapter of D1.2/D1.3)?
-> If no, what parts of D1.2/D1.3 should it refer to.
-> You must evaluate and give a clear answer to help the guideline author to create a link with the handbook.
-
 The guideline definitely refers to the chapter 4 of D1.2 & D1.3.
 1. Both the chapter and the guideline must be extended.
 Refer to the comments above.
@@ -99,7 +72,6 @@ At this stage, we will not evaluate ALL the possible OS. We should have selected
 5. Implement the critical parts of the application to validate the OS choice.
 
 ## Does the guideline specify the work done in the project that can benefit from the guideline?
-> If no, do you have any suggestions on how the project can benefit from these insights?
 
 YES!
 
