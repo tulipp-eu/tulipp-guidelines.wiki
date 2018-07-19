@@ -28,5 +28,5 @@ TULIPP project applications X, Y and Z avoid the full-power domain entirely, and
 TODO.
 
 # References
-[Managing Power and Performance with the Zynq UltraScale+ MPSoC (.PDF)](https://www.xilinx.com/support/documentation/white_papers/wp482-zu-pwr-perf.pdf)
-[Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%2319)
+* [Managing Power and Performance with the Zynq UltraScale+ MPSoC (.PDF)](https://www.xilinx.com/support/documentation/white_papers/wp482-zu-pwr-perf.pdf)
+* [Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%2319)
