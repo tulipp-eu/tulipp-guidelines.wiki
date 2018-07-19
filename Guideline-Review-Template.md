@@ -38,7 +38,7 @@
 
 ## Are the keywords well selected?
 > > **Note: Each time we use a new keyword, it must be added to the template to be shared by the guideline reviewers
-
+>
 > Keywords are one of the following (only the name of the category should appear):
 > * **Component selection:** The guideline is dealing with the choice of a component. 
 > The component can be hardware (e.g. a chip, an interface...) or software (e.g. an OS, a library, an API...) or both (e.g. a protocol)
