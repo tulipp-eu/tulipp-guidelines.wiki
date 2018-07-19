@@ -51,8 +51,10 @@ So, I would say the following:
 
 ## Are the keywords well selected?
 > Keywords are one of the following (only the name of the category should appear):
-> * **Component selection:** The guidelines is dealing with the choice of a component. 
+> * **Component selection:** The guideline is dealing with the choice of a component. 
 > The component can be hardware (e.g. a chip, an interface...) or software (e.g. an OS, a library, an API...) or both (e.g. a protocol)
+
+
 
 ## Are parts of the guideline too generic or too specific?
 > **Note: If too specific, also check and add advices : how the guideline could be extended?**
