@@ -1,19 +1,20 @@
+## Guideline Information 
+| Item | Value | 
+| --- | --- | 
+| Guideline Responsible (Name, Affiliation) | Magnus Jahre, NTNU |
+| Guideline Reviewer (Name, Affiliation) | Philippe Millet, Thales |
+| Guideline Audience (Category) | System architect |
+| Guideline Expertise (Category) |  |
+| Guideline Keywords (Category) | Power optimization |
+
 # Guideline advice 
 
 Isolate functionality to power domains to reduce power consumption
  
 # Category of the guideline, keywords
 - Power measurement
-- power optimization
+- 
 
-# Audience of the guideline
-- System architect
-
-# Author and guideline responsible
-- Magnus Jahre (NTNU)
-
-# Guideline reviewers
-- Philippe Millet (THL)
 
 # Insights that led to the guideline  
 
