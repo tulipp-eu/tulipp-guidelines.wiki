@@ -42,7 +42,7 @@
 > Keywords are one of the following (only the name of the category should appear):
 > * **Component selection:** The guideline is dealing with the choice of a component. 
 > The component can be hardware (e.g. a chip, an interface...) or software (e.g. an OS, a library, an API...) or both (e.g. a protocol)
-> * **Power efficiency:** The guideline is dealing with improving what the platform can achieve with the lowest possible power consumption. To this end one will have to measure power consumption, evaluate time spent to process functions. One will also have to understand power optimization like DVFS or isolation of power domains.
+> * **Energy efficiency:** The guideline is dealing with improving what the platform can achieve with the lowest possible energy consumption. This is often referred as power saving but the main idea is to get longer time of use on batteries.  Energy is then preferred to power for, the power being the time derivative of the energy, energy saving is what will allow the system to work longer with a given amount of energy in its batteries. To this end one will have to measure and monitor power consumption over time, evaluate time spent to process functions to extract the efficiency of the platform in the execution of each function. One will also have to understand power optimization like DVFS or isolation of power domains.
 
 ## Are parts of the guideline too generic or too specific?
 
