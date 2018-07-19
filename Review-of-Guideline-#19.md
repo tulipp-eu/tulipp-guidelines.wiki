@@ -92,7 +92,7 @@ I would write a more generic insight to explain how we come to consider power do
 It should not only refer to MPSoC but explain that the versatility of the boards and chips have produced solution that can deliver computing performances but became, at the same time, more energy hungry because many parts are still getting power and clock while they are not used 100% of the time. Several chips vendors are now implementing power isolation features that allows the application to only switch on the required parts and can even use different voltage and frequency parameters on different parts of the chip. 
 This allows energy saving and should be considered and used in energy-efficient platforms.
 
-For instance, Zynq UltraScale+ MPSoC has three power domains -- full-power, low-power, and PL domains....
+    For instance, Zynq UltraScale+ MPSoC has three power domains -- full-power, low-power, and PL domains....
 _then explain what it means, what we can expect from this solution and why it is important for the platform_ 
 
 3. **Recommended implementation method of the guideline along with a solid motivation for the recommendation**:
