@@ -39,5 +39,5 @@ Implementation Examples are provided in the referenced Guide above.
 While Implementing the SGM-Algorithm, inlining Subfunctions has been a solid method for exporting code into subroutines without hurting the pipeline. They can be used to help stucturizing the code.
 
 # References
-
+[Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%2332)
 
