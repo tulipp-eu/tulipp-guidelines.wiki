@@ -64,35 +64,35 @@ If D1.3 include a section about code optimization, it would also be a right plac
 ## Other comments
 
 1. **Guideline advice**:
-Is short but I would state that it deals with FPGA, may be even Xilinx FPGA.
-When I first read the guideline, I only understood we speak about FPGA when I came to read the Recommended implementation method. We might also state that in the title, replacing _"Ensure Dataflow by using Inline Subfunctions"_ by _"Ensure Dataflow in **FPGA** by using **HLS** Inline Subfunctions"_
+    Is short but I would state that it deals with FPGA, may be even Xilinx FPGA.
+    When I first read the guideline, I only understood we speak about FPGA when I came to read the Recommended implementation method. We might also state that in the title, replacing _"Ensure Dataflow by using Inline Subfunctions"_ by _"Ensure Dataflow in **FPGA** by using **HLS** Inline Subfunctions"_
 
 2. **Insights that led to the guideline**: 
-The insights section is good. I would keep it the way it is, but I would also add some information to explain how one can come to the idea that the cause of the problem is a broken dataflow pipeline.
+    The insights section is good. I would keep it the way it is, but I would also add some information to explain how one can come to the idea that the cause of the problem is a broken dataflow pipeline.
 
-It is not clear if there is a message during synthesis or any step to produce the bitstream or if it is only at execution time that we see the problem. Is it possible to see the problem through any report, or during simulation?
+    It is not clear if there is a message during synthesis or any step to produce the bitstream or if it is only at execution time that we see the problem. Is it possible to see the problem through any report, or during simulation?
 
 3. **Recommended implementation method of the guideline along with a solid motivation for the recommendation**:
-The current text explains what to do to inline a subfunction and what might be the drawbacks.
+    The current text explains what to do to inline a subfunction and what might be the drawbacks.
 
-The reference given in this part should be moved to the Reference section of the guideline.
-I could also be good to explain how to see that the pipeline is broken and how we can know that the guideline will be useful.
+    The reference given in this part should be moved to the Reference section of the guideline.
+    I could also be good to explain how to see that the pipeline is broken and how we can know that the guideline will be useful.
 
 4. **Instantiation of the recommended implementation method in the reference platform**:
-The current text does not explain what we have done concretely in the project to make use of the guideline.
-It guides the reader again to the Xilinx example, but here, it should be explained what has been done "in the reference platform".
+    The current text does not explain what we have done concretely in the project to make use of the guideline.
+    It guides the reader again to the Xilinx example, but here, it should be explained what has been done "in the reference platform".
 
-As I understand the guideline, since it deals with how to implement the application, there is no actual implementation in the reference platform.
+    As I understand the guideline, since it deals with how to implement the application, there is no actual implementation in the reference platform.
 
-However, is there something done in the toolchain? It is taken into account in the toolchain?
+    However, is there something done in the toolchain? It is taken into account in the toolchain?
 
-- If yes: Then we must tell how.
-- If no: Then we must tell why and if it will be implemented one day or taken into account.
+    - If yes: Then we must tell how.
+    - If no: Then we must tell why and if it will be implemented one day or taken into account.
 
 5. **Evaluation of the guideline in reference applications**:
 This guideline is actually used in a use case: A GOOD POINT!
 
-It could be good to explain the gain we have had using the recommendation of this guideline: processing time or what ever the KPI is should be given before and after using the guideline on the concrete example of one of the use case (the UAV use case here).
+    It could be good to explain the gain we have had using the recommendation of this guideline: processing time or what ever the KPI is should be given before and after using the guideline on the concrete example of one of the use case (the UAV use case here).
 
 6. **References**: 
 The Xilinx document should be referenced here.
