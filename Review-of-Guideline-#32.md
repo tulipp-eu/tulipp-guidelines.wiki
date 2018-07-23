@@ -64,7 +64,8 @@ If D1.3 include a section about code optimization, it would also be a right plac
 ## Other comments
 
 1. **Guideline advice**:
-    Is short but I would state that it deals with FPGA, may be even Xilinx FPGA.
+    Is short, so it is good, but I would state that it deals with FPGA, may be even Xilinx FPGA.
+
     When I first read the guideline, I only understood we speak about FPGA when I came to read the Recommended implementation method. We might also state that in the title, replacing _"Ensure Dataflow by using Inline Subfunctions"_ by _"Ensure Dataflow in **FPGA** by using **HLS** Inline Subfunctions"_
 
 2. **Insights that led to the guideline**: 
