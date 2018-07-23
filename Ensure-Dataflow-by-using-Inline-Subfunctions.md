@@ -38,3 +38,5 @@ While Implementing the SGM-Algorithm, inlining Subfunctions has been a solid met
 ## References
 [Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%2332)
 
+## Related guidelines
+none  
