@@ -35,7 +35,6 @@ void func0(int *input, int *output) {
 
 }
 
-}
 </code></pre>
 
 # Instantiation of the recommended implementation method in the reference platform  
