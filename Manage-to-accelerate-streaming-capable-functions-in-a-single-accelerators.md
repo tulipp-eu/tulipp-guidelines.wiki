@@ -26,9 +26,9 @@ static int buffer[PIXELS];
 #pragma HLS STREAM variable = buffer depth = 512
 
 #pragma HLS DATAFLOW
-
+<pre><code>
 func1 (input, buffer);
-
+</code></pre>
 func2(buffer, output);
 
 }
