@@ -54,4 +54,8 @@ This will be implemented in the automotive use case when hardware acceleration w
 
 It will be evaluated when it has been done.
 
-# References
+## References
+[Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%238)  
+
+## Related guidelines
+none  
