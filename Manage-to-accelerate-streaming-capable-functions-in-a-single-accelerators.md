@@ -28,9 +28,9 @@ static int buffer[PIXELS];
 #pragma HLS DATAFLOW
 <pre><code>
 func1 (input, buffer);
-</code></pre>
-func2(buffer, output);
 
+func2(buffer, output);
+</code></pre>
 }
 
 }
