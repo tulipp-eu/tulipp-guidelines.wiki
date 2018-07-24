@@ -20,8 +20,8 @@ This problem can be solved by connecting the functions within a single accelerat
 The different functions are designed to be streaming capable using the DATFLOW pragma and can be connected to each other with a FIFO. The following code example shows how to connect the streaming capable functions func1 and func2.
 
 <pre><code>
-void func0(int *input, int *output) {
-
+void func0(int *input, int *output) 
+{
     static int buffer[PIXELS];
 #pragma HLS STREAM variable = buffer depth = 512
 
