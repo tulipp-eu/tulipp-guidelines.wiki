@@ -32,7 +32,6 @@ void func0(int *input, int *output) {
     func1 (input, buffer);
 
     func2(buffer, output);
-
 }
 
 </code></pre>
