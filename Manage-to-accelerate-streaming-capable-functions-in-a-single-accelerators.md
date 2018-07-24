@@ -1,17 +1,14 @@
+## Guideline Information 
+| Item | Value | 
+| --- | --- | 
+| Guideline Responsible (Lester Kalms, TUD) | |
+| Guideline Reviewer (Magnus Jahre, NTNU) |  |
+| Guideline Audience (Application developers) |  |
+| Guideline Expertise (Toolchain designers) |  |
+| Guideline Keywords (Energy efficiency, Code optimization) |  |
+
 # Guideline advice  
 Fuse as much streaming capable functions into a single accelerator as possible, to reduce the resource and latency overhead.
-
-# Category of the guideline, keywords
-- Code optimization
-
-# Audience of the guideline
-- Toolchain designers
-
-# Author and guideline responsible
-- Lester Kalms (TUD)
-
-# Guideline reviewers
-- Magnus Jahre (NTNU)
 
 # Insights that led to the guideline  
 Streaming between functions reduces the memory bandwidth consumption and decreases the computation time for applications implemented of FPGAs.
