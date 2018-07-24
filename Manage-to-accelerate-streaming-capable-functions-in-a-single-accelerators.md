@@ -1,11 +1,11 @@
 ## Guideline Information 
 | Item | Value | 
 | --- | --- | 
-| Guideline Responsible (Lester Kalms, TUD) | |
-| Guideline Reviewer (Magnus Jahre, NTNU) |  |
-| Guideline Audience (Application developers) |  |
-| Guideline Expertise (Toolchain designers) |  |
-| Guideline Keywords (Energy efficiency, Code optimization) |  |
+| Guideline Responsible (Name, Affiliation) | Lester Kalms, TUD |
+| Guideline Reviewer (Name, Affiliation) | Magnus Jahre, NTNU |
+| Guideline Audience (Category) | Application developers |
+| Guideline Expertise (Category) | Toolchain designers |
+| Guideline Keywords (Category) | Energy efficiency, Code optimization |
 
 # Guideline advice  
 Fuse as much streaming capable functions into a single accelerator as possible, to reduce the resource and latency overhead.
