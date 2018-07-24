@@ -19,6 +19,8 @@ This problem can be solved by connecting the functions within a single accelerat
 # Recommended implementation method of the guideline along with a solid motivation for the recommendation  
 The different functions are designed to be streaming capable using the DATFLOW pragma and can be connected to each other with a FIFO. The following code example shows how to connect the streaming capable functions func1 and func2.
 
+<pre><code>
+
 void func0(int *input, int *output) {
 
 static int buffer[PIXELS];
@@ -26,14 +28,15 @@ static int buffer[PIXELS];
 #pragma HLS STREAM variable = buffer depth = 512
 
 #pragma HLS DATAFLOW
-<pre><code>
+
 func1 (input, buffer);
 
 func2(buffer, output);
-</code></pre>
+
 }
 
 }
+</code></pre>
 
 # Instantiation of the recommended implementation method in the reference platform  
 Implementation examples are provided by the image processing library.
