@@ -2,8 +2,8 @@
 | Item | Value | 
 | --- | --- | 
 | Guideline Number | 16 |
-| Guideline Responsible (Name, Affiliation) | Sebastian Monka, FHG |
-| Guideline Reviewer (Name, Affiliation) | Timoteo García Bertoa, SUN |
+| Guideline Responsible (Name, Affiliation) | Sebastian Monka, Fraunhofer |
+| Guideline Reviewer (Name, Affiliation) | Timoteo García Bertoa, Sundance |
 | Guideline Audience (Category) | HW designers, System architect |
 | Guideline Expertise (Category) | TBD |
 | Guideline Keywords (Category) | testing, drones, project management, time management |
