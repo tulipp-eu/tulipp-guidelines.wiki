@@ -48,6 +48,7 @@
 > * **Energy efficiency:** The guideline is dealing with improving what the platform can achieve with the lowest possible energy consumption. This is often referred as power saving but the main idea is to get longer time of use on batteries.  Energy is then preferred to power for, the power being the time derivative of the energy, energy saving is what will allow the system to work longer with a given amount of energy in its batteries. To this end one will have to measure and monitor power consumption over time, evaluate time spent to process functions to extract the efficiency of the platform in the execution of each function. One will also have to understand power optimization like DVFS or isolation of power domains.
 > * **Code Optimisation:** The guideline is dealing with the optimisation of source code. 
 > The source code can be either C, assembly as well as VHDL or Verilog. Optimisation can refer to executing faster or consuming less energy or less power.
+> * **FPGA:** The guideline is dealing with FPGA technology.
 
 ## Are parts of the guideline too generic or too specific?
 
