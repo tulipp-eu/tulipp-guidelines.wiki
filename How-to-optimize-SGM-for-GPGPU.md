@@ -3,7 +3,7 @@
 | --- | --- | 
 | Guideline Number | 24 |
 | Guideline Responsible (Name, Affiliation) | Boitumelo Ruf, Fraunhofer |
-| Guideline Reviewer (Name, Affiliation) | Magnus Peterson, SYN |
+| Guideline Reviewer (Name, Affiliation) | Magnus Peterson, Synective Labs |
 | Guideline Audience (Category) | Application developers |
 | Guideline Expertise (Category) | TBD |
 | Guideline Keywords (Category) | code optimization, SGM, GPGPU |
