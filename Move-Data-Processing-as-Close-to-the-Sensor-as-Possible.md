@@ -1,6 +1,7 @@
 ## Guideline Information 
 | Item | Value | 
 | --- | --- | 
+| Guideline Number | 4 |
 | Guideline Responsible (Name, Affiliation) | Lester Kalms, TUD |
 | Guideline Reviewer (Name, Affiliation) | Magnus Peterson, SYN |
 | Guideline Audience (Category) | System architects, Application developers |
@@ -34,3 +35,7 @@ If available, use on-board methods provided by the hardware manufacturer. For ex
 This shows that moving the sensor as close as possible to the data processing – combined with simple optimizations – can improve your system.
 
 ## References
+[Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%234)  
+
+## Related guidelines
+none  
