@@ -2,7 +2,7 @@
 | Item | Value | 
 | --- | --- | 
 | Guideline Number | 6 |
-| Guideline Responsible (Name, Affiliation) | Magnus Peterson, SYN |
+| Guideline Responsible (Name, Affiliation) | Magnus Peterson, Synective Labs |
 | Guideline Reviewer (Name, Affiliation) | Ariel Podlubne, TUD |
 | Guideline Audience (Category) | Toolchain designers, Application developers |
 | Guideline Expertise (Category) | TBD |
