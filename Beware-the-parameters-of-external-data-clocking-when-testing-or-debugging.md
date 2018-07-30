@@ -2,8 +2,8 @@
 | Item | Value | 
 | --- | --- | 
 | Guideline Number | 20 |
-| Guideline Responsible (Name, Affiliation) | Timoteo García Bertoa, SUN |
-| Guideline Reviewer (Name, Affiliation) | Magnus Peterson, SYN |
+| Guideline Responsible (Name, Affiliation) | Timoteo García Bertoa, Sundance |
+| Guideline Reviewer (Name, Affiliation) | Magnus Peterson, Synective Labs |
 | Guideline Audience (Category) | HW designers |
 | Guideline Expertise (Category) | TBD |
 | Guideline Keywords (Category) | Debugging, testing |
