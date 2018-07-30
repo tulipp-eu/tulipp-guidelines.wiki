@@ -1,4 +1,14 @@
-# Guideline advice
+## Guideline Information 
+| Item | Value | 
+| --- | --- | 
+| Guideline Number | 22 |
+| Guideline Responsible (Name, Affiliation) | Asbjørn Djupdal, NTNU |
+| Guideline Reviewer (Name, Affiliation) | Julian Haase, TUD |
+| Guideline Audience (Category) | Toolchain designers, Application developers |
+| Guideline Expertise (Category) | TBD |
+| Guideline Keywords (Category) | Toolchain |
+
+## Guideline advice
 
 To keep the possibilities for HW/SW partitioning as open as possible,
 compute intensive functions should be written with HLS in mind.
@@ -6,27 +16,14 @@ Optimizations for execution on a CPU or an FPGA should come towards
 the end of the application development process, after the HW/SW
 partition has been fixed.
 
-# Category of the guideline, keywords
-- Toolchain
-
-# Audience of the guideline
-- Toolchain designers
-- Application developers
-
-# Author and guideline responsible
-- Asbjørn Djupdal (NTNU)
-
-# Guideline reviewers
-- Julian Haase (TUD)
-
-# Insights that led to the guideline  
+## Insights that led to the guideline  
 
 Work on an automatic design space exploration tool has shown that it
 is non-trivial to convert a typical C function to a form suitable for
 HLS.  Manual work is typically needed, sometimes resulting in large
 rewrites.
 
-# Recommended implementation method of the guideline along with a solid motivation for the recommendation  
+## Recommended implementation method of the guideline along with a solid motivation for the recommendation  
 
 High level synthesis makes it possible to write HW modules to be
 executed on an FPGA using normal C code.  This is useful for SW
@@ -68,8 +65,12 @@ pointers.
 For further information on writing HLS compatible code, see Xilinx
 User Guide UG902. 
 
-# Instantiation of the recommended implementation method in the reference platform  
+## Instantiation of the recommended implementation method in the reference platform  
 
-# Evaluation of the guideline in reference applications
+## Evaluation of the guideline in reference applications
 
-# References
+## References
+[Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%2322)  
+
+## Related guidelines
+none  
