@@ -51,5 +51,8 @@ GPU allows computing the SGM algorithm massively parallelized without larger cha
 ## Evaluation of the guideline in reference applications
 
 Evaluation of the guideline in the reference application is planned during the Tulipp project.
-
 ## References
+[Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%2311)  
+
+## Related guidelines
+none  
