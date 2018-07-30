@@ -1,23 +1,21 @@
-# Guideline advice
+## Guideline Information 
+| Item | Value | 
+| --- | --- | 
+| Guideline Number | 33 |
+| Guideline Responsible (Name, Affiliation) | Boitumelo Ruf, Fraunhofer |
+| Guideline Reviewer (Name, Affiliation) | Magnus Peterson, SYN |
+| Guideline Audience (Category) | System architect |
+| Guideline Expertise (Category) | TBD |
+| Guideline Keywords (Category) | Data Logging |
+
+## Guideline advice
 If process data needs to be stored (e.g. for post processing or verification) you can use the SD Card as a non volatile storage.
 
-# Category of the guideline, keywords
-- Data Logging
-
-# Audience of the guideline
-- System architect
-
-# Author and guideline responsible
-- Boitumelo Ruf (FHG)
-
-# Guideline reviewers
-- Magnus Peterson (SYN)
-
-# Insights that led to the guideline
+## Insights that led to the guideline
 Taking on camera calibration forced us to store image information for post processing. Therefore, a method for storing was needed. Research led us to the following guide:
 https://embeddedcentric.com/data-logging-using-sd-cards/
 
-# Recommended implementation method of the guideline along with a solid motivation for the recommendation  
+## Recommended implementation method of the guideline along with a solid motivation for the recommendation  
 Firstly, we need FatFs. This is a generic FAT/exFAT filesystem module for small embedded systems. More information can be found here:
 http://elm-chan.org/fsw/ff/00index_e.html
 
@@ -75,9 +73,13 @@ if (result != 0) {
 }
 ```
 
-# Instantiation of the recommended implementation method in the reference platform  
+## Instantiation of the recommended implementation method in the reference platform  
 
-# Evaluation of the guideline in reference applications
+## Evaluation of the guideline in reference applications
 The guideline was used to save two images, each of the size 1024x768x2 Bytes, which equals 3 Mb. The storing process took around ~500ms, running on the ZYNQ UltraScale+.
 
-# References
+## References
+[Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%2333)  
+
+## Related guidelines
+none  
