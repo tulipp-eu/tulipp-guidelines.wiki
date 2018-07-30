@@ -23,9 +23,11 @@ Yes, but we must also add the keyword **FPGA**.
 
 ## Are parts of the guideline too generic or too specific?
 
-
+The level of description is the right one. It can be applied anywhere and there is an example to show how to do it.
 
 ## Does the guideline explicitly refer to the handbook? To which part of the deliverable is it relevant (e.g., chapter of D1.2/D1.3)?
+
+No. This guideline should be
 
 ## Does the guideline specify the work done in the project that can benefit from the guideline?
 
