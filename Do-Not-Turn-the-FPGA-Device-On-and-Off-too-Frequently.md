@@ -3,7 +3,7 @@
 | --- | --- | 
 | Guideline Number | 3 |
 | Guideline Responsible (Name, Affiliation) | Magnus Jahre, NTNU |
-| Guideline Reviewer (Name, Affiliation) | Timoteo García Bertoa, SUN |
+| Guideline Reviewer (Name, Affiliation) | Timoteo García Bertoa, Sundance |
 | Guideline Audience (Category) | System architect |
 | Guideline Expertise (Category) | TBD |
 | Guideline Keywords (Category) | Low-power FPGA design, power measurement |
