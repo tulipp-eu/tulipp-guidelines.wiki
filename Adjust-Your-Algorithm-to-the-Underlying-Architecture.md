@@ -1,25 +1,16 @@
-# #1 Adjust Your Algorithm to the Underlying Architecture
+## Guideline Information 
+| Item | Value | 
+| --- | --- | 
+| Guideline Number | 1 |
+| Guideline Responsible (Name, Affiliation) | Boitumelo Ruf, Fraunhofer |
+| Guideline Reviewer (Name, Affiliation) | Lester Kalms, TUD |
+| Guideline Audience (Category) | Application developers, System architect |
+| Guideline Expertise (Category) | TBD |
+| Guideline Keywords (Category) | TBD |
 
 ## Guideline advice
 
 Adjust your algorithm to the underlining architecture. Not all algorithms are out of the box suitable for all kinds of accelerators (eg. FPGA or GPU). Algorithms that allow stream processing are more appropriate for FPGAs, while algorithms that require random access to memory should preferably be ported onto a GPU. Find a way to optimize and tailor your algorithm to meet the strengths of the chosen architecture.
-
-## Category of the guideline, keywords
-
-- TBD
-
-## Audience of the guideline
-
-- Application developers
-- System architects
-
-## Author and guideline responsible
-
-- Boitumelo Ruf (FHG)
-
-## Guideline reviewers
-
-- Lester Kalms (TUD)
 
 ## Insights that led to the guideline
 
