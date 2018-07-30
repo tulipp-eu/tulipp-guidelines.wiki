@@ -1,6 +1,7 @@
 ## Guideline Information 
 | Item | Value | 
 | --- | --- | 
+| Guideline Number | 2 |
 | Guideline Responsible (Name, Affiliation) | Antonio Paolillo, HIPPEROS |
 | Guideline Reviewer (Name, Affiliation) | Philippe Millet, Thales |
 | Guideline Audience (Category) | OS designers, System architect |
