@@ -1,4 +1,14 @@
-# Guideline advice
+## Guideline Information 
+| Item | Value | 
+| --- | --- | 
+| Guideline Number | 5 |
+| Guideline Responsible (Name, Affiliation) |Flemming Christensen, SUN |
+| Guideline Reviewer (Name, Affiliation) | Magnus Jahre, NTNU |
+| Guideline Audience (Category) | HW designers, System architect |
+| Guideline Expertise (Category) | TBD |
+| Guideline Keywords (Category) | Critical components selection, i.e. the central processor unit (CPU) |
+
+## Guideline advice
 
 The choice of an FPGA for an Image Processing system has benefits in terms of flexible Input/Output, as can implement the entire camera standard found in Table 1 of D1.1. 
 
@@ -6,26 +16,13 @@ An FPGA can also provide pre/-post processing on images. It’s actually possibl
 
 This is a route to take if your aim to develop a system for eventual volume production, as then possible to create an “Application-Specific-Integrated-Circuit” [ASIC]
 
-# Category of the guideline, keywords
-- Critical components selection, i.e. the central processor unit (CPU)
-
-# Audience of the guideline
-- HW designers
-- System architect
-
-# Author and guideline responsible
-- Flemming Christensen (SUN)
-
-# Guideline reviewers
-- Magnus Jahre (NTNU)
-
-# Insights that led to the guideline
+## Insights that led to the guideline
 
 If you have chosen an FPGA (Zynq SoC) like the TULIPP Starter Kit, you should check what IP cores are available and take them into account in your toolchain and development environment.
 
 In the examples and Use-Cases for TULIPP, we have a CPU integrated into the FPGA by default, so the IP Cores we refer to here will be for the FPGA fabric.
 
-# Recommended implementation method of the guideline along with a solid motivation for the recommendation
+## Recommended implementation method of the guideline along with a solid motivation for the recommendation
 
 The biggest problem will be to find a suitable IP-Core, so below are suggestions only:
 1. In ‘software-land’, then it’s possible to find lots of algorithms and subroutines for even the most demanding image processing applications and many are included in textbooks and free. Publisher, like Wiley, has more than 40 (forty!) titles on the subject of image processing - http://eu.wiley.com/WileyCDA/Section/id-420274.html and the OpenCV community - http://opencv.org/ - has thousands of programs that are BSD licensed and free.   
@@ -36,12 +33,16 @@ Options are for 'closed' IP that is sold per use/chip/system, as modern FPGA has
 5. One important step in the development of algorithms for FPGAs is the move by vendors towards “C-to-VHDL” in different ways and routes. It’s possible to get a software algorithm in either OpenCL, OpenGL, C or C++ (and more options coming) and convert it to target FPGA fabric. This is what Tulipp uses for the starter-kit and enables porting of current applications that can be tested on a CPU and moved to FPGA
 6. The high-level Model programming of FPGA is also possible, but expensive. Tools like MathWork's Simulink - https://uk.mathworks.com/solutions/fpga-design.html [vendor agnostic] and NI's LabVIEW FPGA http://www.ni.com/labview/fpga/  [vendor specific] can create executable code that can be ported to the FPGA found on TULIPP STARTER KIT.
 
-# Instantiation of the recommended implementation method in the reference platform
+## Instantiation of the recommended implementation method in the reference platform
 
 In terms of priority of approach, then it depends on budget, timescales and personal preference, but selecting an independent vendor to support your development is the most efficient and highly recommended. Plenty of vendors are available. 
 
-# Evaluation of the guideline in reference applications
+## Evaluation of the guideline in reference applications
 
 The TULIPP toolchain will contain a few examples of IP-Cores that has been selected to support our Use-Cases.
 
-# References
+## References
+[Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%235)  
+
+## Related guidelines
+none  
