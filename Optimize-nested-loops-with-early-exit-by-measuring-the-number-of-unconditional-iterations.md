@@ -1,6 +1,7 @@
 ## Guideline Information 
 | Item | Value | 
 | --- | --- | 
+| Guideline Number | 8 |
 | Guideline Responsible (Name, Affiliation) | Magnus Peterson, Synective Labs |
 | Guideline Reviewer (Name, Affiliation) | Philippe Millet, Thales |
 | Guideline Audience (Category) | Application developers |
