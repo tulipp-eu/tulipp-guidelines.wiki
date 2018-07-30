@@ -3,7 +3,7 @@
 | --- | --- | 
 | Guideline Number | 12 |
 | Guideline Responsible (Name, Affiliation) | Magnus Jahre, NTNU |
-| Guideline Reviewer (Name, Affiliation) | Michael Grinberg, FHG |
+| Guideline Reviewer (Name, Affiliation) | Michael Grinberg, Fraunhofer |
 | Guideline Audience (Category) | Application developers |
 | Guideline Expertise (Category) | TBD |
 | Guideline Keywords (Category) | Component selection, embedded hardware design |
