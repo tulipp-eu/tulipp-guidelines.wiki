@@ -1,22 +1,20 @@
-# Guideline advice
+## Guideline Information 
+| Item | Value | 
+| --- | --- | 
+| Guideline Number | 10 |
+| Guideline Responsible (Name, Affiliation) | Asbjørn Djupdal, NTNU |
+| Guideline Reviewer (Name, Affiliation) | Antonio Paolillo, HIP |
+| Guideline Audience (Category) | Toolchain designers |
+| Guideline Expertise (Category) | TBD |
+| Guideline Keywords (Category) | Toolchain |
+
+## Guideline advice
 
 Automate as much as practically possible with scripts. 
 
-# Category of the guideline, keywords
-- Toolchain
+## Insights that led to the guideline  
 
-# Audience of the guideline
-- Toolchain designers
-
-# Author and guideline responsible
-- Asbjørn Djupdal (NTNU)
-
-# Guideline reviewers
-- Antonio Paolillo (HIP)
-
-# Insights that led to the guideline  
-
-# Recommended implementation method of the guideline along with a solid motivation for the recommendation  
+## Recommended implementation method of the guideline along with a solid motivation for the recommendation  
 
 While GUI IDEs are convenient for certain operations and for certain
 stages of the tool learning process, sometimes productivity can be
@@ -40,11 +38,16 @@ impractical.  Example: The toolchain is installed on a build server
 and the network connection to the developer desktop is too slow for
 comfortably forwarding the GUI. 
 
-# Instantiation of the recommended implementation method in the reference platform  
+## Instantiation of the recommended implementation method in the reference platform  
 
 Makefiles, deployment and debugging scripts are supplied for all
 example programs. 
 
-# Evaluation of the guideline in reference applications
+## Evaluation of the guideline in reference applications
 
-# References
+## References
+[Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%2310)  
+
+## Related guidelines
+none  
+
