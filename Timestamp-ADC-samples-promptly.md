@@ -3,7 +3,7 @@
 | --- | --- | 
 | Guideline Number | 11 |
 | Guideline Responsible (Name, Affiliation) | Magnus Jahre, NTNU |
-| Guideline Reviewer (Name, Affiliation) | Magnus Peterson, SYN |
+| Guideline Reviewer (Name, Affiliation) | Magnus Peterson, Synective Labs |
 | Guideline Audience (Category) | System architect |
 | Guideline Expertise (Category) | TBD |
 | Guideline Keywords (Category) |  Sampling, performance analysis |
