@@ -2,7 +2,7 @@
 | Item | Value | 
 | --- | --- | 
 | Guideline Number | 15 |
-| Guideline Responsible (Name, Affiliation) | Fatima Kishwar, SUN |
+| Guideline Responsible (Name, Affiliation) | Fatima Kishwar, Sundance |
 | Guideline Reviewer (Name, Affiliation) | Magnus Jahre, NTNU |
 | Guideline Audience (Category) | Toolchain designers |
 | Guideline Expertise (Category) | TBD |
