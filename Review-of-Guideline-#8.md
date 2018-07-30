@@ -49,7 +49,7 @@ Clear also. We can keep it the way it is.
 Also very clear. No change required.
 
 4. **Instantiation of the recommended implementation method in the reference platform**:
-We must explain better how it was used and where. 
+We must explain better how it was used and where. As I understand it is only used in the application code. Could it be used in the toolchain as an optimization mechanism?
 
 5. **Evaluation of the guideline in reference applications**:
 The evaluation was not done, or is not written. The results must be given here.
