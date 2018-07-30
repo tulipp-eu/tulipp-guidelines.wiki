@@ -2,8 +2,8 @@
 | Item | Value | 
 | --- | --- | 
 | Guideline Number | 7 |
-| Guideline Responsible (Name, Affiliation) | Timoteo García Bertoa, SUN |
-| Guideline Reviewer (Name, Affiliation) | Igor Tchouchenkov, FHG |
+| Guideline Responsible (Name, Affiliation) | Timoteo García Bertoa, Sundance |
+| Guideline Reviewer (Name, Affiliation) | Igor Tchouchenkov, Fraunhofer |
 | Guideline Audience (Category) | HW designers |
 | Guideline Expertise (Category) | TBD |
 | Guideline Keywords (Category) | hardware, upgrade, fpga architecture |
