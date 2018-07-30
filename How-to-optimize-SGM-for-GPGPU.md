@@ -28,7 +28,7 @@ TBD
 ## References
 <a name="Hirschmueller2008">[1]</a> Hrischmueller, H., "Stereo Processing by Semi-Global Matching and Mutual Information",
 Transactions on Pattern Analysis and Machine Intelligence (TPAMI), IEEE, vol. 30, pp. 328-341, 2008.
-[Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%231)  
+[Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%2324)  
 
 ## Related guidelines
 [[Remove recursion when aiming to parallelize code|Remove-recursion-when-aiming-to-parallelize-code]]
