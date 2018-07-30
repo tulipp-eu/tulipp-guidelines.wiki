@@ -1,4 +1,14 @@
-# Guideline advice
+## Guideline Information 
+| Item | Value | 
+| --- | --- | 
+| Guideline Number | 6 |
+| Guideline Responsible (Name, Affiliation) | Magnus Peterson, SYN |
+| Guideline Reviewer (Name, Affiliation) | Ariel Podlubne, TUD |
+| Guideline Audience (Category) | Toolchain designers, Application developers |
+| Guideline Expertise (Category) | TBD |
+| Guideline Keywords (Category) | Code optimization |
+
+## Guideline advice
 
 Many image processing algorithms consist of several layers of nested loops. 
 
@@ -6,25 +16,11 @@ By rearranging the order of the loops, you can in many cases reduce the required
 
 For CPU implementations, this means to maximize the utilization of the memory cache, for FPGA based systems it means to find a structure where most data accesses use the FPGA internal memory.
 
-# Category of the guideline, keywords
-
-- Code optimization
-
-# Audience of the guideline
-- Toolchain designers
-- Application developers
-
-# Author and guideline responsible
-- Magnus Peterson (SYN)
-
-# Guideline reviewers
-- Ariel Podlubne (TUD)
-
-# Insights that led to the guideline  
+## Insights that led to the guideline  
 
 There is a large difference in memory bandwidth and latency for internal  FPGA/cache memory compared to external accesses, so the more the cache/internal FPGA memory can be used, the better.
 
-# Recommended implementation method of the guideline along with a solid motivation for the recommendation
+## Recommended implementation method of the guideline along with a solid motivation for the recommendation
 
 Carefully evaluate the memory access patterns of your algorithm.
 
@@ -32,12 +28,17 @@ If an FPGA is your target, try to understand how much of the internal memory tha
 
 Specifically also try to keep data  that has a random access pattern to internal memories (or caches for CPUs) while data that is sequentially read can be stored externally, and only scanned through once.
 
-# Instantiation of the recommended implementation method in the reference platform 
+## Instantiation of the recommended implementation method in the reference platform 
 
 This guideline will be addressed in all use case implementations.
 
-# Evaluation of the guideline in reference applications
+## Evaluation of the guideline in reference applications
 
 Memory utilization and algorithm processing speed will be monitored and evaluated during the implementation phases.
 
-# References
+## References
+[Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%236)  
+
+## Related guidelines
+none  
+
