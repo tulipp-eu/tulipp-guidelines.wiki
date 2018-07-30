@@ -2,7 +2,7 @@
 | Item | Value | 
 | --- | --- | 
 | Guideline Number | 5 |
-| Guideline Responsible (Name, Affiliation) |Flemming Christensen, SUN |
+| Guideline Responsible (Name, Affiliation) |Flemming Christensen, Sundance |
 | Guideline Reviewer (Name, Affiliation) | Magnus Jahre, NTNU |
 | Guideline Audience (Category) | HW designers, System architect |
 | Guideline Expertise (Category) | TBD |
