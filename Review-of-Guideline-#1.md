@@ -35,5 +35,5 @@
 
 
 ## Track changes:
-1. Made some formatting changes in the guidelines to cope with template.
+1. 30/07/2018: Made some formatting changes in the guidelines to cope with template.
 2. xx/xx/2018: guideline reviewed. 
