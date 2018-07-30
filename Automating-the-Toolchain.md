@@ -3,7 +3,7 @@
 | --- | --- | 
 | Guideline Number | 10 |
 | Guideline Responsible (Name, Affiliation) | Asbjørn Djupdal, NTNU |
-| Guideline Reviewer (Name, Affiliation) | Antonio Paolillo, HIP |
+| Guideline Reviewer (Name, Affiliation) | Antonio Paolillo, HIPPEROS |
 | Guideline Audience (Category) | Toolchain designers |
 | Guideline Expertise (Category) | TBD |
 | Guideline Keywords (Category) | Toolchain |
