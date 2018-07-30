@@ -26,8 +26,8 @@
 > develop the code on the chosen hardware. They understand the complete stack and can make 
 > use of the tool to develop faster the application.
 > We will also find under this category : 
->>     **Software developers** that can develop and optimise software on CPUs (GPPs, GPUs, DSPs...)
->>     **VHDL developers** that can develop and optimise code on FPGAs.
+>     -  **Software developers** that can develop and optimise software on CPUs (GPPs, GPUs, DSPs...)
+>     -  **VHDL developers** that can develop and optimise code on FPGAs.
 > * **System architects:** Dealing with the whole system definition from the definition of the 
 > constraints that comes from the final product, having in mind the targeted price of the solution 
 > and able to understand integration issues that come with any choice from the other four 
