@@ -1,4 +1,14 @@
-# Guideline advice  
+## Guideline Information 
+| Item | Value | 
+| --- | --- | 
+| Guideline Number | 25 |
+| Guideline Responsible (Name, Affiliation) | Asbjørn Djupdal, NTNU |
+| Guideline Reviewer (Name, Affiliation) | Antonio Paolillo, HIP |
+| Guideline Audience (Category) | System architect |
+| Guideline Expertise (Category) | TBD |
+| Guideline Keywords (Category) | HLS |
+
+## Guideline advice
 
 When writing HW modules using Xilinx HLS, a streaming architecture is
 often the most efficient choice.
@@ -7,22 +17,10 @@ To avoid large intermediate buffers between sub-modules (which can
 easily require more than can fit in the FPGA), use the DATAFLOW
 pragma.  Performance will most likely also improve. 
 
-# Category of the guideline  
-- HLS
-
-# Audience of the guideline
-- System architect
-
-# Author and guideline responsible
-- Asbjørn Djupdal (NTNU)
-
-# Guideline reviewers
-- Antonio Paolillo (HIP)
-
-# Insights that led to the guideline  
+## Insights that led to the guideline  
 Experimentation with Xilinx HLS examples. 
 
-# Recommended implementation method of the guideline along with a solid motivation for the recommendation  
+## Recommended implementation method of the guideline along with a solid motivation for the recommendation  
 Even though HLS gives the impression that any C code should work well,
 it is crucial for performance that the designer thinks HW architecture
 when designing.
@@ -36,8 +34,12 @@ pragma) will enable the sub-modules to run in parallel and reduce the
 necessary intermediate storage to only a one-element FIFO
 (e.g. holding a single pixel).
 
-# Instantiation of the recommended implementation method in the reference platform  
+## Instantiation of the recommended implementation method in the reference platform  
 
-# Evaluation of the guideline in reference applications
+## Evaluation of the guideline in reference applications
 
-# References
+## References
+[Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%2325)  
+
+## Related guidelines
+none  
