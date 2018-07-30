@@ -3,7 +3,7 @@
 | --- | --- | 
 | Guideline Number | 4 |
 | Guideline Responsible (Name, Affiliation) | Lester Kalms, TUD |
-| Guideline Reviewer (Name, Affiliation) | Magnus Peterson, SYN |
+| Guideline Reviewer (Name, Affiliation) | Magnus Peterson, Synective Labs |
 | Guideline Audience (Category) | System architects, Application developers |
 | Guideline Expertise (Category) | Toolchain designers |
 | Guideline Keywords (Category) | Energy efficiency, Sensor data |
