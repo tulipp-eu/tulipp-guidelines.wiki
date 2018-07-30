@@ -3,7 +3,7 @@
 | --- | --- | 
 | Guideline Number | 28 |
 | Guideline Responsible (Name, Affiliation) | Alvin Sashala Naik, Thales |
-| Guideline Reviewer (Name, Affiliation) | Michael Grinberg, FHG |
+| Guideline Reviewer (Name, Affiliation) | Michael Grinberg, Fraunhofer |
 | Guideline Audience (Category) | Application developers |
 | Guideline Expertise (Category) | TBD |
 | Guideline Keywords (Category) | Image decompression libraries, hardware optimisation, cross-compilation |
