@@ -3,7 +3,7 @@
 | --- | --- | 
 | Guideline Number | 18 |
 | Guideline Responsible (Name, Affiliation) | Asbjørn Djupdal, NTNU |
-| Guideline Reviewer (Name, Affiliation) | Graeme Parker, SUN |
+| Guideline Reviewer (Name, Affiliation) | Graeme Parker, Sundance |
 | Guideline Audience (Category) | HW designers |
 | Guideline Expertise (Category) | TBD |
 | Guideline Keywords (Category) | ADC, measurement |
