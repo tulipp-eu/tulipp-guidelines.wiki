@@ -3,7 +3,7 @@
 | --- | --- | 
 | Guideline Number | 31 |
 | Guideline Responsible (Name, Affiliation) | Alvin Sashala Naik, Thales |
-| Guideline Reviewer (Name, Affiliation) | Pedro Machado, SUN |
+| Guideline Reviewer (Name, Affiliation) | Pedro Machado, Sundance |
 | Guideline Audience (Category) | Application developers |
 | Guideline Expertise (Category) | TBD |
 | Guideline Keywords (Category) | Neural Networks, Computer vision, Deep-learning |
