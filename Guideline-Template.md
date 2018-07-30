@@ -5,6 +5,7 @@ Copy the following markdown code into a new page to start a new guideline.
     ## Guideline Information 
     | Item | Value | 
     | --- | --- | 
+    | Guideline Number |  |
     | Guideline Responsible (Name, Affiliation) | |
     | Guideline Reviewer (Name, Affiliation) |  |
     | Guideline Audience (Category) |  |
@@ -24,6 +25,7 @@ The page should look like this (Categories are defined in the [[guideline review
 > ## Guideline Information 
 > | Item | Value |
 > | --- | --- | 
+> | Guideline Number | 1 |
 > | Guideline Responsible (Name, Affiliation) | Magnus Jahre, NTNU |
 > | Guideline Reviewer (Name, Affiliation) | Philippe Millet, Thales |
 > | Guideline Audience (One or more categories) | HW designers; OS designers |
