@@ -28,7 +28,7 @@ Instantiation as part of GPGPU implementation of the UAV-Use-Case.
 TBD
 
 ## References
-[1] "CUDA C Programming Guide", Nvidia, 2017. <a href=http://docs.nvidia.com/cuda/pdf/CUDA_C_Programming_Guide.pdf>\[pdf\]</a>
+[1] "CUDA C Programming Guide", Nvidia, 2017. <a href=http://docs.nvidia.com/cuda/pdf/CUDA_C_Programming_Guide.pdf>\[pdf\]</a>  
 [Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%2326)  
 
 ## Related guidelines
