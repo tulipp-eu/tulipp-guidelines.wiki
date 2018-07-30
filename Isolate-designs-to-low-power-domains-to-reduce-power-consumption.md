@@ -1,6 +1,7 @@
 ## Guideline Information 
 | Item | Value | 
 | --- | --- | 
+| Guideline Number | 20 |
 | Guideline Responsible (Name, Affiliation) | Magnus Jahre, NTNU |
 | Guideline Reviewer (Name, Affiliation) | Philippe Millet, Thales |
 | Guideline Audience (Category) | System architect |
