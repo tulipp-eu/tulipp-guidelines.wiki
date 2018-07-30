@@ -1,6 +1,7 @@
 ## Guideline Information 
 | Item | Value | 
 | --- | --- | 
+| Guideline Number | 32 |
 | Guideline Responsible (Name, Affiliation) | Boitumelo Ruf, FHG |
 | Guideline Reviewer (Name, Affiliation) | Philippe Millet, Thales |
 | Guideline Audience (Category) | System architect |
