@@ -3,7 +3,7 @@
 | --- | --- | 
 | Guideline Number | 25 |
 | Guideline Responsible (Name, Affiliation) | Asbjørn Djupdal, NTNU |
-| Guideline Reviewer (Name, Affiliation) | Antonio Paolillo, HIP |
+| Guideline Reviewer (Name, Affiliation) | Antonio Paolillo, HIPPEROS |
 | Guideline Audience (Category) | System architect |
 | Guideline Expertise (Category) | TBD |
 | Guideline Keywords (Category) | HLS |
