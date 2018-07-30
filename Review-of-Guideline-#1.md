@@ -15,7 +15,7 @@
 
 ## Are parts of the guideline too generic or too specific?
 
-## Does the guideline explicitly refer to the handbook? To which part of the deliverable is it relevant (e.g., chapter 
+## Does the guideline explicitly refer to the handbook? To which part of the deliverable is it relevant (e.g., chapter of D1.2/D1.3)?
 
 ## Does the guideline specify the work done in the project that can benefit from the guideline?
 
