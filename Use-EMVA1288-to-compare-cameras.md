@@ -3,7 +3,7 @@
 | --- | --- | 
 | Guideline Number | 29 |
 | Guideline Responsible (Name, Affiliation) | Magnus Jahre, NTNU |
-| Guideline Reviewer (Name, Affiliation) | Flemming Christensen, SUN |
+| Guideline Reviewer (Name, Affiliation) | Flemming Christensen, Sundance |
 | Guideline Audience (Category) | System architect |
 | Guideline Expertise (Category) | TBD |
 | Guideline Keywords (Category) | Device selection |
