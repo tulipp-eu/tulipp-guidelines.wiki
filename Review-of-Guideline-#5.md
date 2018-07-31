@@ -17,15 +17,17 @@ Yes. Hardware design expertise is necessary.
 
 ## Are the keywords well selected?
 
-No. The guideline is mainly about IP core selection. If a using a particular IP core is a requirement, it will also limt the choice of computing platform. The current keyword "Critical component selection" is OK, but imprecise. The guideline does not offer insight on CPU selection.
+No. The guideline is mainly about IP core selection. If a using particular IP core is a requirement, it will also limt the choice of computing platform. Thus, the keywords should be "IP core selection" and "Platform selection". Feel free to add other keywords.
+
+The current keyword "Critical component selection" is OK, but imprecise. The guideline does not provide insights regarding CPU selection.
 
 ## Are parts of the guideline too generic or too specific?
 
-The guideline gives a nice overview of how to choose IP-cores. ASIC design is hardly covered and seems of little relevance to both the key message of the guideline and TULIPP. I suggest that the guideline is renamed to something along the lines of "IP core selection for FPGA-based image processing platforms" and that the discussion of ASICs is removed.
+The guideline gives a nice overview of how to choose IP cores. ASIC design is hardly covered and seems of little relevance to both the key message of the guideline and TULIPP. I suggest that the guideline is renamed to something along the lines of "IP core selection for FPGA-based image processing platforms" and that the discussion of ASICs is removed.
 
 ## Does the guideline explicitly refer to the handbook? To which part of the deliverable is it relevant (e.g., chapter of D1.2/D1.3)?
 
-No. It should refer to Chapter 3 for the hardware overview and Chapter 2 for the particular challenges of image processing (i.e., stringent power/performance demands and low time-to-market requires component reuse through IP cores).
+No. It should refer to Chapter 3 for the hardware overview and Chapter 2 for the particular challenges of embedded image processing (i.e., stringent power/performance demands and low time-to-market requires component reuse through IP cores).
 
 ## Does the guideline specify the work done in the project that can benefit from the guideline?
 
@@ -35,7 +37,7 @@ Not really. The instantiation and evaluation sections are vague and need to be i
 
 1. **Guideline advice**: Remove the discussion of CPU inside the FPGA as it is typically unnecessary when we have hard CPUs on chip. Also, remove the discussion of ASICs. The key advice is to carefully select IP cores to minimise development time.
 
-2. **Insights that led to the guideline**: The first paragraph is good, but the second paragraph is imprecise. In particular, the statement "we have a CPU integrated into the FPGA" is incorrect. The Zynqs contain hard ARM cores and an FPGA fabric on the same chip.
+2. **Insights that led to the guideline**: The first paragraph is good, but the second paragraph is imprecise. In particular, the statement "we have a CPU integrated into the FPGA" is incorrect. The Zynqs contain hard ARM cores and an FPGA fabric on the same chip. I suggest to remove the second paragraph since it is off message.
 
 3. **Recommended implementation method of the guideline along with a solid motivation for the recommendation**: This section is good.
 
