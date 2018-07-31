@@ -5,14 +5,14 @@
 | Guideline Responsible (Name, Affiliation) |Flemming Christensen, Sundance |
 | Guideline Reviewer (Name, Affiliation) | Magnus Jahre, NTNU |
 | Guideline Audience (Category) | HW designers, System architect |
-| Guideline Expertise (Category) | TBD |
+| Guideline Expertise (Category) | HW designers |
 | Guideline Keywords (Category) | Critical components selection, i.e. the central processor unit (CPU) |
 
 ## Guideline advice
 
 The choice of an FPGA for an Image Processing system has benefits in terms of flexible Input/Output, as can implement the entire camera standard found in Table 1 of D1.1. 
 
-An FPGA can also provide pre/-post processing on images. It’s actually possible to add 32-bit and/or 64-bit CPUs inside a bare-bone FPGA and that comes typical as an IP-Core, but it does use a lot of the FPGA resources. 
+An FPGA can also provide pre/-post processing on images. It’s actually possible to add 32-bit and/or 64-bit CPUs inside a bare-bone FPGA and that typically comes as an IP-Core, but it uses a lot of the FPGA resources. 
 
 This is a route to take if your aim to develop a system for eventual volume production, as then possible to create an “Application-Specific-Integrated-Circuit” [ASIC]
 
@@ -25,13 +25,13 @@ In the examples and Use-Cases for TULIPP, we have a CPU integrated into the FPGA
 ## Recommended implementation method of the guideline along with a solid motivation for the recommendation
 
 The biggest problem will be to find a suitable IP-Core, so below are suggestions only:
-1. In ‘software-land’, then it’s possible to find lots of algorithms and subroutines for even the most demanding image processing applications and many are included in textbooks and free. Publisher, like Wiley, has more than 40 (forty!) titles on the subject of image processing - http://eu.wiley.com/WileyCDA/Section/id-420274.html and the OpenCV community - http://opencv.org/ - has thousands of programs that are BSD licensed and free.   
-2. What about ‘hardware-land’??  Well, not many, as highly specialized. The best place is https://opencores.org/.  Have 270000+ registered users. The free IP-Cores are typical hardware specific interfaces, rather than Image Processing specific, so restricted and limited use for the TULIPP STARTER KIT.	
-3. The handful of FPGA vendors that sells devices to the open market have their owe IP-Cores and you can find them on their respective websites, but they are always locked to the specific vendor and sometimes even to specific devices. Seldom comes with sources, hence can't be enhanced or reduced. They are typical also free, like this example from Xilinx - https://www.xilinx.com/products/intellectual-property/ef-di-vid-img-ip-pack.html, so difficult to complain. Never seems to support the LATEST vendor specific tool-chain, hence not very useful.
-4. Independent vendor IP-Cores, like BarcoSilex’s  - https://www.altera.com/solutions/partners/partner-profile/barco-silex.html  -  are more expensive, but comes with support and typical also portable to next generation of FPGA. 
+* In ‘software-land’, then it’s possible to find lots of algorithms and subroutines for even the most demanding image processing applications and many are included in textbooks and free. Publisher, like Wiley, has more than 40 titles on the subject of image processing - http://eu.wiley.com/WileyCDA/Section/id-420274.html and the OpenCV community - http://opencv.org/ - has thousands of programs that are BSD licensed and free.   
+* What about ‘hardware-land’?  Well, not many, as highly specialized. The best place is https://opencores.org/.  Have 270000+ registered users. The free IP-Cores are typical hardware specific interfaces, rather than Image Processing specific, so restricted and limited use for the TULIPP Starter Kit.	
+* The handful of FPGA vendors that sells devices to the open market have their own IP-Cores and you can find them on their respective websites, but they are always locked to the specific vendor and sometimes even to specific devices. Seldom comes with sources, hence can't be enhanced or reduced. They are typical also free, like this example from Xilinx - https://www.xilinx.com/products/intellectual-property/ef-di-vid-img-ip-pack.html, so difficult to complain. Never seems to support the latest vendor specific tool-chain, hence not very useful.
+* Independent vendor IP-Cores, like BarcoSilex’s  - https://www.altera.com/solutions/partners/partner-profile/barco-silex.html  -  are more expensive, but comes with support and typical also portable to next generation of FPGA. 
 Options are for 'closed' IP that is sold per use/chip/system, as modern FPGA has unique ID option or full sources and unlimited usage. These IP vendors typical support cross semiconductor cores and also offers Verilog options to enable ASIC implementation
-5. One important step in the development of algorithms for FPGAs is the move by vendors towards “C-to-VHDL” in different ways and routes. It’s possible to get a software algorithm in either OpenCL, OpenGL, C or C++ (and more options coming) and convert it to target FPGA fabric. This is what Tulipp uses for the starter-kit and enables porting of current applications that can be tested on a CPU and moved to FPGA
-6. The high-level Model programming of FPGA is also possible, but expensive. Tools like MathWork's Simulink - https://uk.mathworks.com/solutions/fpga-design.html [vendor agnostic] and NI's LabVIEW FPGA http://www.ni.com/labview/fpga/  [vendor specific] can create executable code that can be ported to the FPGA found on TULIPP STARTER KIT.
+* One important step in the development of algorithms for FPGAs is the move by vendors towards “C-to-VHDL” in different ways and routes. It’s possible to get a software algorithm in either OpenCL, OpenGL, C or C++ (and more options coming) and convert it to target FPGA fabric. This is what Tulipp uses for the starter-kit and enables porting of current applications that can be tested on a CPU and moved to FPGA
+* The high-level Model programming of FPGA is also possible, but expensive. Tools like MathWork's Simulink - https://uk.mathworks.com/solutions/fpga-design.html [vendor agnostic] and NI's LabVIEW FPGA http://www.ni.com/labview/fpga/  [vendor specific] can create executable code that can be ported to the FPGA found on TULIPP STARTER KIT.
 
 ## Instantiation of the recommended implementation method in the reference platform
 
