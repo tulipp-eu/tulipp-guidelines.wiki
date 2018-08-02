@@ -10,14 +10,16 @@
 
 ## Guideline advice
 
-Avoid LibTIFF library and use raw image format
+Avoid heavy libraries (e.g. LibTIFF) and use raw image format instead.
+Even though such libraries will save time during the design of the algorithm, taking care of the image manipulation and storage, it will also strongly influence the design of your code and use a lot of memory resources.
 
 ## Insights that led to the guideline
-Difficulties to integrate LibTIFF library to image compression and decompression for RTOS or bare metal implementation
+While we were porting the medical use case on the Tegra family processors, we got difficulties to integrate LibTIFF library. One difficulty leads on the memory resources used by the library while doing image compression and decompression, another difficulty was the time spent by the library in such image manipulation. Such behaviour does not match well with embedded systems.
+ implemented either on RTOS or bare metal.
 
 ## Recommended implementation method of the guideline along with a solid motivation for the recommendation
 
-During development phase, convert manually all test images in Tiff format into either PPM/PGM images or hexdump format to avoid dependency issues during cross-compilation for RTOS implementations.  
+During development phase, convert manually all test images from complex format (e.g. TIFF) into either PPM/PGM images or hexdump format to avoid dependency issues during cross-compilation for RTOS implementations.  
 
 ## Instantiation of the recommended implementation method in the reference platform
 
