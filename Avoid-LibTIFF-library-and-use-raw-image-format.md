@@ -32,4 +32,4 @@ TBD
 [Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%2328)  
 
 ## Related guidelines
-none  
+34. [Avoid using heavy libraries while writing source code for embedded systems](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Avoid-using-heavy-libraries-while-writing-source-code-for-embedded-systems)
