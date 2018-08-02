@@ -38,10 +38,13 @@ Because the platform includes an FPGA, it is also highly recommended to stream t
 
 ## Evaluation of the guideline in reference applications
 
-For the medical use case we removed all the 
+For the medical use case we removed all the dependencies to external libraries, changed the application to use only raw data formats and rewrote all the filters which were relying on these libraries.
+This allowed us to compile the source code onto the three targets we wanted to evaluate (Tegra X2, Myriad 2, Zynq).
+From this source code, we could then rework the source code to optimise it on each target.
 
 ## References
-[Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%2328)  
+[Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%2334)  
 
 ## Related guidelines
-none  
+[[Avoid LibTIFF library and use raw image format|Avoid-LibTIFF-library-and-use-raw-image-format]]  
+
