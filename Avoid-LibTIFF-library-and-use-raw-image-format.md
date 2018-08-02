@@ -38,8 +38,9 @@ The management of the IP itself has to be taken into account from the applicatio
 
 ## Evaluation of the guideline in reference applications
 
-
-
+The medical use case was processing TIFF images. 
+We modified the source code and changed the reference images format to PGM.
+This allowed to get ride of the LibTIFF library and to lower the memory usage of the application.
 
 ## References
 [Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%2328)  
