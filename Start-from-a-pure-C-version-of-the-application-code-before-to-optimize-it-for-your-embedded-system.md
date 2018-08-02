@@ -44,7 +44,7 @@ We therefore have five versions of the same application:
 5. the Zynq optimised version. This version is using the whole Tulipp platform with the HIPPEROS and SDSoC is used to accelerate the processing on the FPGA matrix.
 
 ## References
-[Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%2328)  
+[Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%2335)  
 
 ## Related guidelines
 28. [[Avoid LibTIFF library and use raw image format]]
