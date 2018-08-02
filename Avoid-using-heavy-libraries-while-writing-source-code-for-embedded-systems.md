@@ -46,5 +46,5 @@ From this source code, we could then rework the source code to optimise it on ea
 [Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%2334)  
 
 ## Related guidelines
-[[Avoid LibTIFF library and use raw image format|Avoid-LibTIFF-library-and-use-raw-image-format]]  
+28. [[Avoid LibTIFF library and use raw image format]]
 
