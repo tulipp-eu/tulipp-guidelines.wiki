@@ -6,7 +6,7 @@
 | Guideline Reviewer (Name, Affiliation) | Michael Grinberg, Fraunhofer |
 | Guideline Audience (Category) | Application developers |
 | Guideline Expertise (Category) | TBD |
-| Guideline Keywords (Category) | Image decompression libraries, hardware optimisation, cross-compilation |
+| Guideline Keywords (Category) | Image decompression, hardware optimisation, cross-compilation |
 
 ## Guideline advice
 
