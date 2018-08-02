@@ -59,3 +59,6 @@ To review a guideline:
 32. [[Ensure Dataflow by using Inline Subfunctions]]
 33. [[Data logging using SD Card]]
 34. [[Avoid using heavy libraries while writing source code for embedded systems]]
+35. [[Start from a pure C version of the application code before to optimize it for your embedded system]]
+36. [[Make sure all the developers are using the same tools versions]]
+37. [[Implement your own optimised libraries but rely on APIs from existing libraries]]
