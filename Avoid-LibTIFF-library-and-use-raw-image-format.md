@@ -10,20 +10,27 @@
 
 ## Guideline advice
 
-Avoid heavy libraries (e.g. LibTIFF) and use raw image format instead.
-Even though such libraries will save time during the design of the algorithm, taking care of the image manipulation and storage, it will also strongly influence the design of your code and use a lot of memory resources.
+Avoid complex data structure (TIFF) and use raw image format instead.
 
 ## Insights that led to the guideline
-While we were porting the medical use case on the Tegra family processors, we got difficulties to integrate LibTIFF library. One difficulty leads on the memory resources used by the library while doing image compression and decompression, another difficulty was the time spent by the library in such image manipulation. Such behaviour does not match well with embedded systems.
- implemented either on RTOS or bare metal.
+While we were porting the medical use case on the Tegra family processors, we got difficulties to integrate LibTIFF library because the memory resources required by the library while doing image compression and decompression were way too much compared to the resourced available on the target.
+
+Another problem comes with data manipulation. When the format is too complex, it is difficult to modify the way filters are implemented and to optimise the source code for a given processor.
 
 ## Recommended implementation method of the guideline along with a solid motivation for the recommendation
 
-During development phase, convert manually all test images from complex format (e.g. TIFF) into either PPM/PGM images or hexdump format to avoid dependency issues during cross-compilation for RTOS implementations.  
+Use simple data format. 
+Compression will not free any RAM, on the contrary it uses more space because the processor needs both the compressed format for storage and the uncompressed format for manipulation. Doing compression and decompression will slow down the processing application. Compression is only effective for data storage or while transmitting data on a network to save bandwidth.
+Using simpler data format will allow easier manipulation of the data and will also make it easier to port the application on embedded targets. 
+
+We advice to use either PPM/PGM images format or hexdump format because the structure is similar to a matrix of pixels.  
+
+When using a live image sensor (i.e. a camera), we also advice to work on the raw data flow from the image sensor, for you would have to decompress the video prior to using it which costs CPU time.
+If you need compression on the data line because the bandwidth is not high enough, we advice to use hardware IPs to do the decompression because it will be the best option to save power consumption while also saving the bandwidth.
 
 ## Instantiation of the recommended implementation method in the reference platform
 
-When testing the algorithm on a live image sensor, discard heavily openCV-dependent libraries and work on the raw data flow from the image sensor. Use C programming language so as to work according to Kahn Process Network programming rules.
+
 
 ## Evaluation of the guideline in reference applications
 TBD
