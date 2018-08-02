@@ -20,10 +20,10 @@
 ## Does the guideline specify the work done in the project that can benefit from the guideline?
 
 ## Other comments
-> (PhM) There are actually 2 Guidelines out of this one.
-> (PhM) 1. Do not use Heavy Libraries to code your application. Write it Pure C instead
-> (PhM) 2. Do not use complex data format. Use even RAW format when possible.
-> (PhM) So I'll write it this way
+> (PhM) There are actually 2 Guidelines out of this one:    
+> (PhM) 1. Do not use Heavy Libraries to code your application. Write it Pure C instead   
+> (PhM) 2. Do not use complex data format. Use even RAW format when possible.   
+> (PhM) So I'll write it this way   
 
 1. **Guideline advice**:
 
