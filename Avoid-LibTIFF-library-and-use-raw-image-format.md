@@ -5,7 +5,7 @@
 | Guideline Responsible (Name, Affiliation) | Alvin Sashala Naik, Thales |
 | Guideline Reviewer (Name, Affiliation) | Michael Grinberg, Fraunhofer |
 | Guideline Audience (Category) | Application developers |
-| Guideline Expertise (Category) | TBD |
+| Guideline Expertise (Category) | Application developers |
 | Guideline Keywords (Category) | Image decompression, hardware optimisation |
 
 ## Guideline advice
