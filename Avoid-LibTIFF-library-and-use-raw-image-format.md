@@ -6,7 +6,7 @@
 | Guideline Reviewer (Name, Affiliation) | Michael Grinberg, Fraunhofer |
 | Guideline Audience (Category) | Application developers |
 | Guideline Expertise (Category) | TBD |
-| Guideline Keywords (Category) | Image decompression, hardware optimisation, cross-compilation |
+| Guideline Keywords (Category) | Image decompression, hardware optimisation |
 
 ## Guideline advice
 
@@ -30,10 +30,16 @@ If you need compression on the data line because the bandwidth is not high enoug
 
 ## Instantiation of the recommended implementation method in the reference platform
 
-
+The reference platform _per se_ does not include any software libraries for image compression or decompression.
+However, depending on the chosen hardware components, hardware accelerators might be available in the platform.
+For instance, on the Zynq SoC, one may include IPs on the FPGA fabric to do data compression and decompression.
+Such an IP will be available for the application through the operating system interfaces of the driver that takes care of the FPGA of the Zynq from the ARM processor.
+The management of the IP itself has to be taken into account from the application code.
 
 ## Evaluation of the guideline in reference applications
-TBD
+
+
+
 
 ## References
 [Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%2328)  
