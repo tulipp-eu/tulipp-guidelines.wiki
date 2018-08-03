@@ -10,7 +10,7 @@
 
 ## Guideline advice
 
-
+While optimizing the application for a given target, the data structure and organisation in memory must also be optimised for the hardware accelerators to deliver their full potential.
 
 ## Insights that led to the guideline
 
