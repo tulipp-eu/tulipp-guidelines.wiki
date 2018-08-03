@@ -62,3 +62,6 @@ To review a guideline:
 35. [[Start from a pure C version of the application code before to optimize it for your embedded system]]
 36. [[Make sure all the developers are using the same tools versions]]
 37. [[Implement your own optimised libraries but rely on APIs from existing libraries]]
+38. [[Arrange your data according to what works best for the hardware architecture]]
+39. [[Do not use dynamic memory allocation]]
+
