@@ -31,7 +31,8 @@ Myriad 2 processor is a processor designed for IoT and image processing. This is
 
 ## Instantiation of the recommended implementation method in the reference platform
 
-While we 
+The libraries that come with the reference platform have been optimised to take memory organisation into account.
+Through the tool chain, the performance of a chosen data organisation can be evaluated for performance both in time spent for the processing and in required power consumption. 
 
 ## Evaluation of the guideline in reference applications
 
