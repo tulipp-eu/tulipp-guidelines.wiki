@@ -4,8 +4,8 @@
 | Guideline Number | 37 |
 | Guideline Responsible (Name, Affiliation) | Philippe Millet, Thales |
 | Guideline Reviewer (Name, Affiliation) | TBD, TBD |
-| Guideline Audience (Category) | Application developers |
-| Guideline Expertise (Category) | Application developers |
+| Guideline Audience (Category) | OS designers |
+| Guideline Expertise (Category) | OS designers, Application developers |
 | Guideline Keywords (Category) | optimisation |
 
 ## Guideline advice
