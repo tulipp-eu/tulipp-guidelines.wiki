@@ -28,7 +28,7 @@
 
 
 ## References
-[Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%2337)  
+[Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%2338)  
 
 ## Related guidelines
 
