@@ -17,6 +17,8 @@
 The use of libraries to develop application code allows to develop faster and safer as you don't have to rewrite always the same functions again and again for each new application.
 However, to benefit from the hardware accelerators and get the best performances out of the computing platform, it is required to optimise the code of the library to use the available hardware accelerators and to schedule the functions in order to maximize the utilisation of the hardware resources. 
 
+Even though some libraries, like OpenCV, are available on several targets (e.g. Intel processors or NVIDIA Graphical processors) they have not been 
+
 
 ## Recommended implementation method of the guideline along with a solid motivation for the recommendation
 
