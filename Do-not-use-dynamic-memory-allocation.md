@@ -55,6 +55,8 @@ No dynamic memory allocation is used in the operating system, the libraries and 
 The initial code of the medical use case was written on C++.
 Prior to port it to the embedded targets, we translated the code into C.
 
+The C++ code could compile on the Tegra X2 tool chain, but the performances were very poor. While we translated the code into C, we also made the allocations static and rewrote the filters in C to deal with the static allocated data.
+
 ## References
 [Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%2339)  
 
