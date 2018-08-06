@@ -66,3 +66,6 @@ To review a guideline:
 39. [[Do not use dynamic memory allocation]]
 40. [[Optimisation method]]
 41. [[Manage interrupts carefully]]
+42. [[Avoir task swapping]]
+43. [[Use TDMA to increase stability and predictability]]
+
