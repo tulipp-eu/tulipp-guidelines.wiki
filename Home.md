@@ -68,4 +68,4 @@ To review a guideline:
 41. [[Manage interrupts carefully]]
 42. [[Avoir task swapping]]
 43. [[Use TDMA to increase stability and predictability]]
-
+44. [[Fine tune the send and receive buffers]]
