@@ -64,4 +64,4 @@ To review a guideline:
 37. [[Implement your own optimised libraries but rely on APIs from existing libraries]]
 38. [[Arrange your data according to what works best for the hardware architecture]]
 39. [[Do not use dynamic memory allocation]]
-
+40. [[Optimisation method]]
