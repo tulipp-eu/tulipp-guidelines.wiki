@@ -10,7 +10,7 @@
 
 ## Guideline advice
 
- 
+If you need to execute several tasks in parallel, you have to control their scheduling to avoid to spend too much CPU time in the swapping mechanism.
 
 ## Insights that led to the guideline
 
@@ -31,6 +31,8 @@ On many-core processors, the operating system often see the cores as separate mo
 
 Write the application to control the tasks yourself or chose operating systems with scheduling policies that will avoid task swapping or that allows you to fine-tune the scheduling of your tasks.
 
+While task-swapping already causes a performance issue while it takes CPU time for internal scheduling, it is a hazardous for real-time application as tasks will fail to meet the deadlines because their execution time budget will be reduced. Therefore, real-time application should always have a strong scheduling mechanism and the users should be able to configure the scheduling policy.
+
 ## Instantiation of the recommended implementation method in the reference platform
 
 The operating system allows the user to define his own scheduling policies.
@@ -38,7 +40,14 @@ The tool chain helps the user to define the right scheduling for the application
 
 ## Evaluation of the guideline in reference applications
 
-On the medical use case the application has 
+On the medical use case the application is hard real-time continuously taking X-ray images to produce a video stream that allows the surgeon to see inside the body of a patient during surgery.
+The picture is taken by sending radiation through the body of a patient.
+Regulation law says that you cannot send radiation to a human if it is not for a purpose.
+The purpose of the device is to take X-ray images.
+So each photo that went through the patient must be used to deliver a picture for the medical staff.
+Therefore, it is not allowed to lose any frame.
+
+This constraint have been given to the operating system to schedule the tasks.
 
 ## References
 [Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%2342)  
