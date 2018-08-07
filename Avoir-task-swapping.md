@@ -4,24 +4,41 @@
 | Guideline Number | 42 |
 | Guideline Responsible (Name, Affiliation) | Philippe Millet, Thales |
 | Guideline Reviewer (Name, Affiliation) | TBD, TBD |
-| Guideline Audience (Category) | Application developers |
-| Guideline Expertise (Category) | Application developers |
+| Guideline Audience (Category) | OS designers, Application developers |
+| Guideline Expertise (Category) | OS designers, Application developers |
 | Guideline Keywords (Category) | optimisation |
 
 ## Guideline advice
 
+ 
 
 ## Insights that led to the guideline
 
+Multi-tasking is the ability for a platform (hardware components and operating system) to deal with several concurrent tasks in parallel.
+Even though your platform can handle multi-tasking, running several tasks or applications in parallel, the actual fact is that the tasks are concurrent and using the same resources.
+
+On a mono-core processor, the tasks are actually executed interlaced, one at a time sharing the processor-time. Changing from one task to another is called task-swapping. It is done by the operating system that schedules the tasks execution on the processor. 
+
+Swapping from one task to another requires the operating system to save the context of the current task in order to idle it and restore the context of the next task in schedule to be able to continue its execution.
+The saving / restore mechanism requires many memory-copy operations and is time consuming.
+When too many tasks have to be scheduled and / or when the tasks are swapped too often, then a tremendous time is spent in the swapping operation and lost for effective computation.
+
+On multi-core processor, the operating system usually hides the cores to the users and manages the mapping and scheduling of tasks. It is however usually possible to configure these operating systems to manually attach each process (or task) on a defined core to avoid task-swapping. 
+
+On many-core processors, the operating system often see the cores as separate mono-core processors and allow the users to map their tasks on each core.
 
 ## Recommended implementation method of the guideline along with a solid motivation for the recommendation
 
+Write the application to control the tasks yourself or chose operating systems with scheduling policies that will avoid task swapping or that allows you to fine-tune the scheduling of your tasks.
 
 ## Instantiation of the recommended implementation method in the reference platform
 
+The operating system allows the user to define his own scheduling policies.
+The tool chain helps the user to define the right scheduling for the application to run efficiently.
 
 ## Evaluation of the guideline in reference applications
 
+On the medical use case the application has 
 
 ## References
 [Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%2342)  
