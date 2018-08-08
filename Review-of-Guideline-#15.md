@@ -45,7 +45,7 @@ No. It also does not specify how the insights were obtained.
 
 6. **References**: 
 
-[1] J. Cong, B. Liu, S. Neuendorffer, J. Noguera, K. Vissers, and Z. Zhang, “High-Level Synthesis for FPGAs: From Prototyping to Deployment,” IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems, vol. 30, no. 4, pp. 473–491, 2011
+[1] J. Cong, B. Liu, S. Neuendorffer, J. Noguera, K. Vissers, and Z. Zhang, [“High-Level Synthesis for FPGAs: From Prototyping to Deployment,” ](http://www.ecs.umass.edu/ece/labs/vlsicad/ece667/reading/hls-survey.pdf) IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems, vol. 30, no. 4, pp. 473–491, 2011
 
 ## Track changes:
 1. 30/07/2018: Made some formatting changes in the guidelines to cope with template.
