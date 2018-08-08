@@ -4,7 +4,7 @@
 | Guideline Number | 15 |
 | Guideline Responsible (Name, Affiliation) | Fatima Kishwar, Sundance |
 | Guideline Reviewer (Name, Affiliation) | Magnus Jahre, NTNU |
-| Guideline Audience (Category) | Application developers, System architects |
+| Guideline Audience (Category) | Toolchain designers, Application developers, System architects |
 | Guideline Expertise (Category) | HW designers |
 | Guideline Keywords (Category) | FPGA, System optimisation |
 
