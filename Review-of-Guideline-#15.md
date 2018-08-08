@@ -17,7 +17,7 @@ No, but I fixed it. The necessary expertise is within hardware design.
 No, but I fixed those as well.
 
 ## Are parts of the guideline too generic or too specific?
-The guideline is in general too generic, and it is imprecise to the extent that borderlines being incorrect. It is not true that an HDL-implementation is superior to an HLS-implementation in all cases (see [1] for a counter example). In my experience, SDSoC is quite efficient when dealing with compute-kernels while it can be tricky to get it to perform on tasks that require low level memory request scheduling. In general, we want to use HLS for productivity, but this advantage is lost if we are not able to configure the HLS tool and application in a way that generates an implementation which performs well enough.
+The guideline is in general too generic, and it is imprecise to the extent that borderlines being incorrect. It is not true that an HDL-implementation is superior to an HLS-implementation in all cases (see [1] for a counter example). In my experience, SDSoC is quite efficient when dealing with compute-kernels while it can be tricky to get it to perform on tasks that require low-level memory request scheduling. In general, we want to use HLS for productivity, but this advantage is lost if we are not able to configure the HLS tool and application in a way that generates an implementation which performs well enough.
 
 The guideline needs to focus on a specific case where we compare an SDSoC implementation with an RTL implementation for a subsystem within TULIPP. This should then be contrasted with the findings by Cong et al. [1] to avoid becoming too specific.
 
@@ -35,13 +35,13 @@ No. It also does not specify how the insights were obtained.
 
 1. **Guideline advice**: Needs much higher precision. See above.
 
-2. **Insights that led to the guideline**: The current insights are not insights. The insights should be about in which cases do we need a HDL for performance and which cases can we use HLS.
+2. **Insights that led to the guideline**: The current insights are not insights. This insight is that sometimes you can use HLS and achieve sufficient performance. In other cases, you have to provide an RTL-implementation to reach the required performance. Note that I use performance in the general sense -- it can be execution time, frame rate, power dissipation, energy consumption, etc. depending on the application.
 
-3. **Recommended implementation method of the guideline along with a solid motivation for the recommendation**: This part is much better, but still needs to improve. 
+3. **Recommended implementation method of the guideline along with a solid motivation for the recommendation**: This part is much better since it states that the best choice is application-dependent, but still needs to improve. The insights should be about in which cases do we need a HDL for performance and which cases can we use HLS.
 
 4. **Instantiation of the recommended implementation method in the reference platform**: This is easy. It depends on the application whether an HLS or RTL implementation is superior, so the tools need to support both.
 
-5. **Evaluation of the guideline in reference applications**: Here, a comparison between an HLS and an RTL implementation should be performed (choose something simple) and it should be contrasted with the findings by Cong et al. [1].
+5. **Evaluation of the guideline in reference applications**: Here, a comparison between an HLS and an RTL implementation should be performed (choose something simple that is relevant to TULIPP) and it should be contrasted with the findings by Cong et al. [1].
 
 6. **References**: 
 
