@@ -49,6 +49,7 @@
 > * **Code Optimisation:** The guideline is dealing with the optimisation of source code. 
 > The source code can be either C, assembly as well as VHDL or Verilog. Optimisation can refer to executing faster or consuming less energy or less power.
 > * **FPGA:** The guideline is dealing with FPGA technology.
+> * **System optimisation:** The guideline deals with design choices that the developer needs to consider to improve a KPI such as frame rate or energy consumption.
 
 ## Are parts of the guideline too generic or too specific?
 
