@@ -6,7 +6,7 @@
 | Guideline Reviewer (Name, Affiliation) | Magnus Jahre, NTNU |
 | Guideline Audience (Category) | Application developers |
 | Guideline Expertise (Category) | Toolchain designers |
-| Guideline Keywords (Category) | Energy efficiency, Code optimization |
+| Guideline Keywords (Category) | Energy efficiency, Code optimization, FPGA |
 
 ## Guideline advice  
 Fuse as much streaming capable functions into a single accelerator as possible, to reduce the resource and latency overhead.
