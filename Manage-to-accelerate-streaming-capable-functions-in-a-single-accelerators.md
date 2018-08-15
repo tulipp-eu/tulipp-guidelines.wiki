@@ -13,7 +13,7 @@ Fuse as much streaming capable functions into a single accelerator as possible, 
 
 ## Insights that led to the guideline  
 Streaming between functions reduces the memory bandwidth consumption and decreases the computation time for applications implemented of FPGAs.
-One methodology of how to implement this is by implementing an accelerator for each function of an application and letting the tool handling the dependencies.
+One approach is to implement an accelerator for each function of an application and let the tool handle the dependencies.
 The problem is that this adds unnecessary resources to the design, which are needed to connect each function to the surrounding system.
 This problem can be solved by connecting the functions within a single accelerator using loop/function level parallelism and a FIFO.
 
