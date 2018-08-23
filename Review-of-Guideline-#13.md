@@ -21,21 +21,21 @@ I would add "voltage"
 
 ## Are parts of the guideline too generic or too specific?
 
-The recommended implementation method is quite generic, but almost trivial: "The user should measure the voltage onboard, using a multimeter or any other instrument capable of this task..".
+The recommended implementation method is quite generic, but almost trivial: "The user should measure the voltage onboard, using a multimeter or any other instrument capable of this task.".
 
 ## Does the guideline explicitly refer to the handbook? To which part of the deliverable is it relevant (e.g., chapter of D1.2/D1.3)?
 
-The guideline refers to the chapter 4 of D1.2 & D1.3, but it is not really spacifical for TULIPP reference platform. 
+The guideline refers to the chapter 4 of D1.2 & D1.3, but it is not really specifical for TULIPP reference platform. 
 
 ## Does the guideline specify the work done in the project that can benefit from the guideline?
 
-The guideline specify the work done in the project on low-level HW development.
+The guideline specifies the work done in the project on low-level HW development.
 
 ## Other comments
 
 1. **Guideline advice**:
 
-The advice "The user should choose the appropiate PSU when testing the corresponding application on the hardware" is too generic and should be improved. Maybe references to dependenties from system load could be included - in low-power systems developer tryes to select the smallest PSU. It can work with some test applications, but may make problems in other applications,  by higher temperatures etc.
+The advice "The user should choose the appropiate PSU when testing the corresponding application on the hardware" is too generic and should be improved. Maybe references to dependenties from system load could be included - in low-power systems developer tryes to select the smallest PSU. It can work with some test applications, but may make problems in other applications, by higher temperatures etc.
 
 2. **Insights that led to the guideline**: 
 
