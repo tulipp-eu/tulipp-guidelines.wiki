@@ -39,7 +39,7 @@ The advice "The user should choose the appropiate PSU when testing the correspon
 
 2. **Insights that led to the guideline**: 
 
-The description "Some of the partners within the Tulipp project have faced the issue of finding "hardware not working", when trying their use-case on the Tulipp board." is very common and can have many causes. It should be described more specific. Maybe we could make a kind or "error search graph" to help a developer/user to find out why tha system does not work. It Could include Guidelines 7, 13 and maybe some others.
+The description "Some of the partners within the Tulipp project have faced the issue of finding "hardware not working", when trying their use-case on the Tulipp board." is very common and can have many causes. It should be described more specific. Maybe we could make a kind or "error search graph" to help a developer/user to find out why tha system (HW/SW) does not work. It could include guidelines 7, 13 and maybe some others (18?).
 
 3. **Recommended implementation method of the guideline along with a solid motivation for the recommendation**:
 
