@@ -25,9 +25,9 @@ Yes, it that it will be applied to the use cases.
 Split the second paragraph in two. Make the sentence "For FPGA based systems..." a new once. Otherwise, it is a very long sentence:
 For CPU implementations, this means to maximize the utilization of the memory cache. For FPGA based systems, it means to find a structure where most data accesses use the FPGA internal memory.
 2. **Insights that led to the guideline**: 
-
+Small detail, first you write FPGA/cache memory and the the order is inverted. 
 3. **Recommended implementation method of the guideline along with a solid motivation for the recommendation**:
-
+If an FPGA is your target, try to understand how much of the internal memory ~~that~~ can be allocated to this part of the algorithm.
 4. **Instantiation of the recommended implementation method in the reference platform**:
 
 5. **Evaluation of the guideline in reference applications**:
