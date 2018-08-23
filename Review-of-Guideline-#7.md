@@ -42,7 +42,7 @@ A very concrete situation is described - upgrading from Z7015 to Z7030.
 5. **Evaluation of the guideline in reference applications**:
 
 Not described
-. 
+ 
 6. **References**: 
 
 There are no references in the guideline. Probably references to descriptions some TULIPP components could be referenced. 
