@@ -23,7 +23,7 @@ The guideline refers to the chapter 4 of D1.2 & D1.3 (especially 4.5 and 4.7), b
 
 ## Does the guideline specify the work done in the project that can benefit from the guideline?
 
-The guideline specify the work done in the project, but only one situiation/HW is described (upgrading FPGA).If we could refer to other accelerators (GPU), it would be better.
+The guideline specifies the work done in the project, but only one situiation/HW is described (upgrading FPGA). If we could refer to other accelerators (GPU), it would be better.
 
 ## Other comments
 
