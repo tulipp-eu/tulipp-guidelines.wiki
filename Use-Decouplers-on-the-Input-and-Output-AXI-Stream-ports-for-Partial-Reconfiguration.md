@@ -7,6 +7,7 @@
 | Guideline Audience (Category) | HW designers |
 | Guideline Expertise (Category) | HW designers |
 | Guideline Keywords (Category) | Partial Reconfiguration |
+| Status | Not finished |
 ## Guideline advice  
 When an application requires the use of Partial Reconfiguration techniques, the static design has to be modified accordingly. 
 ## Insights that led to the guideline  
