@@ -15,6 +15,7 @@ During reconfiguration, the FPGA re-writes the designated partition for this tas
 ## Recommended implementation method of the guideline along with a solid motivation for the recommendation  
 An instance of a decoupler should be added to all master and slave AXI-Stream interfaces for image processing applications. This will prevent rubbished being transferred in and out of the reconfigurable module during reconfiguration.
 ## Instantiation of the recommended implementation method in the reference platform  
+SDSoC demo running multiple filters from the Image Processing Library.
 ## Evaluation of the guideline in reference applications  
 A proof-of-concept has been implemented on the paper CITE_DASIP_2018_TUD_PAPER
 ## References
