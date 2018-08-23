@@ -14,5 +14,5 @@ When an application requires the use of Partial Reconfiguration techniques, the 
 ## Instantiation of the recommended implementation method in the reference platform  
 ## Evaluation of the guideline in reference applications
 ## References
-[Partial Reconfiguration Decoupler v1.0 LogiCORE IP Product Guide (PG227)](https://www.xilinx.com/support/documentation/ip_documentation/pr_decoupler/v1_0/pg227-pr-decoupler.pdf)
+[1] [Partial Reconfiguration Decoupler v1.0 LogiCORE IP Product Guide (PG227)](https://www.xilinx.com/support/documentation/ip_documentation/pr_decoupler/v1_0/pg227-pr-decoupler.pdf)
 ## Related guidelines
