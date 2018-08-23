@@ -8,7 +8,7 @@
 | Name of guideline responsible with affiliation is clearly stated | Yes |
 
 ## Is the audience of the guideline correctly specified?
-
+Yes it is. The guideline is meant for software and hardware developers.
 ## Is the expertise required to write the guideline correctly specified?
 
 ## Are the keywords well selected?
