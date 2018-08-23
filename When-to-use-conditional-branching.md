@@ -4,15 +4,15 @@
 | Guideline Number | 26 |
 | Guideline Responsible (Name, Affiliation) | Boitumelo Ruf, Fraunhofer |
 | Guideline Reviewer (Name, Affiliation) | Magnus Jahre, NTNU |
-| Guideline Audience (Category) | System architect |
-| Guideline Expertise (Category) | TBD |
-| Guideline Keywords (Category) | code optimization, GPGPU, FPGA |
+| Guideline Audience (Category) | Application developers |
+| Guideline Expertise (Category) | Hardware designers, System architects |
+| Guideline Keywords (Category) | Code optimization, GPU, FPGA |
 
 ## Guideline advice
 Conditional branching such as if-then-else is vital to most image processing applications, e.g. finding maximum similarity between pixels. While conditional branching is cheap on CPUs and FPGAs, it is to be used with caution when optimizing code for parallel GPGPU.
 
 ## Insights that led to the guideline  
-CPUs are designed for general purpose processing and are equipped with optimization strategies such as branch prediction which allow a fast response to conditional input. In order to achieve parallel processing on CPUs the programmer instantiates different threads and processes which can run concurrently on the different processing cores. The scheduler of the CPU is free to pause the processing of certain threads in order to react to important interrupts and inputs. Hence, it is not guaranteed that all threads will run synchronously. Furthermore, due to its flexibility the CPU, unlike GPGPUs, is able to only process the branch for which the conditional directive resolved to true.
+CPUs are designed for general purpose processing and are equipped with optimization strategies such as branch prediction which allow a fast response to conditional input. In order to achieve parallel processing on CPUs the programmer instantiates different threads and processes which can run concurrently on the different processing cores. The scheduler of the CPU is free to pause the processing of certain threads in order to react to important interrupts and inputs. Hence, it is not guaranteed that all threads will run synchronously. Furthermore, due to its flexibility, the CPU, unlike GPUs, is able to only process the branch for which the conditional directive resolved to true.
 
 FPGAs can also cope well with conditional branching, as HLS will create different paths for each conditional branch. The use of conditional branching is therefore very cheap when programming FPGA with the help of HLS.
 
