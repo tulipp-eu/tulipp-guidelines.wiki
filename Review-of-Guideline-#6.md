@@ -33,8 +33,8 @@ If an FPGA is your target, try to understand how much of the internal memory ~~t
 5. **Evaluation of the guideline in reference applications**:
 
 6. **References**: 
-
+None. Maybe something to help the designer with FPGA internal memory.
 
 ## Track changes:
 1. 30/07/2018: Made some formatting changes in the guidelines to cope with template.
-2. xx/xx/2018: guideline reviewed. 
+2. 23/08/2018: Guideline reviewed. 
