@@ -13,7 +13,7 @@ When an application requires the use of Partial Reconfiguration techniques, the 
 ## Insights that led to the guideline  
 During reconfiguration, the FPGA re-writes the designated partition for this task. Therefore, useless data could be transferred from and to said partition which could affect later stages of the design with incorrect, corrupt or undesirable data.
 ## Recommended implementation method of the guideline along with a solid motivation for the recommendation  
-An instance of a decoupler should be added to all master and slave AXI-Stream interfaces for image processing applications. This will prevent rubbished being transferred in and out of the reconfigurable module during reconfiguration.
+An instance of a decoupler should be added to all master and slave AXI-Stream interfaces for image processing applications. This will prevent rubbished data being transferred in and out of the reconfigurable module during reconfiguration.
 ## Instantiation of the recommended implementation method in the reference platform  
 SDSoC demo running multiple filters from the Image Processing Library.
 ## Evaluation of the guideline in reference applications  
