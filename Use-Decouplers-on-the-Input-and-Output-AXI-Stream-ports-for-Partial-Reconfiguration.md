@@ -7,13 +7,12 @@
 | Guideline Audience (Category) | HW designers |
 | Guideline Expertise (Category) | HW designers |
 | Guideline Keywords (Category) | Partial Reconfiguration |
-| Status | Not finished |
 ## Guideline advice  
 When an application requires the use of Partial Reconfiguration techniques, the static design has to be modified accordingly. The interfaces of the reconfigurable module must be decoupled while reconfiguring.
 ## Insights that led to the guideline  
-During reconfiguration, the FPGA re-writes the designated partition for this task. Therefore, useless data could be transferred from and to said partition which could affect later stages of the design with incorrect, corrupt or undesirable data.
+During reconfiguration, the FPGA re-writes the designated partition for this task. Therefore, not expected data could be transferred from and to said partition which could affect later stages of the design with incorrect, corrupt or undesirable data.
 ## Recommended implementation method of the guideline along with a solid motivation for the recommendation  
-An instance of a decoupler should be added to all master and slave AXI-Stream interfaces for image processing applications. This will prevent rubbished data being transferred in and out of the reconfigurable module during reconfiguration.
+An instance of a decoupler should be added to all master and slave AXI-Stream interfaces for image processing applications. This will prevent unwanted data being transferred in and out of the reconfigurable module during reconfiguration.
 ## Instantiation of the recommended implementation method in the reference platform  
 SDSoC demo running multiple filters from the Image Processing Library.
 ## Evaluation of the guideline in reference applications  
