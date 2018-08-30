@@ -28,7 +28,7 @@ No, the current work (measurement tools) has been designed and used due to guide
 3. **Recommended implementation method of the guideline along with a solid motivation for the recommendation**:
 -
 4. **Instantiation of the recommended implementation method in the reference platform**:
-In here, previous to clarifying the fact that not all vendors provide power measurement capabilities, maybe it'd help to clarify that some vendors actually base their products on this statement. Microsemi design FPGAs which are flash-based, and one of their claims is low power usage and avoiding configuration consumptions. Maybe changing "Not all vendors" by "Not all the SDRAM-based FPGA based board vendors" would help.
+In here, previous to clarifying the fact that not all vendors provide power measurement capabilities, maybe it'd help to clarify that some vendors actually base their products on this statement. Microsemi, for example, designs FPGAs which are flash-based, and one of their claims is low power usage and avoiding configuration consumptions. Maybe changing "Not all vendors" by "Not all the SDRAM-based FPGA based board vendors" would help.
 5. **Evaluation of the guideline in reference applications**:
 -
 6. **References**: 
