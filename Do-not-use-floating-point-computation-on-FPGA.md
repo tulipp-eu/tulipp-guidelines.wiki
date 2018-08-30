@@ -4,9 +4,9 @@
 | Guideline Number | 27 |
 | Guideline Responsible (Name, Affiliation) | Boitumelo Ruf, Fraunhofer |
 | Guideline Reviewer (Name, Affiliation) | Magnus Jahre, NTNU |
-| Guideline Audience (Category) | System architect |
-| Guideline Expertise (Category) | TBD |
-| Guideline Keywords (Category) | code optimization, FPGA, HLS |
+| Guideline Audience (Category) | Application developers |
+| Guideline Expertise (Category) | HW designers, System architects |
+| Guideline Keywords (Category) | Code optimization, FPGA |
 
 ## Guideline advice
 
@@ -29,4 +29,3 @@ TBD
 
 ## Related guidelines
 none  
-
