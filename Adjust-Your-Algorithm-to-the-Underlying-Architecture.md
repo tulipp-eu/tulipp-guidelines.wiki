@@ -6,16 +6,16 @@
 | Guideline Reviewer (Name, Affiliation) | Lester Kalms, TUD |
 | Guideline Audience (Category) | Application developers, System architect |
 | Guideline Expertise (Category) | Application Developers |
-| Guideline Keywords (Category) | Code Optimization, FPGA, GPU |
+| Guideline Keywords (Category) | Code Optimisation, FPGA, GPU |
 
 ## Guideline advice
 
-Adjust your algorithm to the underlining architecture. Not all algorithms are out of the box suitable for all kinds of accelerators (eg. FPGA or GPU). Algorithms that allow stream processing are more appropriate for FPGAs, while algorithms that require random access to memory should preferably be ported onto a GPU. Optimize and tailor your algorithm to meet the strengths of the chosen architecture.
+Adjust your algorithm to the underlining architecture. Not all algorithms are out of the box suitable for all kinds of accelerators (e.g. FPGA or GPU). Algorithms that allow stream processing are more appropriate for FPGAs, while algorithms that require random access to memory should preferably be ported onto a GPU. Optimize and tailor your algorithm to meet the strengths of the chosen architecture.
 
 ## Insights that led to the guideline
 
 ![Illustration of the concentric optimization paths of the semi-global-matching algorithm](https://github.com/tulipp-eu/tulipp-guidelines/wiki/images/semi-global-matching.png)  
-<i>Figure 1: Illustration of the concentric optimization paths of the semi-global-matching algorithm.</i>
+<i>Figure 1: Illustration of the concentric optimization paths of the semi-global-matching algorithm. [1]</i>
 
 The semi-global-matching (SGM) aglorithm [1], which is used as part the stereo processing in the UAV use-case, is initially proposed to optimze the disparity value for a given pixel ```p``` in the disparity map along concentric paths over the whole image (cf. Figure 1). This strategy requires access to the whole image data for each pixel ```p```. While such an access pattern is no restriction for the use of general purpose computation on a GPU (GPGPU), it is, at least in its initial formulation, inappropriate for streamed processing on FPGAs.
 

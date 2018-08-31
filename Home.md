@@ -45,7 +45,7 @@ To review a guideline:
 18. [[Use an external constant voltage reference for the ADC instead of the internal reference based on positive supply voltage (VDD)]]
 19. [[Isolate designs to low-power domains to reduce power consumption]]
 20. [[Beware the parameters of external data/clocking when testing or debugging]]
-21. [[Make sure to access streamed data from within accelerated function]]
+21. [[Make sure to correctly access streamed data from within accelerated function]]
 22. [[Writing for HW]]
 23. [[Remove recursion when aiming to parallelize code|Remove-recursion-when-aiming-to-parallelize-code]]
 24. [[How to optimize SGM for GPGPU|How-to-optimize-SGM-for-GPGPU]]
