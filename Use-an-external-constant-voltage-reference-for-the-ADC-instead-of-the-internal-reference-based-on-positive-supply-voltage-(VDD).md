@@ -17,7 +17,7 @@ Positive supply voltage drifts with temperature and varies with load.
 
 ## Recommended implementation method of the guideline along with a solid motivation for the recommendation 
 
-Use constant voltage reference chips such as LM385 or LT1009.
+Use constant voltage reference chips such as LM385 or LT1009. Check the accuracy of both the FPGA being used and the external reference chip. Xilinx Zynq-7000 and Artix-7 both have a internal references with stated accuracy of 1%. MicroSemi Fusion internal reference is better at 0.9%. Better still is the LT1009 at 0.2%. Some versions of the common LM385 are only 2.4%.
  
 ## Instantiation of the recommended implementation method in the reference platform  
 
