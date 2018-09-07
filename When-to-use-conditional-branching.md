@@ -1,6 +1,6 @@
 ## Guideline Information 
-| Item | Value | 
-| --- | --- | 
+| Item | Value |
+| --- | --- |
 | Guideline Number | 26 |
 | Guideline Responsible (Name, Affiliation) | Boitumelo Ruf, Fraunhofer |
 | Guideline Reviewer (Name, Affiliation) | Magnus Jahre, NTNU |

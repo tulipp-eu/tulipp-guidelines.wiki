@@ -50,7 +50,7 @@ To review a guideline:
 23. [[Remove recursion when aiming to parallelize code|Remove-recursion-when-aiming-to-parallelize-code]]
 24. [[How to optimize SGM for GPGPU|How-to-optimize-SGM-for-GPGPU]]
 25. [[Save Intermediate Storage with Dataflow Regions]]
-26. [[When to use conditional branching]]
+26. [[Use conditional branching carefully]]
 27. [[Avoid floating point computation on FPGAs without hard floating point units]]
 28. [[Avoid LibTIFF library and use raw image format]]
 29. [[Use EMVA1288 to compare cameras]]
