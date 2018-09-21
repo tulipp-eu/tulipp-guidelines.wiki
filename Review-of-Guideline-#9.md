@@ -20,8 +20,8 @@ No
 ## Does the guideline specify the work done in the project that can benefit from the guideline?
 No
 ## Other comments
-Give an example of how to organise.
-1. **Guideline advice**:
+
+1. **Guideline advice**: Give an example of how to organise.
 
 2. **Insights that led to the guideline**: 
 
