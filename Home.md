@@ -51,7 +51,7 @@ To review a guideline:
 24. [[How to optimize SGM for GPGPU|How-to-optimize-SGM-for-GPGPU]]
 25. [[Save Intermediate Storage with Dataflow Regions]]
 26. [[Use conditional branching carefully]]
-27. [[Avoid floating point computation on FPGAs without hard floating point units]]
+27. [[Do not use floating point computation on FPGA]]
 28. [[Avoid LibTIFF library and use raw image format]]
 29. [[Use EMVA1288 to compare cameras]]
 30. [[Low latency image processing over TCP IP data stream]]
