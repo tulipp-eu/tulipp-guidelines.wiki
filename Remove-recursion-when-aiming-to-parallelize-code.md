@@ -3,7 +3,7 @@
 | --- | --- | 
 | Guideline Number | 23 |
 | Guideline Responsible (Name, Affiliation) | Boitumelo Ruf, Fraunhofer |
-| Guideline Reviewer (Name, Affiliation) | Antonio Paolillo, HIPPEROS |
+| Guideline Reviewer (Name, Affiliation) | Paul Rodriguez, HIPPEROS |
 | Guideline Audience (Category) | System architect |
 | Guideline Expertise (Category) | TBD |
 | Guideline Keywords (Category) | code optimization, GPGPU, FPGA, HLS |
