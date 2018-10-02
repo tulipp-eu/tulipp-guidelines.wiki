@@ -3,7 +3,7 @@
 | --- | --- | 
 | Guideline Number | 30 |
 | Guideline Responsible (Name, Affiliation) | Alvin Sashala Naik, Thales |
-| Guideline Reviewer (Name, Affiliation) | Antonio Paolillo, HIPPEROS |
+| Guideline Reviewer (Name, Affiliation) | Paul Rodriguez, HIPPEROS |
 | Guideline Audience (Category) | OS designers, System architect |
 | Guideline Expertise (Category) | TBD |
 | Guideline Keywords (Category) | TCP/IP, Gstreamer, OpenCV, FFMPEG |
