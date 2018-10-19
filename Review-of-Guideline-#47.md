@@ -1,5 +1,3 @@
-# Review of Guideline #47
-
 ## Formatting
 
 | Item | Outcome |
