@@ -37,5 +37,7 @@ In this guideline, different variables (to implement DVFS) are discussed which n
 [2] [Xilinx, Zynq-7000 SoC (Z-7007S, Z-7012S, Z-7014S, Z-7010, Z-7015, and Z-7020): DC and AC Switching Characteristics, Xilinx, 2018.](https://www.xilinx.com/support/documentation/data_sheets/ds187-XC7Z010-XC7Z020-Data-Sheet.pdf)  
 [3] [Xilinx, Clocking Wizard v6.0, 2018.](https://www.xilinx.com/support/documentation/ip_documentation/clk_wiz/v6_0/pg065-clk-wiz.pdf)
 
+[Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%2346)
+
 ## Related guidelines
 None
