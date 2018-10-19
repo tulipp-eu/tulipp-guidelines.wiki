@@ -70,3 +70,4 @@ To review a guideline:
 43. [[Use TDMA to increase stability and predictability]]
 44. [[Fine tune the send and receive buffers]]
 45. [[Use Decouplers on the Input and Output AXI Stream ports for Partial Reconfiguration]]
+46. [[Dynamic voltage and frequency scaling (DVFS) on ZC702]]
