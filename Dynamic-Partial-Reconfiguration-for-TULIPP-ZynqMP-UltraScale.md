@@ -26,7 +26,7 @@ The evaluation has been done on the TULIPP Ultrascale+ board using a reconfigura
 ## References
 [1] [Xilinx. Zynq Ultrascale+ MPSoC Software Developer Guide, Appendix L : XilFPGA Library (v4.1)](https://www.xilinx.com/support/documentation/user_guides/ug1137-zynq-ultrascale-mpsoc-swdev.pdf)  
 [2] [Xilinx, AXI HWICAP, LogiCORE IP Product Guide, PG(134) v3.0 ](https://www.xilinx.com/support/documentation/ip_documentation/axi_hwicap/v3_0/pg134-axi-hwicap.pdf)  
-[3] [Xilinx, Zynq Ultrascale+ Device, Technical Reference Manual, UG(1085) v1.8.](https://www.xilinx.com/support/documentation/user_guides/ug1085-zynq-ultrascale-trm.pdf)
+[3] [Xilinx, Zynq Ultrascale+ Device, Technical Reference Manual, UG(1085) v1.8.](https://www.xilinx.com/support/documentation/user_guides/ug1085-zynq-ultrascale-trm.pdf)  
 [Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%2348)
 ## Related guidelines
 [Use Decouplers on the Input and Output AXI Stream ports for Partial Reconfiguration](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Use-Decouplers-on-the-Input-and-Output-AXI-Stream-ports-for-Partial-Reconfiguration)  
