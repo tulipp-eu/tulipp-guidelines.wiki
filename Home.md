@@ -72,3 +72,4 @@ To review a guideline:
 45. [[Use Decouplers on the Input and Output AXI Stream ports for Partial Reconfiguration]]
 46. [[Dynamic voltage and frequency scaling (DVFS) on ZC702]]
 47. [[Using Dynamic Partial Reconfiguration on a Xilinx device controlled by an Operating System on the Processing System]]
+48. [[Dynamic Partial Reconfiguration for TULIPP ZynqMP UltraScale]]
