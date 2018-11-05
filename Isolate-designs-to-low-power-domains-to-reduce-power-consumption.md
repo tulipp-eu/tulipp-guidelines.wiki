@@ -1,7 +1,7 @@
 ## Guideline Information 
 | Item | Value | 
 | --- | --- | 
-| Guideline Number | 20 |
+| Guideline Number | 19 |
 | Guideline Responsible (Name, Affiliation) | Björn Gottschall, NTNU |
 | Guideline Reviewer (Name, Affiliation) | Philippe Millet, Thales |
 | Guideline Audience (Category) | HW designers, System architects |
