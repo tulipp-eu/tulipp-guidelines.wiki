@@ -17,7 +17,7 @@ General:
 - After that you write your application including the code controlling the dynamic partial reconfiguration.
 
 Specific:
-- Check, which reconfiguration techniques (e.g. PCAP or ICAP in Xilinx devices) are supported by the operating system.
+- Check, which reconfiguration interface (e.g. PCAP or ICAP in Xilinx devices) are supported by the operating system.
 - Use the method which utilizes the lesser hardware (in this case PCAP).
 ## Insights that led to the guideline  
 Usually, several bugs are expected during the development phase. If you are developing an application for an operating system which is using the programming logic of a device combining processors and FPGAs on one chip, then two big areas for possible errors arise. On one hand there is the software part and on the other hand there is the hardware part. You can minimize your application development time, if you validate the hardware with the dynamic partial reconfiguration as stand-alone before writing the code for your application.
@@ -30,12 +30,11 @@ Bitstream preparation:
 - Test the bitstreams as stand-alone application on the hardware.
 
 General procedure:
-- Load the static into the local memory.
-- Configure the programming logic the first time with the initial static design.
-- Load a partial bitstream.
+- Load the static and partial bitstream into the local memory of the processor.
+- Configure the programming logic the first time with the static bitstream.
 - Decouple the reconfigure module.
-- Configure the reconfigure block in the programming logic with the partial bitstream.
-- Connect the reconfigure module again to the rest of the hardware.
+- Load the partial bitstream of the reconfigurable module via the reconfiguration interface into the programmable logic. 
+- Connect the reconfigure module to the rest of the hardware.
 
 ## Instantiation of the recommended implementation method in the reference platform 
 Two operating systems were used:
