@@ -2,7 +2,7 @@
 | Item | Value | 
 | --- | --- | 
 | Guideline Number | 20 |
-| Guideline Responsible (Name, Affiliation) | Magnus Jahre, NTNU |
+| Guideline Responsible (Name, Affiliation) | Björn Gottschall, NTNU |
 | Guideline Reviewer (Name, Affiliation) | Philippe Millet, Thales |
 | Guideline Audience (Category) | HW designers, System architects |
 | Guideline Expertise (Category) | HW designers |
