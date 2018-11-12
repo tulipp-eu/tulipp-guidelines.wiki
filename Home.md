@@ -27,7 +27,7 @@ To review a guideline:
 
 1. [Adjust Your Algorithm to the Underlying Architecture](Adjust-Your-Algorithm-to-the-Underlying-Architecture)
 2. [Choosing a Real-time Operating System](Choosing-a-Real-time-Operating-System)
-3. [Do Not Turn the FPGA Device On and Off too Frequently](Do-Not-Turn-the-FPGA-Device-On-and-Off-too-Frequently)
+3. [Turn off the FPGA device to save power if the latencies allow it](Turn-off-the-FPGA-device-to-save-power-if-the-latencies-allow-it)
 4. [Move Data Processing as Close to the Sensor as Possible](Move-Data-Processing-as-Close-to-the-Sensor-as-Possible)
 5. [Should I Use a FPGA or an ASIC?](Should-I-Use-a-FPGA-or-an-ASIC)
 6. [Reordering Loops can Reduce Bandwidth Requirements](Reordering-Loops-can-Reduce-Bandwidth-Requirements)
