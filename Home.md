@@ -25,7 +25,7 @@ To review a guideline:
 
 # Complete List of Guidelines
 
-1. [[Adjust Your Algorithm to the Underlying Architecture|Adjust-Your-Algorithm-to-the-Underlying-Architecture]]
+1. [Adjust Your Algorithm to the Underlying Architecture](Adjust-Your-Algorithm-to-the-Underlying-Architecture)
 2. [[Choosing a Real-time Operating System|Choosing-a-Real-time-Operating-System]]
 3. [[Do Not Turn the FPGA Device On and Off too Frequently|Do-Not-Turn-the-FPGA-Device-On-and-Off-too-Frequently]]
 4. [[Move Data Processing as Close to the Sensor as Possible|Move-Data-Processing-as-Close-to-the-Sensor-as-Possible]]
