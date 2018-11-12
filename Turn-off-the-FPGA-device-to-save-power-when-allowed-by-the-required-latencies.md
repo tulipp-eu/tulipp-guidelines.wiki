@@ -10,11 +10,11 @@
 
 ## Guideline advice
 
-Turning SRAM-based FPGA devices off to save active power may turn out to be counter-productive. FPGA devices can draw a high amount of power during start-up. This can deplete energy in batteries quickly if the device is powered on and off repeatedly.
+Turning SRAM-based FPGA devices off can save a significant amount of energy, but adds latencies from the start-up process and required reconfiguration. To avoid depleting energy in batteries, the platform should be switched off for longer idle times.
 
 ## Insights that led to the guideline
 
-It is traditional wisdom to turn off unused GPUs and CPUs to save power. However, this wisdom does not transfer to SRAM-based FPGA designs since they have to be reconfigured when powered on. Reconfiguration consumes extra power. The trade-offs are different for FPGAs that use non-volatile memory to store configuration data.
+It is traditional wisdom to turn off unused GPUs and CPUs to save power. However, this wisdom does not necessarily transfer to SRAM-based FPGA designs since they have to be reconfigured when powered on. Reconfiguration consumes extra power and adds additional latencies. The trade-offs are different for FPGAs that use non-volatile memory to store configuration data.
 
 ## Recommended implementation method of the guideline along with a solid motivation for the recommendation
 
