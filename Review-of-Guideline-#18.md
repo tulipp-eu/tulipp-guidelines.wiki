@@ -10,9 +10,7 @@
 | Expertise required to write the guideline correctly specified | No |
 | Keywords well selected | Yes |
 | Parts of the guideline too generic or too specific | No |
-
-## Does the guideline explicitly refer to the handbook? To which part of the deliverable is it relevant (e.g., chapter of D1.2/D1.3)?
-
+| Guideline explicitly refer to the handbook | No |
 | Guideline specify the work done in the project that can benefit from the guideline | Yes |
 
 ## Other comments
