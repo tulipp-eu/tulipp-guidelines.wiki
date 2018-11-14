@@ -25,10 +25,10 @@ While GUI IDEs are convenient for certain operations and for certain
 stages of the tool learning process, sometimes productivity can be
 enhanced by switching partially or fully to command line tools and
 scripting languages.  Most development tools, such as Xilinx SDSoC,
-can be completely controlled from the command line and scripted with
-TCL.  Time should be spent to learn these capabilities, and use them
-when doing development after the generic development process explained
-in D4.4 chapter 1.
+can be completely controlled from the command line and scripted.  Time
+should be spent to learn these capabilities, and use them when doing
+development after the generic development process explained in D4.4
+chapter 1.
 
 Examples of operations suited for scripts:
 
