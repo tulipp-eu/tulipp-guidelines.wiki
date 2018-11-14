@@ -6,26 +6,20 @@
 | --- | --- | 
 | Guideline complies with the [[Guideline-Template]] | Yes |
 | Name of guideline responsible with affiliation is clearly stated | Yes |
-
-## Is the audience of the guideline correctly specified?
-
-## Is the expertise required to write the guideline correctly specified?
-
-## Are the keywords well selected?
-
-## Are parts of the guideline too generic or too specific?
-
-## Does the guideline explicitly refer to the handbook? To which part of the deliverable is it relevant (e.g., chapter of D1.2/D1.3)?
-
-## Does the guideline specify the work done in the project that can benefit from the guideline?
+| Audience of the guideline correctly specified | Yes |
+| Expertise required to write the guideline correctly specified | No |
+| Keywords well selected | Yes |
+| Parts of the guideline too generic or too specific | No |
+| Guideline explicitly refer to the handbook | No |
+| Guideline specify the work done in the project that can benefit from the guideline | Yes |
 
 ## Other comments
 
 1. **Guideline advice**:
 
-2. **Insights that led to the guideline**: 
+2. **Insights that led to the guideline**: The internal FPGA voltage reference has a stated accuracy of 1%. 
 
-3. **Recommended implementation method of the guideline along with a solid motivation for the recommendation**:
+3. **Recommended implementation method of the guideline along with a solid motivation for the recommendation**: An FPGA internal reference may be suitable in some applications, but higher accuracy can be obtained using an external one.
 
 4. **Instantiation of the recommended implementation method in the reference platform**:
 
@@ -36,4 +30,4 @@
 
 ## Track changes:
 1. 30/07/2018: Made some formatting changes in the guidelines to cope with template.
-2. xx/xx/2018: guideline reviewed. 
+2. 14/11/2018: guideline reviewed. 
