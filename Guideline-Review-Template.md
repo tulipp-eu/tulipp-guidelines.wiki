@@ -51,6 +51,7 @@
 > * **FPGA:** The guideline is dealing with FPGA technology.
 > * **System optimisation:** The guideline deals with design choices that the developer needs to consider to improve a KPI such as frame rate or energy consumption.
 > * **GPU:** The guideline is dealing with GPU technology.
+> * **Toolchain:** The guideline is dealing with how to use the Toolchain efficiently.
 
 ## Are parts of the guideline too generic or too specific?
 

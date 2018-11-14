@@ -4,22 +4,24 @@
 | Guideline Number | 9 |
 | Guideline Responsible (Name, Affiliation) | Asbjørn Djupdal, NTNU |
 | Guideline Reviewer (Name, Affiliation) | Ahmed Sadek, TUD |
-| Guideline Audience (Category) | Toolchain designers |
-| Guideline Expertise (Category) | TBD |
+| Guideline Audience (Category) | Application Developer |
+| Guideline Expertise (Category) | Toolchain Designer |
 | Guideline Keywords (Category) | Toolchain |
 
 ## Guideline advice  
 
-In projects involving both SW and HW, it is wise to consider how the code
-is organized into different source files.  Done correctly, the build
-process will be much faster. 
+In projects involving both SW and HW, it is wise to consider how the
+code is organized into different source files.  Done correctly, the
+build process will be much faster.  This consideration must be done
+while executing the generic development process described in D4.4
+chapter 1.
 
 ## Insights that led to the guideline  
 
 It is common practice to organize source files according to
 functionality, and the HLS capabilities of SDSoC suggests that this is
 acceptable.  However, rebuild times will really suffer if done without
-care.
+care.  Experience with Xilinx SDSoC led to this guideline.
 
 ## Recommended implementation method of the guideline along with a solid motivation for the recommendation  
 
@@ -35,13 +37,24 @@ file, which is usually very fast compared to rebuilding the bitfile.
 
 ## Instantiation of the recommended implementation method in the reference platform  
 
-Example applications follow this guideline. 
+All applications will benefit from this guideline, and the TULIPP use
+cases are examples of this.
 
 ## Evaluation of the guideline in reference applications
 
+Build times are hugely dependent on application and build computer
+specifications.  However, an example can give an indication of the
+importance of the guideline.  The Xilinx LKOF example application
+needs 24 minutes to be built on a typical desktop PC when touching one
+of the HW files.  If only a SW file is touched, the application builds
+in 40 seconds.  This demonstrates that keeping SW and HW code in
+separate files is important for build efficiency.
+
 ## References
+
 [Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%239)  
 
 ## Related guidelines
+
 none  
 
