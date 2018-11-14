@@ -18,12 +18,14 @@ chapter 1.
 
 ## Insights that led to the guideline  
 
+Experience with Xilinx SDSoC led to this guideline.
+
+## Recommended implementation method of the guideline along with a solid motivation for the recommendation  
+
 It is common practice to organize source files according to
 functionality, and the HLS capabilities of SDSoC suggests that this is
 acceptable.  However, rebuild times will really suffer if done without
-care.  Experience with Xilinx SDSoC led to this guideline.
-
-## Recommended implementation method of the guideline along with a solid motivation for the recommendation  
+care.
 
 Normal source code conventions still applies, but an additional convention
 should be adopted: Put HLS code into source files of their own.  This means
