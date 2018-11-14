@@ -27,8 +27,8 @@ enhanced by switching partially or fully to command line tools and
 scripting languages.  Most development tools, such as Xilinx SDSoC,
 can be completely controlled from the command line and scripted.  Time
 should be spent to learn these capabilities, and use them when doing
-development after the generic development process explained in D4.4
-chapter 1.
+development following the generic development process explained in
+D4.4 chapter 1.
 
 Examples of operations suited for scripts:
 
