@@ -17,9 +17,9 @@
 
 1. **Guideline advice**:
 
-2. **Insights that led to the guideline**: 
+2. **Insights that led to the guideline**: The internal FPGA voltage reference has a stated accuracy of 1%. 
 
-3. **Recommended implementation method of the guideline along with a solid motivation for the recommendation**:
+3. **Recommended implementation method of the guideline along with a solid motivation for the recommendation**: An FPGA internal reference may be suitable in some applications, but higher accuracy can be obtained using an external one.
 
 4. **Instantiation of the recommended implementation method in the reference platform**:
 
