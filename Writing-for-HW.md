@@ -93,4 +93,6 @@ require a complete rewrite.
 
 ## Related guidelines
 
-None  
+* 32 [[Ensure Dataflow for FPGAs by using HLS Inline Subfunctions]]
+* 34 [[Avoid using heavy libraries while writing source code for embedded systems]]
+* 35 [[Start from a pure C version of the application code before to optimize it for your embedded system]]
