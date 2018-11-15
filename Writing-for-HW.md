@@ -77,13 +77,14 @@ CPU and one optimized for HLS.
 ## Evaluation of the guideline in reference applications
 
 The LKOF image processing application demonstrates that the same
-optimizations can not be done for both running on the CPU and for HLS,
+optimisations can not be done for both running on the CPU and for HLS,
 and that the general advise of avoiding premature optimisations is
 valid also here.  Instead of optimising early on, the LKOF application
 demonstrates that it is better to isolate the compute kernels early on
-and avoid designing them such that they are incompatbile with HLS.
-This makes sure that a future decision on optimizing for HLS does not
-require a complete rewrite.
+and design them such that they are compatbile with both HLS and
+optimisations for running on the CPU.  This makes sure that a future
+decision on optimizing for either HLS or CPU does not require a
+complete rewrite.
 
 ## References
 
