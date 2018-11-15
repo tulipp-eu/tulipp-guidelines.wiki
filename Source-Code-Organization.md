@@ -46,7 +46,7 @@ cases are examples of this.
 
 Build times are hugely dependent on application and build computer
 specifications.  However, an example can give an indication of the
-importance of the guideline.  The Xilinx LKOF example application
+importance of the guideline.  An LKOF image processing application
 needs 24 minutes to be built on a typical desktop PC when touching one
 of the HW files.  If only a SW file is touched, the application builds
 in 40 seconds.  This demonstrates that keeping SW and HW code in
