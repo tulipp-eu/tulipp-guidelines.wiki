@@ -56,8 +56,11 @@ comfortably forwarding the GUI.
 
 ## Instantiation of the recommended implementation method in the reference platform  
 
-Makefiles, deployment and debugging scripts are supplied for all
-example programs.
+The analysis tool (D4.4) has been realised, partly due to the
+scripting capabilities of the GNU and Xilinx development tools.
+Makefiles are generated automatically which control the build process
+and ties all tools together.  Most functionality of the tools provided
+by TULIPP are available from the command line, and is thus scriptable.
 
 ## Evaluation of the guideline in reference applications
 
@@ -66,6 +69,8 @@ to be reduced significantly, it is difficult to quantify, or prove,
 this advantage.  The same goes for other usages of scripting, such as
 automated tests.  However, most experienced developers would probably
 agree that command line tools and scripting enhances productivity.
+The analysis tool shows that the possibility to control tools through
+makefiles can be very useful.
 
 ## References
 

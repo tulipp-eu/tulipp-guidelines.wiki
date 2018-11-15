@@ -40,7 +40,9 @@ likely still unknown.  By keeping HLS in mind, less work will be
 required when C functions are later chosen for HW implementation. 
 
 The following guidelines increases the possibility that your code will
-be HLS compatible:
+be HLS compatible.  In addition, the HLS analysis capability of the
+analysis tool (D4.4) can be used at any stage to assess the HLS
+compatibility of any part of the application code.
 
 1. Organize your code such that the compute intensive parts are
 self-contained kernels.  Keep system and library calls elsewhere.
@@ -68,7 +70,20 @@ User Guide UG902.
 
 ## Instantiation of the recommended implementation method in the reference platform  
 
+The LKOF image processing application has its main compute kernel
+written in two different versions: One optimized for running on the
+CPU and one optimized for HLS.  
+
 ## Evaluation of the guideline in reference applications
+
+The LKOF image processing application demonstrates that the same
+optimizations can not be done for both running on the CPU and for HLS,
+and that the general advise of avoiding premature optimisations is
+valid also here.  Instead of optimising early on, the LKOF application
+demonstrates that it is better to isolate the compute kernels early on
+and avoid designing them such that they are incompatbile with HLS.
+This makes sure that a future decision on optimizing for HLS does not
+require a complete rewrite.
 
 ## References
 
