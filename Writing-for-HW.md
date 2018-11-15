@@ -4,14 +4,14 @@
 | Guideline Number | 22 |
 | Guideline Responsible (Name, Affiliation) | Asbjørn Djupdal, NTNU |
 | Guideline Reviewer (Name, Affiliation) | Julian Haase, TUD |
-| Guideline Audience (Category) | Toolchain designers, Application developers |
-| Guideline Expertise (Category) | TBD |
-| Guideline Keywords (Category) | Toolchain |
+| Guideline Audience (Category) | Application developer |
+| Guideline Expertise (Category) | Toolchain designer |
+| Guideline Keywords (Category) | Code Optimisation |
 
 ## Guideline advice
 
 To keep the possibilities for HW/SW partitioning as open as possible,
-compute intensive functions should be written with HLS in mind.
+functions doing heavy calculations should be written with HLS in mind.
 Optimizations for execution on a CPU or an FPGA should come towards
 the end of the application development process, after the HW/SW
 partition has been fixed.
@@ -25,12 +25,13 @@ rewrites.
 
 ## Recommended implementation method of the guideline along with a solid motivation for the recommendation  
 
-High level synthesis makes it possible to write HW modules to be
-executed on an FPGA using normal C code.  This is useful for SW
-programmers without HDL experience which then can produce FPGA modules
-without learning a new language.  It is also useful for experienced
-FPGA developers when full control over the resulting module is not
-needed or wanted.
+High level synthesis (HLS) makes it possible to write HW modules to be
+executed on an FPGA using normal C code.  This is one of the
+programming models mentioned in chapter 5 of D1.3.  HLS is useful for
+SW programmers without HDL experience which then can produce FPGA
+modules without learning a new language.  It is also useful for
+experienced FPGA developers when full control over the resulting
+module is not needed or wanted.
 
 The programmer can not, however, write code without considering the
 limitations of the HLS tool.  In the early phases of application
@@ -70,7 +71,11 @@ User Guide UG902.
 ## Evaluation of the guideline in reference applications
 
 ## References
+
+[Xilinx User Guide UG902](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2014_1/ug902-vivado-high-level-synthesis.pdf)
+
 [Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%2322)  
 
 ## Related guidelines
-none  
+
+None  
