@@ -2,7 +2,7 @@
 | Item | Value | 
 | --- | --- | 
 | Guideline Number | 11 |
-| Guideline Responsible (Name, Affiliation) | Magnus Jahre, NTNU |
+| Guideline Responsible (Name, Affiliation) | Björn Gottschall, NTNU |
 | Guideline Reviewer (Name, Affiliation) | Magnus Peterson, Synective Labs |
 | Guideline Audience (Category) | System architect |
 | Guideline Expertise (Category) | TBD |
@@ -26,7 +26,8 @@ The current sensor board called Lynsyn built to measure power consumption of the
 
 ## Evaluation of the guideline in reference applications
 
-TODO: Compare timestamping accuracy for TULIPP reference application X for two cases: timestamping at host-side and timestamping at current sensor-side.
+Profiling applications intrusively by requesting samples from an external ADC inevitably adds latencies for the communication. This latency can vary widely depending on the used interface and the communication stack. Lynsyn supports this type of sampling via an I2C interface, which adds ~300 us latency for the request of one sample.
+To overcome this issue, Lynsyn provides non-intrusive timestamped sampling, adding no sampling latencies from any communications due to local buffering on the ADC. The host collects the buffered data and does not interfere with the actual sampling process or the profiled application running on the target. In this way, the acquired samples represent the analog signal as good as possible.
 
 ## References
 [Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%2311)  
