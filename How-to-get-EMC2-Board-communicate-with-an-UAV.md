@@ -3,7 +3,7 @@
 | --- | --- | 
 | Guideline Number | 17 |
 | Guideline Responsible (Name, Affiliation) | Sebastian Monka, Fraunhofer |
-| Guideline Reviewer (Name, Affiliation) | Antonio Paolillo, HIPPEROS |
+| Guideline Reviewer (Name, Affiliation) | Paul Rodriguez, HIPPEROS |
 | Guideline Audience (Category) | System architect |
 | Guideline Expertise (Category) | TBD |
 | Guideline Keywords (Category) | UAV control, serial I/O, UART |
