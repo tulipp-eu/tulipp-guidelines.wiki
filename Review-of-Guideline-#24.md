@@ -8,16 +8,23 @@
 | Name of guideline responsible with affiliation is clearly stated | Yes |
 
 ## Is the audience of the guideline correctly specified?
+Yes
 
 ## Is the expertise required to write the guideline correctly specified?
+No, only TBD ...
 
 ## Are the keywords well selected?
+Yes
 
 ## Are parts of the guideline too generic or too specific?
+Maybe too specific?
+It migth be possible to generalize ths guideline a an area of similar problems instead of the SGM algorithm only, and then instead use the SGM algorithm as an example.
 
 ## Does the guideline explicitly refer to the handbook? To which part of the deliverable is it relevant (e.g., chapter of D1.2/D1.3)?
+No
 
 ## Does the guideline specify the work done in the project that can benefit from the guideline?
+Yes
 
 ## Other comments
 
