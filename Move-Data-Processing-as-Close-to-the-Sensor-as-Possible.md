@@ -32,7 +32,7 @@ If available, use on-board methods provided by the hardware manufacturer. For ex
 2. This achieved 32 frames per second. The Linux operating system only monitors the processing of the video stream. Here, the sensor is moved close to the data processing executed on the FPGA only.
 3. This achieved up to 60 frames per second.
 
-This shows that moving the sensor as close as possible to the data processing – combined with simple optimizations – can improve your system.
+This shows that moving the data processing as close as possible to the sensor – combined with simple optimizations – can improve your system.
 
 ## References
 [Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%234)  
