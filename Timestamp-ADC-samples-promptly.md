@@ -18,7 +18,7 @@ A free-running ADC enables sampling an analog signal at a high frequency. Sample
 
 ## Recommended implementation method of the guideline along with a solid motivation for the recommendation  
 
-Timestamp ADC samples promptly i.e., as close as possible to the ADC sampling instant and before sending the over the serial link to the processing program on the host computer. This ensures that the timestamps reflect the timing nature of the analog signal. 
+Timestamp ADC samples promptly i.e., as close as possible to the ADC sampling instant and before sending them over the serial link to the processing program on the host computer. This ensures that the timestamps reflect the timing nature of the analog signal. 
 
 ## Instantiation of the recommended implementation method in the reference platform  
 
