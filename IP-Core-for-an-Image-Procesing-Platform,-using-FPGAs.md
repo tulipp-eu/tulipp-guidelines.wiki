@@ -6,7 +6,7 @@
 | Guideline Reviewer (Name, Affiliation) | Magnus Jahre, NTNU |
 | Guideline Audience (Category) | HW designers, System architect |
 | Guideline Expertise (Category) | HW designers |
-| Guideline Keywords (Category) | Critical components selection, i.e. the central processor unit (CPU) |
+| Guideline Keywords (Category) | IP Cores; Platform selection; OpenCL; MathWorks, LabVIEW-FPGA; HLS; 'C-to-VHDL'|
 
 ## Guideline advice
 
