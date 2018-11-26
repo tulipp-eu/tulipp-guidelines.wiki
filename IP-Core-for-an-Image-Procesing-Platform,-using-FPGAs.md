@@ -18,7 +18,7 @@ This is a route to take if your aim to develop a system for eventual volume prod
 
 ## Insights that led to the guideline
 
-If you have chosen an FPGA (Zynq SoC) like the TULIPP Starter Kit, you should check what IP cores are available and take them into account in your toolchain and development environment.
+If you have chosen an FPGA (Zynq SoC) like the TULIPP "Starter Kit", you should check what IP cores are available and take them into account in your toolchain and development environment.
 
 In the examples and Use-Cases for TULIPP, we have an ARM-CPU integrated into the FPGA by default, so the IP Cores we refer to here will be for the FPGA fabric.
 
@@ -35,7 +35,7 @@ Options are for 'closed' IP that is sold per use/chip/system, as modern FPGA has
 
 ## Instantiation of the recommended implementation method in the reference platform
 
-A good and short read is [TULIPP Platform Concept ](http://tulipp.eu/tulipp-platform-concept/) for an overview of process to select an IP-Core. In terms of priority of approach, then it depends on budget, timescales and personal preference, but selecting an independent vendor to support your development is the most efficient and highly recommended. Plenty of vendors are available. 
+A good and short read is [TULIPP Platform Concept ](http://tulipp.eu/tulipp-platform-concept/) for an overview of a process to select an IP-Core. In terms of priority of approach, then it depends on budget, timescales and personal preference, but selecting an independent vendor to support your development is the most efficient and highly recommended. Plenty of vendors are available. 
 
 ## Evaluation of the guideline in reference applications
 
