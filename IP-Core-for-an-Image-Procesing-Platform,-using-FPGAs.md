@@ -31,7 +31,7 @@ The biggest problem will be to find a suitable IP-Core, so below are suggestions
 * Independent vendor IP-Cores, like [BarcoSilix'](https://www.altera.com/solutions/partners/partner-profile/barco-silex.html) are more expensive, but comes with support and typical also portable to next generation of FPGA. 
 Options are for 'closed' IP that is sold per use/chip/system, as modern FPGA has unique ID option or full sources and unlimited usage. These IP vendors typical support cross semiconductor cores and also offers Verilog options to enable ASIC implementation
 * One important step in the development of algorithms for FPGAs is the move by vendors towards “C-to-VHDL” in different ways and routes. It’s possible to get a software algorithm in either OpenCL, OpenGL, C or C++ (and more options coming) and convert it to target FPGA fabric. This is what TULIPP uses for the tool-chain and enables porting of current applications that can be tested on a CPU and moved to FPGA.
-* The high-level Model programming of FPGA is also possible, but expensive. Tools like MathWork's [Simulink](https://uk.mathworks.com/solutions/fpga-design.html) [vendor agnostic] and NI's L[LabVIEW](http://www.ni.com/labview/fpga/) FPGA [vendor specific] can create executable code that can be ported to the FPGA found on TULIPP Starter Kit.
+* The high-level Model programming of FPGA is also possible, but expensive. Tools like MathWork's [Simulink](https://uk.mathworks.com/solutions/fpga-design.html) [vendor agnostic] and NI's [LabVIEW](http://www.ni.com/labview/fpga/) FPGA [vendor specific] can create executable code that can be ported to the FPGA found on TULIPP Starter Kit.
 
 ## Instantiation of the recommended implementation method in the reference platform
 
