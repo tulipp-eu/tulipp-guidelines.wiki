@@ -10,7 +10,7 @@
 
 ## Guideline advice
 
-The choice of an FPGA for an Image Processing system has benefits in terms of flexible Input/Output, as can implement the entire camera standard found in Table 1 of [D1.1 Reference Platform](http://tulipp.eu/wp-content/uploads/2016/12/D1.1_Reference_Platform_v1_20161215.pdf) - page 35.
+The choice of an FPGA for an Image Processing system has benefits in terms of flexible Input/Output, as can implement the any camera standard found in Table 1 of [D1.1 Reference Platform](http://tulipp.eu/wp-content/uploads/2016/12/D1.1_Reference_Platform_v1_20161215.pdf) - page 35.
  
 An FPGA can also provide pre/-post processing on images. It’s actually possible to add 32-bit and/or 64-bit CPUs inside a bare-bone FPGA and that typically comes as an IP-Core, but it uses a lot of the FPGA resources. 
 
