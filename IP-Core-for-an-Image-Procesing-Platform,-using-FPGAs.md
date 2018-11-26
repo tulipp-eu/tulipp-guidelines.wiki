@@ -39,7 +39,7 @@ In terms of priority of approach, then it depends on budget, timescales and pers
 
 ## Evaluation of the guideline in reference applications
 
-The TULIPP toolchain will contain a few examples of IP-Cores that has been selected to support our Use-Cases.
+The TULIPP "Starter Kit" will contain a few examples of IP-Cores that has been selected or developed to support our Use-Cases and these have been shared on [Hackaday IP ](https://hackaday.io/) and the Medical/ADAS uses the [HDMI Out](https://hackaday.io/project/28240-zynq-ultrascale-hdmi-out) IP-Core and the UAV Use-Case also uses the [Camera IP](https://hackaday.io/project/27372-cameralink-on-the-zynq-based-tulipp-platform) to get video stream from a camera.
 
 ## References
 [Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%235)  
