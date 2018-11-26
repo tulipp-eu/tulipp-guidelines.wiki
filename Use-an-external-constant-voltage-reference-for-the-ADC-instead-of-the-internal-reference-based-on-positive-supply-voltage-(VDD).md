@@ -25,7 +25,7 @@ Lynsyn, the power measurement board, part of the power measurement utility (STHE
 
 ## Evaluation of the guideline in reference applications
 
-The lynsyn board could have been used with the internal reference voltage derived from Vdd.  This would have made the ADC accuracy dependent on the accuracy of the power supply, and susceptible to noise from all devices drawing current from Vdd.  By using the LT1009, the accuracy is 0.2%. 
+The lynsyn board could have been used with the internal reference voltage derived from VDD.  This would have made the ADC accuracy dependent on the accuracy of the power supply, and susceptible to noise from all devices drawing current from VDD.  By using the LT1009, the accuracy is 0.2%. 
 
 ## References
 [Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%2318)  
