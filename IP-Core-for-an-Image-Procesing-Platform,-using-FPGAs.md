@@ -39,7 +39,7 @@ A good and short read is [TULIPP Platform Concept ](http://tulipp.eu/tulipp-plat
 
 ## Evaluation of the guideline in reference applications
 
-Some of the TULIPP "Starter Kit" will contain a few examples of IP-Cores that has been selected or developed to support our Use-Cases and these have been shared on [Hackaday IP ](https://hackaday.io/) and the Medical/ADAS uses the [HDMI Out](https://hackaday.io/project/28240-zynq-ultrascale-hdmi-out) IP-Core and the UAV Use-Case also uses the [Camera IP](https://hackaday.io/project/27372-cameralink-on-the-zynq-based-tulipp-platform) to get video stream from a camera. One of the TULIPP "Starter Kit", called ["AGRI"](https://www.slideshare.net/SundanceDotCom/tulipp-starter-kit-agri) has a number of IP-Cores that are shared with the community
+Some of the TULIPP "Starter Kit" will contain a few examples of IP-Cores that has been selected or developed to support our Use-Cases and these have been shared on [Hackaday IP ](https://hackaday.io/) and the [Medical](tulipp.eu/medical-x-ray-imaging)/[ADAS](tulipp.eu/advanced-driver-assistance) uses the [HDMI Out](https://hackaday.io/project/28240-zynq-ultrascale-hdmi-out) IP-Core and the [UAV](http://tulipp.eu/surveillance-and-rescue-uavs/) Use-Case also uses the [Camera IP](https://hackaday.io/project/27372-cameralink-on-the-zynq-based-tulipp-platform) to get video stream from a camera. One of the TULIPP "Starter Kit", called ["AGRI"](https://www.slideshare.net/SundanceDotCom/tulipp-starter-kit-agri) has a number of IP-Cores that are shared with the community
 
 ## References
 [Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%235)  
