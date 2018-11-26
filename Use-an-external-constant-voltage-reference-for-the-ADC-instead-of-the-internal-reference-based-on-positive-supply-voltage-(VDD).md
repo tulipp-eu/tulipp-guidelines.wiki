@@ -5,7 +5,7 @@
 | Guideline Responsible (Name, Affiliation) | Asbjørn Djupdal, NTNU |
 | Guideline Reviewer (Name, Affiliation) | Graeme Parker, Sundance |
 | Guideline Audience (Category) | HW designers |
-| Guideline Expertise (Category) | TBD |
+| Guideline Expertise (Category) | HW designers |
 | Guideline Keywords (Category) | ADC, measurement |
 
 ## Guideline advice  
