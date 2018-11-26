@@ -6,7 +6,7 @@
 | Guideline Reviewer (Name, Affiliation) | Magnus Jahre, NTNU |
 | Guideline Audience (Category) | HW designers, System architect |
 | Guideline Expertise (Category) | HW designers |
-| Guideline Keywords (Category) | IP Cores; Platform selection; OpenCL; MathWorks, LabVIEW-FPGA; HLS; 'C-to-VHDL'|
+| Guideline Keywords (Category) | IP Cores; Platform selection; OpenVX; OpenCL; MathWorks, LabVIEW-FPGA; HLS; 'C-to-VHDL'|
 
 ## Guideline advice
 
