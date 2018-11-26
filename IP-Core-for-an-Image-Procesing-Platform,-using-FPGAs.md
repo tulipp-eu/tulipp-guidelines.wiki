@@ -35,11 +35,11 @@ Options are for 'closed' IP that is sold per use/chip/system, as modern FPGA has
 
 ## Instantiation of the recommended implementation method in the reference platform
 
-In terms of priority of approach, then it depends on budget, timescales and personal preference, but selecting an independent vendor to support your development is the most efficient and highly recommended. Plenty of vendors are available. 
+A good and short read is [TULIPP Platform Concept ](http://tulipp.eu/tulipp-platform-concept/) for an overview of process to select an IP-Core. In terms of priority of approach, then it depends on budget, timescales and personal preference, but selecting an independent vendor to support your development is the most efficient and highly recommended. Plenty of vendors are available. 
 
 ## Evaluation of the guideline in reference applications
 
-The TULIPP "Starter Kit" will contain a few examples of IP-Cores that has been selected or developed to support our Use-Cases and these have been shared on [Hackaday IP ](https://hackaday.io/) and the Medical/ADAS uses the [HDMI Out](https://hackaday.io/project/28240-zynq-ultrascale-hdmi-out) IP-Core and the UAV Use-Case also uses the [Camera IP](https://hackaday.io/project/27372-cameralink-on-the-zynq-based-tulipp-platform) to get video stream from a camera.
+Some of the TULIPP "Starter Kit" will contain a few examples of IP-Cores that has been selected or developed to support our Use-Cases and these have been shared on [Hackaday IP ](https://hackaday.io/) and the Medical/ADAS uses the [HDMI Out](https://hackaday.io/project/28240-zynq-ultrascale-hdmi-out) IP-Core and the UAV Use-Case also uses the [Camera IP](https://hackaday.io/project/27372-cameralink-on-the-zynq-based-tulipp-platform) to get video stream from a camera. One of the TULIPP "Starter Kit", called ["AGRI"](https://www.slideshare.net/SundanceDotCom/tulipp-starter-kit-agri) has a number of IP-Cores that are shared with the community
 
 ## References
 [Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%235)  
