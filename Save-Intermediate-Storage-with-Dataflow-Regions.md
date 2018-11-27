@@ -40,6 +40,8 @@ The analysis tool includes special support for streaming applications.  Streamin
 
 ## Evaluation of the guideline in reference applications
 
+The LKOF image processing application will not fit in the FPGA fabric of the Zynq ultrascale if dataflow is not used.  Intermediate buffers will be too large for the internal FPGA BRAM. 
+
 ## References
 
 * Xilinx UG902 (Vivado HLS)
