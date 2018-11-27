@@ -41,6 +41,8 @@ The analysis tool includes special support for streaming applications.  Streamin
 ## Evaluation of the guideline in reference applications
 
 ## References
+
+Xilinx UG902 (Vivado HLS)
 [Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%2325)  
 
 ## Related guidelines
