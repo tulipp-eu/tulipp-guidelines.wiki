@@ -36,7 +36,7 @@ necessary intermediate storage to only a one-element FIFO
 
 ## Instantiation of the recommended implementation method in the reference platform  
 
-The analysis tool includes special support for streaming applications.  Streaming applications can be optimised with help from the automatic design space exploration (DSE) feature of the analysis tool. 
+The analysis tool includes special support for streaming applications.  Streaming applications can be optimised with help from the automatic design space exploration (DSE) feature of the analysis tool.  See section 2.3.1 in D4.4.  
 
 ## Evaluation of the guideline in reference applications
 
