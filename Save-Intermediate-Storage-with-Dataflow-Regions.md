@@ -4,9 +4,9 @@
 | Guideline Number | 25 |
 | Guideline Responsible (Name, Affiliation) | Asbjørn Djupdal, NTNU |
 | Guideline Reviewer (Name, Affiliation) | Paul Rodriguez, HIPPEROS |
-| Guideline Audience (Category) | System architect |
-| Guideline Expertise (Category) | TBD |
-| Guideline Keywords (Category) | HLS |
+| Guideline Audience (Category) | System architect, application designer |
+| Guideline Expertise (Category) | Toolchain designer |
+| Guideline Keywords (Category) | Toolchain, FPGA, Code optimisation |
 
 ## Guideline advice
 
@@ -35,6 +35,8 @@ necessary intermediate storage to only a one-element FIFO
 (e.g. holding a single pixel).
 
 ## Instantiation of the recommended implementation method in the reference platform  
+
+The analysis tool includes special support for streaming applications.  Streaming applications can be optimised with help from the automatic design space exploration (DSE) feature of the analysis tool. 
 
 ## Evaluation of the guideline in reference applications
 
