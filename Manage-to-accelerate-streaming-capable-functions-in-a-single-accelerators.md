@@ -39,7 +39,7 @@ We compared the off-chip and on-chip method with each other using the Image Proc
 
 | Resource | On-Chip | Off-Chip |
 | --- | --- | --- |
-| Guideline Number | 14 | 0 |
+| DSP  | 14 | 0 |
 | Guideline Responsible (Name, Affiliation) | Lester Kalms, TUD | 0 |
 | Guideline Reviewer (Name, Affiliation) | Magnus Jahre, NTNU | 0 |
 | Guideline Audience (Category) | Application developers | 0 |
@@ -47,7 +47,7 @@ We compared the off-chip and on-chip method with each other using the Image Proc
 | Guideline Keywords (Category) | Energy efficiency, Code optimization, FPGA | 0 |
 
 | Resource | On-Chip | Off-Chip |
-| --- | --- | 
+| --- | --- | --- |
 | DSP | 2 | 2 |
 | BRAM | 19 | 50 |
 | LUT | 12258 | 28846 |
