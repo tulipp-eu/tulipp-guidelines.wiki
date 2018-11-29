@@ -9,13 +9,10 @@
 | Guideline Keywords (Category) | Energy efficiency, Code optimization, FPGA |
 
 ## Guideline advice  
-Fuse as much streaming capable functions into a single accelerator as possible, to reduce the resource and latency overhead.
+Exchange data between streaming capable functions via on-chip resources by fusing the functions into one single accelerator if possible.
 
 ## Insights that led to the guideline  
-Streaming between functions reduces the memory bandwidth consumption and decreases the computation time for applications implemented of FPGAs.
-One approach is to implement an accelerator for each function of an application and let the tool handle the dependencies.
-The problem is that this adds unnecessary resources to the design, which are needed to connect each function to the surrounding system.
-This problem can be solved by connecting the functions within a single accelerator using loop/function level parallelism and a FIFO.
+There are different possibilities to communicate data between streaming capable functions. The first method would be to exchange data via main memory. This creates resource overhead, due to additional interfaces, DMAs and interconnection networks. Furthermore, the communication increases the latency and the bandwidth utilization. A second method takles these issues by streaming the data between two seperate accelerators. This can either be done in the Vivado block design or by automatized by the SDSoC tool. The last method would optimize this by implementing both functions into one accelerator, which would further reduce additional hardware resources needed for the communication and integration of both functions. Additionally, it is faster to implement the last method.
 
 ## Recommended implementation method of the guideline along with a solid motivation for the recommendation  
 The different functions are designed to be streaming capable using the DATFLOW pragma and can be connected to each other with a FIFO. The following code example shows how to connect the streaming capable functions func1 and func2.
@@ -39,20 +36,11 @@ We compared the off-chip and on-chip method with each other using the Image Proc
 
 | Resource | On-Chip | Off-Chip |
 | --- | --- | --- |
-| DSP  | 14 | 0 |
-| Guideline Responsible (Name, Affiliation) | Lester Kalms, TUD | 0 |
-| Guideline Reviewer (Name, Affiliation) | Magnus Jahre, NTNU | 0 |
-| Guideline Audience (Category) | Application developers | 0 |
-| Guideline Expertise (Category) | Toolchain designers | 0 |
-| Guideline Keywords (Category) | Energy efficiency, Code optimization, FPGA | 0 |
-
-| Resource | On-Chip | Off-Chip |
-| --- | --- | --- |
 | DSP | 2 | 2 |
 | BRAM | 19 | 50 |
-| LUT | 12258 | 28846 |
-| FF | 13176 | 34851 |
-| Estimated Time | 23.6 ms | 93 ms |
+| LUT | 12258 | 29024 |
+| FF | 13176 | 35556 |
+| Estimated Time | 23.6 ms | 66.2 ms |
 
 ## References
 [Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%2314)  
