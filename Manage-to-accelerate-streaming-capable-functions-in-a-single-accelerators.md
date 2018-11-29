@@ -46,13 +46,13 @@ We compared the off-chip and on-chip method with each other using the Image Proc
 | Guideline Expertise (Category) | Toolchain designers |
 | Guideline Keywords (Category) | Energy efficiency, Code optimization, FPGA |
 
-| Resource       | On-Chip | Off-Chip |
+| Resource | On-Chip | Off-Chip |
 | --- | --- | 
-| DSP            |       2 |        2 |
-| BRAM           |      19 |       50 |
-| LUT            |   12258 |    28846 |
-| FF             |   13176 |    34851 |
-| Estimated Time | 23.6 ms |    93 ms |
+| DSP | 2 | 2 |
+| BRAM | 19 | 50 |
+| LUT | 12258 | 28846 |
+| FF | 13176 | 34851 |
+| Estimated Time | 23.6 ms | 93 ms |
 
 ## References
 [Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%2314)  
