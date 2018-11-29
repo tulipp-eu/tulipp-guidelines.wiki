@@ -37,6 +37,15 @@ A more precise example is provided in the Image Processing Library (IPL), which 
 ## Evaluation of the guideline in reference applications
 We compared the off-chip and on-chip method with each other using the Image Processing Library for the example described above. For evaluation, we used the estimation results of the SDSoC tool using the zcu102 for 1080p images.
 
+| Item | Value | 
+| --- | --- | 
+| Guideline Number | 14 |
+| Guideline Responsible (Name, Affiliation) | Lester Kalms, TUD |
+| Guideline Reviewer (Name, Affiliation) | Magnus Jahre, NTNU |
+| Guideline Audience (Category) | Application developers |
+| Guideline Expertise (Category) | Toolchain designers |
+| Guideline Keywords (Category) | Energy efficiency, Code optimization, FPGA |
+
 | Resource       | On-Chip | Off-Chip |
 | --- | --- | 
 | DSP            |       2 |        2 |
