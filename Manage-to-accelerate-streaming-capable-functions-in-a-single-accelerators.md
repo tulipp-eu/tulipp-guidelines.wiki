@@ -38,6 +38,7 @@ A more precise example is provided in the Image Processing Library (IPL), which 
 We compared the off-chip and on-chip method with each other using the Image Processing Library for the example described above. For evaluation, we used the estimation results of the SDSoC tool using the zcu102 for 1080p images.
 
 | Resource       | On-Chip | Off-Chip |
+| --- | --- | 
 | DSP            |       2 |        2 |
 | BRAM           |      19 |       50 |
 | LUT            |   12258 |    28846 |
