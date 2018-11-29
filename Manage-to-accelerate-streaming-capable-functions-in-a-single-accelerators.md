@@ -32,10 +32,17 @@ The different functions are designed to be streaming capable using the DATFLOW p
 </code></pre>
 
 ## Instantiation of the recommended implementation method in the reference platform  
-Implementation examples are provided by the image processing library.
+A more precise example is provided in the Image Processing Library (IPL), which uses the same methodology as in the example above. In the main.cpp file there is a function called "hwTestExampleApplication".
 
 ## Evaluation of the guideline in reference applications
-TBD
+We compared the off-chip and on-chip method with each other using the Image Processing Library for the example described above. For evaluation, we used the estimation results of the SDSoC tool using the zcu102 for 1080p images.
+
+| Resource       | On-Chip | Off-Chip |
+| DSP            |       2 |        2 |
+| BRAM           |      19 |       50 |
+| LUT            |   12258 |    28846 |
+| FF             |   13176 |    34851 |
+| Estimated Time | 23.6 ms |    93 ms |
 
 ## References
 [Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%2314)  
