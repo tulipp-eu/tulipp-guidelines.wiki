@@ -38,13 +38,13 @@ A more precise example is provided in the Image Processing Library (IPL), which 
 We compared the off-chip and on-chip method with each other using the Image Processing Library for the example described above. For evaluation, we used the estimation results of the SDSoC tool using the zcu102 for 1080p images.
 
 | Resource | On-Chip | Off-Chip |
-| --- | --- | |
-| Guideline Number | 14 | |
-| Guideline Responsible (Name, Affiliation) | Lester Kalms, TUD | |
-| Guideline Reviewer (Name, Affiliation) | Magnus Jahre, NTNU | |
-| Guideline Audience (Category) | Application developers | |
-| Guideline Expertise (Category) | Toolchain designers | |
-| Guideline Keywords (Category) | Energy efficiency, Code optimization, FPGA | |
+| --- | --- | --- |
+| Guideline Number | 14 | 0 |
+| Guideline Responsible (Name, Affiliation) | Lester Kalms, TUD | 0 |
+| Guideline Reviewer (Name, Affiliation) | Magnus Jahre, NTNU | 0 |
+| Guideline Audience (Category) | Application developers | 0 |
+| Guideline Expertise (Category) | Toolchain designers | 0 |
+| Guideline Keywords (Category) | Energy efficiency, Code optimization, FPGA | 0 |
 
 | Resource | On-Chip | Off-Chip |
 | --- | --- | 
