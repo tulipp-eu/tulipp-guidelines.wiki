@@ -3,7 +3,7 @@
 | --- | --- | 
 | Guideline Number | 38 |
 | Guideline Responsible (Name, Affiliation) | Philippe Millet, Thales |
-| Guideline Reviewer (Name, Affiliation) | TBD, TBD |
+| Guideline Reviewer (Name, Affiliation) | Muhammad Ali, TUD |
 | Guideline Audience (Category) | Application developers |
 | Guideline Expertise (Category) | Application developers |
 | Guideline Keywords (Category) | optimisation |
