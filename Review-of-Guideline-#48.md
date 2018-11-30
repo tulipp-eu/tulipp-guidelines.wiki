@@ -15,20 +15,10 @@ Yes
 The guideline is specific to a toolchain limitation for a particular hardware architecture.
 
 ## Does the guideline explicitly refer to the handbook? To which part of the deliverable is it relevant (e.g., chapter of D1.2/D1.3)?
-
+It should be referenced in the tool-chain chapter of D1.3 as a limitation of the Xilinx library for the moment to offer   partial reconfiguration for Xilinx Zynq Ultrascale modules, and define the alternate hardware design. 
 ## Does the guideline specify the work done in the project that can benefit from the guideline?
 yes
 ## Other comments
-
-1. **Guideline advice**:
-
-2. **Insights that led to the guideline**: 
-
-3. **Recommended implementation method of the guideline along with a solid motivation for the recommendation**:
-
-4. **Instantiation of the recommended implementation method in the reference platform**:
-
-5. **Evaluation of the guideline in reference applications**:
 
 6. **References**: 
 
