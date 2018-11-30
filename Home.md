@@ -38,7 +38,7 @@ To review a guideline:
 11. [Timestamp ADC samples promptly](Timestamp-ADC-samples-promptly)
 12. [Save implementation time by delegating customizations to the hardware vendor](Save-implementation-time-by-delegating-customizations-to-the-hardware-vendor)
 13. [Selecting PSU to supply the chosen hardware](Selecting-PSU-to-supply-the-chosen-hardware)
-14. [Manage to accelerate streaming capable functions in a single accelerators](Manage-to-accelerate-streaming-capable-functions-in-a-single-accelerators)
+14. [Streaming accelerators should use on chip resources for communication](Streaming-accelerators-should-use-on-chip-resources-for-communication)
 15. [Integrating your image processing HDL code with the platform](Integrating-your-image-processing-HDL-code-with-the-platform)
 16. [Use Hardware In the Loop (HIL) testing rather than wait for a final hardware](Use-Hardware-In-the-Loop-%28HIL%29-testing-rather-than-wait-for-a-final-hardware)
 17. [How to get EMC2 Board communicate with an UAV](How-to-get-EMC2-Board-communicate-with-an-UAV)
