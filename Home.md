@@ -66,7 +66,7 @@ To review a guideline:
 39. [Do not use dynamic memory allocation](Do-not-use-dynamic-memory-allocation)
 40. [Optimisation method](Optimisation-method)
 41. [Manage interrupts carefully](Manage-interrupts-carefully)
-42. [Avoir task swapping](Avoir-task-swapping)
+42. [Avoid task swapping](Avoid-task-swapping)
 43. [Use TDMA to increase stability and predictability](Use-TDMA-to-increase-stability-and-predictability)
 44. [Fine tune the send and receive buffers](Fine-tune-the-send-and-receive-buffers)
 45. [Use Decouplers on the Input and Output AXI Stream ports for Partial Reconfiguration](Use-Decouplers-on-the-Input-and-Output-AXI-Stream-ports-for-Partial-Reconfiguration)
