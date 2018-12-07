@@ -1,12 +1,12 @@
-## Guideline Information 
-| Item | Value | 
-| --- | --- | 
+## Guideline Information
+| Item | Value |
+| --- | --- |
 | Guideline Number | 33 |
 | Guideline Responsible (Name, Affiliation) | Boitumelo Ruf, Fraunhofer |
 | Guideline Reviewer (Name, Affiliation) | Magnus Peterson, Synective Labs |
-| Guideline Audience (Category) | System architect |
-| Guideline Expertise (Category) | TBD |
-| Guideline Keywords (Category) | Data Logging |
+| Guideline Audience (Category) | System architect, Application developers |
+| Guideline Expertise (Category) | Application developers |
+| Guideline Keywords (Category) | Data Logging, FAT, SDCard |
 
 ## Guideline advice
 If process data needs to be stored (e.g. for post processing or verification) you can use the SD Card as a non volatile storage.
@@ -18,6 +18,8 @@ https://embeddedcentric.com/data-logging-using-sd-cards/
 ## Recommended implementation method of the guideline along with a solid motivation for the recommendation  
 Firstly, we need FatFs. This is a generic FAT/exFAT filesystem module for small embedded systems. More information can be found here:
 http://elm-chan.org/fsw/ff/00index_e.html
+
+The examples below were developed as part of an application run in a standalone environment, i.e. no OS running underneath.
 
 **1.** The corresponding file is included with:
 `#include "ff.h"`
