@@ -3,7 +3,7 @@
 | --- | --- | 
 | Guideline Number | 39 |
 | Guideline Responsible (Name, Affiliation) | Philippe Millet, Thales |
-| Guideline Reviewer (Name, Affiliation) | TBD, TBD |
+| Guideline Reviewer (Name, Affiliation) | Habib ul hasan Khan, TUD |
 | Guideline Audience (Category) | Application developers |
 | Guideline Expertise (Category) | Application developers |
 | Guideline Keywords (Category) | optimisation |
