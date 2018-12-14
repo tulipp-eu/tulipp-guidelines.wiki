@@ -1,9 +1,9 @@
-## Guideline Information 
-| Item | Value | 
-| --- | --- | 
+## Guideline Information
+| Item | Value |
+| --- | --- |
 | Guideline Number | 35 |
 | Guideline Responsible (Name, Affiliation) | Philippe Millet, Thales |
-| Guideline Reviewer (Name, Affiliation) | TBD, TBD |
+| Guideline Reviewer (Name, Affiliation) | Boitumelo Ruf, FHG |
 | Guideline Audience (Category) | Application developers |
 | Guideline Expertise (Category) | Application developers |
 | Guideline Keywords (Category) | optimisation |
@@ -15,7 +15,7 @@ When porting an application to an embedded system, start by writing a pure C ver
 ## Insights that led to the guideline
 When we worked on the medical use case, we got a C++ source code implemented on Linux and linked against several libraries.
 The first target we wanted to evaluate was the NVidia Tegra X2 SoC (TX2). Since the TX2 runs an Ubuntu Linux, we just recompiled the code with the libraries and let it run on the ARM processor.
-It was running but the performances were very poor and we wanted to make use of the GPU matrix. 
+It was running but the performances were very poor and we wanted to make use of the GPU matrix.
 Because the code was based on image format and C++ classes that manipulated the images, it was tricky to identify the part of the code that we could change, but even when it was possible, we did not get the performances we were expected.
 
 ## Recommended implementation method of the guideline along with a solid motivation for the recommendation
@@ -28,7 +28,7 @@ When the application has to be ported on an operating system (OS) it might also 
 ## Instantiation of the recommended implementation method in the reference platform
 
 The reference platform implemented in Tulipp (hardware platform + operating system + libraries + tool chain) does not use C++ and relies on C code and the APIs of the HIPPEROS operating system.
-Since the code could be adapted to several platforms, we isolated the target dependent code in a set of files that has to be adapted when porting the software onto another hardware platform. 
+Since the code could be adapted to several platforms, we isolated the target dependent code in a set of files that has to be adapted when porting the software onto another hardware platform.
 We expect the application to have the same implementation strategy.
 
 ## Evaluation of the guideline in reference applications
