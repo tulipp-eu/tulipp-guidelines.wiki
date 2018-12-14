@@ -1,5 +1,3 @@
-# Review of Guideline #45
-
 ## Formatting
 
 | Item | Outcome |
