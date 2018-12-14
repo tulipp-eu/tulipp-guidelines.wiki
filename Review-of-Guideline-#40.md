@@ -38,8 +38,10 @@ In the first sentence, is there something wrong? Do you mean "metrics" instead o
 5. **Evaluation of the guideline in reference applications**:
 
 6. **References**:
+Add related Guidelines, such as:
+1. [Adjust Your Algorithm to the Underlying Architecture](Adjust-Your-Algorithm-to-the-Underlying-Architecture)
 
 
 ## Track changes:
 1. 06/08/2018: Guideline created
-2. xx/xx/2018: guideline reviewed.
+2. 14/12/2018: guideline reviewed.

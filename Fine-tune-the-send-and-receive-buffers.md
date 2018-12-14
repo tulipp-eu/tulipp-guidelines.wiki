@@ -1,20 +1,20 @@
-## Guideline Information 
-| Item | Value | 
-| --- | --- | 
+## Guideline Information
+| Item | Value |
+| --- | --- |
 | Guideline Number | 44 |
 | Guideline Responsible (Name, Affiliation) | Philippe Millet, Thales |
-| Guideline Reviewer (Name, Affiliation) | TBD, TBD |
+| Guideline Reviewer (Name, Affiliation) | Boitumelo Ruf, FHG |
 | Guideline Audience (Category) | Application developers |
 | Guideline Expertise (Category) | Application developers |
 | Guideline Keywords (Category) | optimisation |
 
 ## Guideline advice
 
-The send and receive buffers of the communication mediums must be sized for each application big enough to avoid the  concertina effect but as small as possible to use as little memory resources as possible.
+The send and receive buffers of the communication mediums must be sized for each application big enough to avoid the concertina effect but as small as possible to use as little memory resources as possible.
 
 ## Insights that led to the guideline
 
-Concertina effects can occur when a data flow or a pipeline has to stop at some stage. 
+Concertina effects can occur when a data flow or a pipeline has to stop at some stage.
 Like in traffic jam, it will then propagate in the pipeline and reduce the performance of the whole system.
 
 This effect arise mostly when a task in the pipeline has variability (either it needs a variable time to compute or it delivers a variable amount of data). This variability has to propagate in the system and will impact the neighbor tasks.
@@ -41,4 +41,3 @@ To be checked with Antonio...
 [Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%2344)  
 
 ## Related guidelines
-
