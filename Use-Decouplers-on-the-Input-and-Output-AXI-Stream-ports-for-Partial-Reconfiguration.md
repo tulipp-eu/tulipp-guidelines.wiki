@@ -19,4 +19,7 @@ SDSoC demo running multiple filters from the Image Processing Library.
 A proof-of-concept has been implemented on the paper CITE_DASIP_2018_TUD_PAPER
 ## References
 [1] [Partial Reconfiguration Decoupler v1.0 LogiCORE IP Product Guide (PG227)](https://www.xilinx.com/support/documentation/ip_documentation/pr_decoupler/v1_0/pg227-pr-decoupler.pdf)
+
+[Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%2345)  
+
 ## Related guidelines
