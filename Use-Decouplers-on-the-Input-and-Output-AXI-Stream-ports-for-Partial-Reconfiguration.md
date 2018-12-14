@@ -3,7 +3,7 @@
 | --- | --- | 
 | Guideline Number | 45 |
 | Guideline Responsible (Name, Affiliation) | Ariel Podlubne, TUD |
-| Guideline Reviewer (Name, Affiliation) | TBD |
+| Guideline Reviewer (Name, Affiliation) | Philippe Millet, THL |
 | Guideline Audience (Category) | HW designers |
 | Guideline Expertise (Category) | HW designers |
 | Guideline Keywords (Category) | Partial Reconfiguration |
