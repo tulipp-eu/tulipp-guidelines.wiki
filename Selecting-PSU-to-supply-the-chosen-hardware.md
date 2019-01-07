@@ -6,7 +6,7 @@
 | Guideline Reviewer (Name, Affiliation) | Igor Tchouchenkov, Fraunhofer |
 | Guideline Audience (Category) | HW designers, System architect |
 | Guideline Expertise (Category) | TBD |
-| Guideline Keywords (Category) | Power, PSU, hardware |
+| Guideline Keywords (Category) | Power, PSU, voltage, load, hardware |
 
 ## Guideline advice  
 The user should choose the appropriate PSU when testing the corresponding application on the hardware, and appropriately wire it to the low-powered board. PC PSUs are not always providing the correct voltages, as there might be a voltage drop at the wiring, and voltage levels might not be true values at the load. This can mislead users to think the hardware has a problem.
