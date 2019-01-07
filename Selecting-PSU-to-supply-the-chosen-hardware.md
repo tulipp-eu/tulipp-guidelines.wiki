@@ -24,9 +24,9 @@ In case of voltage loss, VSENSE could be wired to one of the 3.3V points on the 
 In case of not voltage loss, to discard PSU's efficiency, a hard disk could be connected through SATA, to increase the load impedance.
 
 ## Evaluation of the guideline in reference applications
-Some users had this issue in their testing process, and it was solved, as it can be seen in their reports:
-[Case 1](http://support.tulipp.eu/viewtopic.php?f=8&t=20)
-[Case 2](http://support.tulipp.eu/viewtopic.php?f=8&t=18)
+Some users had this issue in their testing process, and it was solved, as it can be seen in their reports:  
+[Case 1](http://support.tulipp.eu/viewtopic.php?f=8&t=20)  
+[Case 2](http://support.tulipp.eu/viewtopic.php?f=8&t=18)  
 
 ## References
 [Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%2313)  
