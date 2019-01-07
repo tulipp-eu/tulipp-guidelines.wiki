@@ -3,7 +3,7 @@
 | --- | --- | 
 | Guideline Number | 34 |
 | Guideline Responsible (Name, Affiliation) | Philippe Millet, Thales |
-| Guideline Reviewer (Name, Affiliation) | TBD, TBD |
+| Guideline Reviewer (Name, Affiliation) | Najdet Charaf, TUD |
 | Guideline Audience (Category) | Application developers |
 | Guideline Expertise (Category) | TBD |
 | Guideline Keywords (Category) | Libraries, hardware optimisation, cross-compilation |
