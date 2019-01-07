@@ -14,7 +14,7 @@ yes
 Yes
 
 ## Are the keywords well selected?
-Yes. But embedded systems is missing since the guideline is embedded systems-specific. Another suggestion: the word "FPGA" should be added since the partform contains FPGA.
+Yes. But embedded systems is missing since the guideline is embedded systems-specific. Another suggestion: the word "FPGA" should be added since the platform contains FPGA.
 
 ## Are parts of the guideline too generic or too specific?
 The parts are specific.
