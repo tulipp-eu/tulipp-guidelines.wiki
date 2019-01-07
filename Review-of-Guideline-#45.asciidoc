@@ -1,4 +1,4 @@
-## Formatting
+## Guideline Information 
 | Item | Value | 
 | --- | --- | 
 | Guideline Number | 45 |
@@ -7,7 +7,7 @@
 | Guideline Audience (Category) | HW designers |
 | Guideline Expertise (Category) | HW designers |
 | Guideline Keywords (Category) | Partial Reconfiguration |
-
+## Guideline advice  
 | Item | Outcome | 
 | --- | --- | 
 | Guideline complies with the [[Guideline-Template]] | Yes | 
