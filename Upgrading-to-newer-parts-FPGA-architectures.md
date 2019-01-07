@@ -33,7 +33,7 @@ Progress was made throughout the project, where demos were running successfully 
 ## References
 
 > <a name="EMC2-DP">[1]</a> [SoC Carrier, EMC2-DP, Sundance Multiprocessor Technology LTD, 2016.](https://www.sundance.technology/som-cariers/pc104-boards/emc2-dp/)   
-> <a name="TE0715-15">[2]</a> [Zynq 7000, TE0715-15, Trenz Electronic, 2016.] (https://shop.trenz-electronic.de/en/TE0715-04-15-1I-SoC-Micromodule-with-Xilinx-Zynq-XC7Z015-1CLG485I-ind.-temp.-range)    
+> <a name="TE0715-15">[2]</a> [Zynq 7000, TE0715-15, Trenz Electronic, 2016.](https://shop.trenz-electronic.de/en/TE0715-04-15-1I-SoC-Micromodule-with-Xilinx-Zynq-XC7Z015-1CLG485I-ind.-temp.-range)    
 > <a name="TE0715-30">[3]</a> [Zynq 7000, TE0715-30, Trenz Electronic, 2016.](https://shop.trenz-electronic.de/en/TE0715-04-30-1C-SoC-Micromodule-with-Xilinx-Zynq-XC7Z030-1SBG485C-com.-temp.-range)   
 > <a name="TE0820-3EG">[4]</a> [Zynq Ultrascale+, TE0820-3EG, Trenz Electronic, 2017.](https://shop.trenz-electronic.de/en/TE0820-03-03EG-1EB-MPSoC-Module-with-Xilinx-Zynq-UltraScale-ZU3EG-1E-4-GByte-DDR4-SDRAM-4-x-5-cm?c=242)   
 > <a name="TE0820-4EV">[5]</a> [Zynq Ultrascale+, TE0820-4EV, Trenz Electronic, 2018.](https://shop.trenz-electronic.de/en/TE0820-03-04EV-1EA-MPSoC-Module-with-Xilinx-Zynq-UltraScale-ZU4EV-1E-2-GByte-DDR4-SDRAM-4-x-5-cm?c=242)  
