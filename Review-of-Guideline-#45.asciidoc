@@ -1,7 +1,7 @@
 ## Formatting
 
 | Item | Outcome |
-| --- | --- | 
+| --- | --- |
 | Guideline complies with the [[Guideline-Template]] | Yes |
 | Name of guideline responsible with affiliation is clearly stated | Yes |
 
