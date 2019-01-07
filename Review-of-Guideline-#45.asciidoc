@@ -1,9 +1,9 @@
 ## Formatting
 
-| Item | Outcome |
-| --- | --- |
-| Guideline complies with the [[Guideline-Template]] | Yes |
-| Name of guideline responsible with affiliation is clearly stated | Yes |
+| Item | Outcome | 
+| --- | --- | 
+| Guideline complies with the [[Guideline-Template]] | Yes | 
+| Name of guideline responsible with affiliation is clearly stated | Yes | 
 
 ## Is the audience of the guideline correctly specified?
 Yes. It says HW designers and the guideline is really addressed to them as it deals with architecture implemented in the FPGA.
