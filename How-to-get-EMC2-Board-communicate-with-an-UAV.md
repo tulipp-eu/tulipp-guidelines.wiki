@@ -18,7 +18,7 @@ The TULIPP platform provides an environment for low power and high performance i
 
 ## Instantiation of the recommended implementation method in the reference platform
 ---
-### Access the UAV through the Serial Port
+## Access the UAV through the Serial Port
 
 ### Setting up in Vivado
 First of all you need to build a new Hardware Platform in Vivado where you define all your in/- and outputs. The Zynq 7030 uses different MIO Ports which can be made „external“ by changing to EMIO in Vivado.
