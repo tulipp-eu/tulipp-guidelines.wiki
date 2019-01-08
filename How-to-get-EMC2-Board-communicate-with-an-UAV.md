@@ -30,7 +30,7 @@ First of all you need to build a new Hardware Platform in Vivado where you defin
 Petalinux is a tool which is based on „Yocto“ where you can fastly generate your own distribution for testing your hardware. Please be aware that this distribution is not fully recommended by TULIPP but since HIPPEROS is still in development it can be a good alternative for testing. Informations about how to setup a Petalinux Environment and how to use Petalinux can be found inside the [Xilinx Documentations](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2016_2/ug1157-petalinux-tools-command-line-guide.pdf).
 - At first create a new project and get the hardware description file from Vivado to synchronize with the EMC2 Board. When this had been done the project can be configured.
 - Include the libraries you want to use from the Petalinux „Filesystem Package“. - After doing that you can build your project. Petalinux creates different files which you need to combine into an BOOT.bin file and an image.ub file. These files need to be included into the BOOT folder of the sd card.
-- for exact information take a look to Trenz Electronik Wiki: https://wiki.trenz-electronic.de/display/PD/TE0820+SDSoC
+- the petalinux does not work without special settings, therefor for exact information take a look in the Trenz Electronik Wiki: https://wiki.trenz-electronic.de/display/PD/TE0820+SDSoC 
 
 ### Generation of an executable file
 To compile your Application you need to use Xilinx SDSoc or SDK.
