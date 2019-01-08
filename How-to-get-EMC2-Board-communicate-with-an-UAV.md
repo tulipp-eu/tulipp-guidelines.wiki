@@ -42,8 +42,9 @@ Place the 3 files in the Boot Folder of the sd card and power on the EMC2. While
 - Connect the EMC2 Board with the UART0 to USB connector and establish a serial connection. In linux the board can be found on the /dev/ttyUSB0 port and uses a baudrate of 115200.
 - mount the sd card and execute the application.
 
-#### comment: since 2017 we use for our image processing TE0820 module with Xilinx Zynq Ultrascale+ 
-- the petalinux on this board does not work without special settings, therefor for exact information take a look in the Trenz Electronik Wiki: https://wiki.trenz-electronic.de/display/PD/TE0820+SDSoC
+#### Comments:
+- since 2017 we use for our image processing TE0820 module with Xilinx Zynq Ultrascale+ FPGA. The petalinux on this board does not work without special settings, therefor for exact information take a look in the Trenz Electronik Wiki: https://wiki.trenz-electronic.de/display/PD/TE0820+SDSoC
+- activation of the serial interface is similar to TE7030
   
 ## Evaluation of the guideline in reference applications
 Will be added in the future.
