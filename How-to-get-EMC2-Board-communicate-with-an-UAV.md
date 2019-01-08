@@ -25,12 +25,11 @@ First of all you need to build a new Hardware Platform in Vivado where you defin
 - By double clicking the "Zynq Processing System Block" you can make for example the UART1 Port EMIO. Right click on the UART1 Port in the Block Diagram and you can select "make external".
 - In this step you decide which output you prefer. You can use the UART as an RS232 output or you can choose an 1.8V TTL output. Unfortunately 3.3V is not possible because of the dependency to a High Performance Bank on the FPGA. These banks only support up to 1.8V on the Zynq 7030.
 - Next you define the constraints by hand or you use the I/O Planning section after the synthesis to define the ports of the newly generated outputs with the help of Vivado. Run the implementation and generate the bitstream. To use the new hardware design you need to export the .hdf file including the bitstream.
-#### comment: 
+
 ### Building the distribution with Petalinux
 Petalinux is a tool which is based on „Yocto“ where you can fastly generate your own distribution for testing your hardware. Please be aware that this distribution is not fully recommended by TULIPP but since HIPPEROS is still in development it can be a good alternative for testing. Informations about how to setup a Petalinux Environment and how to use Petalinux can be found inside the [Xilinx Documentations](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2016_2/ug1157-petalinux-tools-command-line-guide.pdf).
 - At first create a new project and get the hardware description file from Vivado to synchronize with the EMC2 Board. When this had been done the project can be configured.
 - Include the libraries you want to use from the Petalinux „Filesystem Package“. - After doing that you can build your project. Petalinux creates different files which you need to combine into an BOOT.bin file and an image.ub file. These files need to be included into the BOOT folder of the sd card.
-- the petalinux does not work without special settings, therefor for exact information take a look in the Trenz Electronik Wiki: https://wiki.trenz-electronic.de/display/PD/TE0820+SDSoC 
 
 ### Generation of an executable file
 To compile your Application you need to use Xilinx SDSoc or SDK.
@@ -44,7 +43,9 @@ Place the 3 files in the Boot Folder of the sd card and power on the EMC2. While
 - mount the sd card and execute the application.
 
 ---
-
+####comment: since 2017 we use for our image processing TE0820 module with Xilinx Zynq Ultrascale+ 
+- the petalinux on this board does not work without special settings, therefor for exact information take a look in the Trenz Electronik Wiki: https://wiki.trenz-electronic.de/display/PD/TE0820+SDSoC
+  
 ## Evaluation of the guideline in reference applications
 Will be added in the future.
 
