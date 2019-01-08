@@ -2,7 +2,7 @@
 | Item | Value | 
 | --- | --- | 
 | Guideline Number | 17 |
-| Guideline Responsible (Name, Affiliation) | Sebastian Monka, Fraunhofer |
+| Guideline Responsible (Name, Affiliation) | Sebastian Monka, Aleksej Buller, Fraunhofer IOSB|
 | Guideline Reviewer (Name, Affiliation) | Paul Rodriguez, HIPPEROS |
 | Guideline Audience (Category) | System architect |
 | Guideline Expertise (Category) | TBD |
