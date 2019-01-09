@@ -47,7 +47,8 @@ Place the 3 files in the Boot Folder of the sd card and power on the EMC2. While
 - Activation of the serial interface is similar to Zynq-7030
 - We use Sundance EMC2-DP-V2 Revision 1 carrier board with TE0820-02-03EG-1EA module
 - Link to SDSoC Environment Platform Development Guide: https://www.xilinx.com/support/documentation/sw_manuals/xilinx2017_4/ug1146-sdsoc-platform-development.pdf
-
+## UAV Control
+Unmanned aerial vehicle
 ## Evaluation of the guideline in reference applications
 Will be added in the future.
 
