@@ -4,8 +4,8 @@
 | Guideline Number | 8 |
 | Guideline Responsible (Name, Affiliation) | Magnus Peterson, Synective Labs |
 | Guideline Reviewer (Name, Affiliation) | Philippe Millet, Thales |
-| Guideline Audience (Category) | Application developers |
-| Guideline Expertise (Category) | **not specified** |
+| Guideline Audience (Category) | Application/algorithm developers |
+| Guideline Expertise (Category) | Application/algorithm developers |
 | Guideline Keywords (Category) | Code optimization |
 
 ## Guideline advice
@@ -46,11 +46,11 @@ The first part can be streamed in this case, and the second part can avoid much 
 
 ## Instantiation of the recommended implementation method in the reference platform
 
-This will be implemented in the automotive use case when hardware acceleration work is started.
+This guideline is used in the classifier implementation in the automotive use-case.
 
 ## Evaluation of the guideline in reference applications
 
-It will be evaluated when it has been done.
+With the relation between the inner and the outer loops that the classifier implementation has, taking this guideline into consideration had significant impact on the processing speed.
 
 ## References
 [Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%238)  
