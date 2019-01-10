@@ -25,7 +25,7 @@ No.
 No.
 
 ## Other comments
-The guideline is not ready, it has inserted comments/questions that must be removed - and it does not give any examples, neither in general or from the project on how to use the guideline!
+**The guideline is not ready, it has inserted comments/questions that must be removed - and it does not give any examples, neither in general or from the project on how to use the guideline!**
 
 
 1. **Guideline advice**:
