@@ -6,7 +6,7 @@
 | Guideline Reviewer (Name, Affiliation) | Philippe Millet, Thales |
 | Guideline Audience (Category) | Application/algorithm developers |
 | Guideline Expertise (Category) | Application/algorithm developers |
-| Guideline Keywords (Category) | Code optimization |
+| Guideline Keywords (Category) | Code optimization, FPGA |
 
 ## Guideline advice
 Loops with early exit that are themselves within other loops should be profiled to see if the early exit always happens after a certain number of iterations. If so, the ordering of the loops can be changed to allow for streaming those initial iterations.
