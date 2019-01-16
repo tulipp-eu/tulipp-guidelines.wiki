@@ -4,12 +4,12 @@
 | Guideline Number | 48 |
 | Guideline Responsible (Name, Affiliation) | Ahmed Kamal, TUD |
 | Guideline Reviewer (Name, Affiliation) | TBD |
-| Guideline Audience (Category) | HW Designers |
+| Guideline Audience (Category) | HW Designers , Application developers |
 | Guideline Expertise (Category) | HW Designers |
 | Guideline Keywords (Category) | Dynamic Partial Reconfiguration ZynqMP UltraScale+ |
 
 ## Guideline advice
-Dynamic Partial Reconfiguration (DPR) is supported for the TULIPP ZynqMP UltraScale+ platform by using the ICAP to partially reconfigure the FPGA. PCAP is by default the primary configuration port for ZynqMP UltraScale+.  Xilfpga library is the current software driver from Xilinx to control the configuration of the ZynqMP UltraScale+ platform from the Processing System (PS) side. Unfortunately, the current version of the Xilfpga library (v4.1) does not support partial bitstream loading up to the time of writing this guideline [1]. The ICAP is recommended to be used instead of PCAP to overcome this limitation.
+Dynamic Partial Reconfiguration (DPR) is supported for the TULIPP ZynqMP UltraScale+ platform by using the ICAP to partially reconfigure the FPGA. PCAP is by default the primary configuration port for ZynqMP UltraScale+.  Xilfpga library is the current software driver from Xilinx to control the configuration of the ZynqMP UltraScale+ platform from the Processing System (PS) side. Unfortunately, the current version of the Xilfpga library (v4.1) does not support partial bitstream loading up to the time of writing this guideline [1]. The ICAP is recommended to be used instead of PCAP to overcome this limitation as explained in D4.4 chapter 4.
 
 ## Insights that led to the guideline  
 The DPR process has to be managed from the PS side for the ZynqMP Ultrascale+ TULIPP platform.
