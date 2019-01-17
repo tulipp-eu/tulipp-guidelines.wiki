@@ -42,8 +42,8 @@ There is a method described.
 It might be good to have a few more explanation of each step. If there are some loops, then make them clear, like:  
 For each IP to introduce in the reconfigurable area, Do:  
 While the static HW design does not work, Do:  
-- Develop the IP RTL code
-- Test the static HW design 
+> Develop the IP RTL code
+> Test the static HW design 
 Done While-loop  
 Done For-loop  
 
