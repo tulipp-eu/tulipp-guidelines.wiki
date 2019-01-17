@@ -5,7 +5,7 @@ This guideline is based on the Xilinx Zynq-7000 and Ultrascale+ platform.
 | --- | --- | 
 | Guideline Number | 47 |
 | Guideline Responsible (Name, Affiliation) | Julian Haase, TUD |
-| Guideline Reviewer (Name, Affiliation) | TBD |
+| Guideline Reviewer (Name, Affiliation) | Philippe Millet, THL |
 | Guideline Audience (Category) | Application Developers, HW Designers |
 | Guideline Expertise (Category) | HW/SW Designers |
 | Guideline Keywords (Category) | Dynamic Partial Reconfiguration |
