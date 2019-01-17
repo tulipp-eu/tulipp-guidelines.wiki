@@ -51,12 +51,14 @@ For each IP to introduce in the reconfigurable area, Do:
 Done For-loop  
 
 4. **Instantiation of the recommended implementation method in the reference platform**:  
+The guideline says it has been tested with two operating systems but does not explain how it is implemented with the reference platform. i.e. how it is implemented with Hipperos. Is it taken into account by the operating system, and how.
 
 5. **Evaluation of the guideline in reference applications**:  
+It would be interesting to describe more how the evaluation was done. How are we sure the method described has worked as expected. We assume development risks were avoided using the method. How many bugs did you find using the static design and how many did you find while in partial reconfiguration? Were there only SW bugs remaining?
 
 6. **References**:   
-
+Very good set of reference + link to another guideline.
 
 ## Track changes:
 1. 19/10/2018: Guideline uploaded.
-2. xx/xx/2018: guideline reviewed. 
+2. 17/01/2019: guideline reviewed. 
