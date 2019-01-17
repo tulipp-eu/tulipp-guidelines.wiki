@@ -44,8 +44,8 @@ For each IP to introduce in the reconfigurable area, Do:
 > While the static HW design does not work, Do:   
 > > Develop the IP RTL code  
 > > Test the static HW design   
-> Done While-loop  
-Done For-loop  
+< Done While-loop  
+< Done For-loop  
 
 4. **Instantiation of the recommended implementation method in the reference platform**:  
 
