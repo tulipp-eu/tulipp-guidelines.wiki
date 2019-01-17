@@ -43,7 +43,7 @@ Two operating systems were used:
 For both operating systems a proof-of-concept has been implemented and tested.
 
 ## References
-This guideline is based on the Xilinx Zynq-7000 and Ultrascale+ platform.
+This guideline is based on the Xilinx Zynq-7000 and Ultrascale+ platform.  
 [1] [Xilinx Zynq-7000 SoC - UG585](https://www.xilinx.com/support/documentation/user_guides/ug585-Zynq-7000-TRM.pdf)  
 [2] [XilFPGA Library](https://github.com/Xilinx/embeddedsw/blob/master/lib/sw_services/xilfpga/doc/xilfpga.pdf)  
 [Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%2347)
