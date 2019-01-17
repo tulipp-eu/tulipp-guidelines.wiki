@@ -31,20 +31,20 @@ It might be interesting to know the difficulties faces by the developers while t
 
 ## Other comments
 
-1. **Guideline advice**:
+1. **Guideline advice**:  
 A sentence to introduce the guideline would be appreciated.
 
-2. **Insights that led to the guideline**: 
+2. **Insights that led to the guideline**:   
 The insight is clear. And explains why you need to have a development process.
 
-3. **Recommended implementation method of the guideline along with a solid motivation for the recommendation**:
+3. **Recommended implementation method of the guideline along with a solid motivation for the recommendation**:  
 There is a method described.
 
-4. **Instantiation of the recommended implementation method in the reference platform**:
+4. **Instantiation of the recommended implementation method in the reference platform**:  
 
-5. **Evaluation of the guideline in reference applications**:
+5. **Evaluation of the guideline in reference applications**:  
 
-6. **References**: 
+6. **References**:   
 
 
 ## Track changes:
