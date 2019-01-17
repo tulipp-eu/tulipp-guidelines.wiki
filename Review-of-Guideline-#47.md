@@ -41,10 +41,10 @@ The insight is clear. And explains why you need to have a development process.
 There is a method described.
 It might be good to have a few more explanation of each step. If there are some loops, then make them clear, like:  
 For each IP to introduce in the reconfigurable area, Do:  
-While the static HW design does not work, Do:  
-> Develop the IP RTL code
-> Test the static HW design 
-Done While-loop  
+> While the static HW design does not work, Do:   
+> > Develop the IP RTL code  
+> > Test the static HW design   
+> Done While-loop  
 Done For-loop  
 
 4. **Instantiation of the recommended implementation method in the reference platform**:  
