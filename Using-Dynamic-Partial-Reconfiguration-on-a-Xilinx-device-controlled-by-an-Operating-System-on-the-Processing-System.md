@@ -10,6 +10,7 @@
 
 ## Guideline advice
 This guideline assumes that the operating system manages partial reconfiguration in the FPGA by providing the drivers as explained in section 6.2 of public deliverable D1.3. 
+
 General:  
 - At first, you should build a working stand-alone hardware solution which is tested without the operating system.
 - Additionally, it is recommended to [use decoupler](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Use-Decouplers-on-the-Input-and-Output-AXI-Stream-ports-for-Partial-Reconfiguration) in the hardware design.
