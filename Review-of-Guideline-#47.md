@@ -61,4 +61,5 @@ Very good set of reference + link to another guideline.
 
 ## Track changes:
 1. 19/10/2018: Guideline uploaded.
-2. 17/01/2019: guideline reviewed. 
+2. 17/01/2019: Guideline reviewed. 
+2. 18/01/2019: g´Guideline updated. 
