@@ -44,7 +44,7 @@ Two operating systems were used:
 For using Dynamic Partial Reconfiguration and SdSoC refer to [public deliverable D4.4](http://tulipp.eu/wp-content/uploads/2019/01/d44-final.pdf).
 
 ## Evaluation of the guideline in reference applications
-For both operating systems a proof-of-concept has been implemented and tested. The acceleration of some functions in hardware with Dynamic Partial Reconfiguration give the advantage of a better resource utilization which means you could use smaller FPGAs or gives the opportunity to use more different accelerators. 
+For both operating systems a proof-of-concept has been implemented and tested. The acceleration of some functions in hardware with Dynamic Partial Reconfiguration gives the advantage of a better resource utilization which means you could use smaller FPGAs or gives the opportunity to use more different accelerators. 
 
 The developer could face some issues because the functionality is restricted to the given implementation of the drives, e.g for now only AXI Lite, not AXI Stream, as interface between the Processing System (PS) and Programmable Logic (PL) is feasible.
 
