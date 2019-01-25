@@ -31,12 +31,13 @@ When accelerating code with GPGPUs instantiate different kernels instead of usin
 Instantiation as part of GPGPU implementation of the UAV-Use-Case.
 
 ## Evaluation of the guideline in reference applications
-TBD
+There was no evaluation done as part of the TULIPP project as the guideline is common practice when employing GPGPU. However, the authors of [3] did a through evaluation on the effect of divergent threads.
 
 ## References
 [1] [CUDA C Programming Guide](http://docs.nvidia.com/cuda/pdf/CUDA_C_Programming_Guide.pdf)  
 [2] [Efficient control flow restructuring for GPUs](https://ieeexplore.ieee.org/abstract/document/7568315/)  
 [Guidline Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%2326)  
+[3] [Benchmarking the Cost of Thread Divergence in CUDA](https://arxiv.org/pdf/1504.01650.pdf)
 
 ## Related guidelines
 none  
