@@ -1,16 +1,16 @@
-This guideline is based on the Xilinx Zynq-7000 and Ultrascale+ platform.
-
 ## Guideline Information 
 | Item | Value | 
 | --- | --- | 
 | Guideline Number | 47 |
 | Guideline Responsible (Name, Affiliation) | Julian Haase, TUD |
-| Guideline Reviewer (Name, Affiliation) | TBD |
+| Guideline Reviewer (Name, Affiliation) | Philippe Millet, THL |
 | Guideline Audience (Category) | Application Developers, HW Designers |
 | Guideline Expertise (Category) | HW/SW Designers |
 | Guideline Keywords (Category) | Dynamic Partial Reconfiguration |
 
 ## Guideline advice
+This guideline assumes that the operating system manages partial reconfiguration in the FPGA by providing the drivers as explained in section 6.2 of public deliverable D1.3. 
+
 General:  
 - At first, you should build a working stand-alone hardware solution which is tested without the operating system.
 - Additionally, it is recommended to [use decoupler](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Use-Decouplers-on-the-Input-and-Output-AXI-Stream-ports-for-Partial-Reconfiguration) in the hardware design.
@@ -41,10 +41,15 @@ Two operating systems were used:
 1. HIPPEROS: the choice of the TULIPP consortium for the reference platform
 2. FreeRTOS: portable and open-source operating system suited for embedded applications
 
+For using Dynamic Partial Reconfiguration and SdSoC refer to [public deliverable D4.4](http://tulipp.eu/wp-content/uploads/2019/01/d44-final.pdf).
+
 ## Evaluation of the guideline in reference applications
-For both operating systems a proof-of-concept has been implemented and tested.
+For both operating systems a proof-of-concept has been implemented and tested. The acceleration of some functions in hardware with Dynamic Partial Reconfiguration gives the advantage of a better resource utilization which means you could use smaller FPGAs or using more different accelerators. 
+
+The developer could face some issues because the functionality is restricted to the given implementation of the drives, e.g for now only AXI Lite, not AXI Stream, as interface between the Processing System (PS) and Programmable Logic (PL) is feasible.
 
 ## References
+This guideline is based on the Xilinx Zynq-7000 and Ultrascale+ platform.  
 [1] [Xilinx Zynq-7000 SoC - UG585](https://www.xilinx.com/support/documentation/user_guides/ug585-Zynq-7000-TRM.pdf)  
 [2] [XilFPGA Library](https://github.com/Xilinx/embeddedsw/blob/master/lib/sw_services/xilfpga/doc/xilfpga.pdf)  
 [Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%2347)

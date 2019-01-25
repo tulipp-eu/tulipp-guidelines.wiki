@@ -2,7 +2,7 @@
 | Item | Value | 
 | --- | --- | 
 | Guideline Number | 17 |
-| Guideline Responsible (Name, Affiliation) | Sebastian Monka, Fraunhofer |
+| Guideline Responsible (Name, Affiliation) | Sebastian Monka, Aleksej Buller, Fraunhofer IOSB|
 | Guideline Reviewer (Name, Affiliation) | Paul Rodriguez, HIPPEROS |
 | Guideline Audience (Category) | System architect |
 | Guideline Expertise (Category) | TBD |
@@ -18,10 +18,10 @@ The TULIPP platform provides an environment for low power and high performance i
 
 ## Instantiation of the recommended implementation method in the reference platform
 ---
-### Access the UAV through the Serial Port
+## Access the UAV through the Serial Port
 
 ### Setting up in Vivado
-First of all you need to build a new Hardware Platform where you define all your in/- and outputs. The Zynq 7030 uses different MIO Ports which can be made „external“ by changing to EMIO in Vivado.
+First of all you need to build a new Hardware Platform in Vivado where you define all your in/- and outputs. The Zynq 7030 uses different MIO Ports which can be made „external“ by changing to EMIO in Vivado.
 - By double clicking the "Zynq Processing System Block" you can make for example the UART1 Port EMIO. Right click on the UART1 Port in the Block Diagram and you can select "make external".
 - In this step you decide which output you prefer. You can use the UART as an RS232 output or you can choose an 1.8V TTL output. Unfortunately 3.3V is not possible because of the dependency to a High Performance Bank on the FPGA. These banks only support up to 1.8V on the Zynq 7030.
 - Next you define the constraints by hand or you use the I/O Planning section after the synthesis to define the ports of the newly generated outputs with the help of Vivado. Run the implementation and generate the bitstream. To use the new hardware design you need to export the .hdf file including the bitstream.
@@ -42,8 +42,13 @@ Place the 3 files in the Boot Folder of the sd card and power on the EMC2. While
 - Connect the EMC2 Board with the UART0 to USB connector and establish a serial connection. In linux the board can be found on the /dev/ttyUSB0 port and uses a baudrate of 115200.
 - mount the sd card and execute the application.
 
----
-
+### Comments:
+- Since 2017 we use for our image processing TE0820 module with Xilinx Zynq Ultrascale+ MPSoC. The petalinux on this board does not work without special settings, therefor for exact information take a look in the Trenz Electronik Wiki: https://wiki.trenz-electronic.de/display/PD/TE0820+SDSoC
+- Activation of the serial interface is similar to Zynq-7030
+- We use Sundance EMC2-DP-V2 Revision 1 carrier board with TE0820-02-03EG-1EA module
+- Link to SDSoC Environment Platform Development Guide: https://www.xilinx.com/support/documentation/sw_manuals/xilinx2017_4/ug1146-sdsoc-platform-development.pdf
+## UAV Control
+Unmanned aerial vehicle
 ## Evaluation of the guideline in reference applications
 Will be added in the future.
 

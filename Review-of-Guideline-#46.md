@@ -54,4 +54,5 @@ A relevant list of reference is given.
 
 ## Track changes:
 1. 19/10/2018: Guideline uploaded.
-2. 07/01/2019: guideline reviewed. 
+2. 07/01/2019: guideline reviewed.
+3. 11/01/2019: Guideline updated.

@@ -8,16 +8,22 @@
 | Name of guideline responsible with affiliation is clearly stated | Yes |
 
 ## Is the audience of the guideline correctly specified?
+Yes!
 
 ## Is the expertise required to write the guideline correctly specified?
+Yes!
 
 ## Are the keywords well selected?
+Very brief, som emore keywords should be added, like "interrupts".
 
 ## Are parts of the guideline too generic or too specific?
+No.
 
 ## Does the guideline explicitly refer to the handbook? To which part of the deliverable is it relevant (e.g., chapter of D1.2/D1.3)?
+No.
 
 ## Does the guideline specify the work done in the project that can benefit from the guideline?
+Yes.
 
 ## Other comments
 
