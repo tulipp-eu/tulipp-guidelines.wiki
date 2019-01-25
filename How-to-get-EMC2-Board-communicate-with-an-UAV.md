@@ -54,7 +54,8 @@ Will be added in the future.
 
 ## References
 EMC2-DP Board: https://www.sundance.technology/som-cariers/pc104-boards/emc2-dp/
-FMC-CL Dual camera link LPC FMC: https://www.sundance.technology/system-on-modules-som/fmc-modules/io-modules/fmc-cl/
+FMC-CL Dual camera link LPC FMC: 
+https://www.sundance.technology/system-on-modules-som/fmc-modules/io-modules/fmc-cl/
 [Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%2317)  
 
 ## Related guidelines
