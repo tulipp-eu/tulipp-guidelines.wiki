@@ -28,7 +28,9 @@ Moving from TE0715-30 to TE0820 (Ultrascale+). would mean HR+HP banks to only HP
 In the same way, the corresponding board files that the user imports in Vivado, can have default configurations, applying incorrect voltages if the board files have been replicated. Board files of EMC2-7015 and EMC2-7030 should be not only different at the Zynq configuration, but avoiding 3.3V in all the I/O interfaces for the Z7030.
 
 ## Evaluation of the guideline in reference applications
-Progress was made throughout the project, where demos were running successfully despite the hardware upgrades. Problems with polarities and voltage incompatibilities were solved using specific I/O standards, or swapping pairs by software using VHDL/Constraints in Vivado.
+Progress was made throughout the project, where demos were running successfully despite the hardware upgrades.  
+The project started with Zynq 7000 family and then upgraded toward the MPSoC family with zu3 and later with zu4.
+Problems with polarities and voltage incompatibilities were solved using specific I/O standards, or swapping pairs by software using VHDL/Constraints in Vivado.  
 
 ## References
 
