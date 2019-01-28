@@ -49,9 +49,12 @@ Our UAV is equipped with a Pixhawk 4 autopilot. This flight controller is an ope
 
 Our drone "speaks" MAVLink (messaging protocol).
 
-To communicate with the Tulipp-Drone, an intermediary (translator) is needed. The Tulipp Platform transfers the image coordinates from the obstacle to the mediator. The operator reads the current position of the drone (GPS) from the autopilot, calculates new waypoints (3D coordinates), encodes them in new Mavlink matches and sends Mavlink-Messages to the drone.
+To communicate with the Tulipp-Drone, an intermediary (translator) is needed. The Tulipp Platform transfers the image coordinates of the obstacle via USB (/dev/ttyUSB0) to the mediator. The mediator reads the current position of the UAV (GPS) via the autopilot (GPS-Sensor), calculates new waypoints (3D coordinates), encodes them in new Mavlink matches and sends Mavlink-Messages to the drone via a UART (/dev/ttyAMA0).
 
 A role of the mediator takes over a Raspberry Pi [8], single-board computer. The conversion algorithms are programmed in Python [9][10].
+
+The autopilot is configured via Mission Planner [11] for communication with Raspberry Pi via the telemetry interface.
+
 ## Evaluation of the guideline in reference applications
 At present several tests are carried out.
 The evaluation should check whether the platform is suitable for use in the context of the project.
@@ -77,6 +80,8 @@ The evaluation should check whether the platform is suitable for use in the cont
 [9] Pymavlink Libraries: https://mavlink.io/en/mavgen_python/
 
 [10] Python: https://www.python.org/
+
+[11] Mission Planner: http://ardupilot.org/planner/
 
 
 [Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%2317)  
