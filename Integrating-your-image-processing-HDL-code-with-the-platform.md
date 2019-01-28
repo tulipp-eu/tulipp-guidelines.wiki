@@ -20,7 +20,7 @@ The implementation of such a design depends on the requirement of the applicatio
 Two kind of Cameras are used in TULIPP's projects, HDMI-based and Cameralink-based Camera. The combination of EMC2 and Avnet HDMI Input/Output FMC board was used in the Sobel and motion detection demo. Integrating HDL with this platform require finding-out the stream of pixels and the synchronization signals. Custom HDL code for the Avnet hardware module is provided to use with the board and needed to be integrated with the AXI based design of the project; this was done using the IP integration tool present in the Vivado toolset. 
 
 ## Evaluation of the guideline in reference applications
-Yet to be done.
+This was tested both by Sundance and Hipperos during their demos implementation.
 
 ## References
 [Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%2315)  
