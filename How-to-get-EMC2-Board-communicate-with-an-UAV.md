@@ -42,20 +42,43 @@ Place the 3 files in the Boot Folder of the sd card and power on the EMC2. While
 - Connect the EMC2 Board with the UART0 to USB connector and establish a serial connection. In linux the board can be found on the /dev/ttyUSB0 port and uses a baudrate of 115200.
 - mount the sd card and execute the application.
 
-### Comments:
-- Since 2017 we use for our image processing TE0820 module with Xilinx Zynq Ultrascale+ MPSoC. The petalinux on this board does not work without special settings, therefor for exact information take a look in the Trenz Electronik Wiki: https://wiki.trenz-electronic.de/display/PD/TE0820+SDSoC
-- Activation of the serial interface is similar to Zynq-7030
-- We use Sundance EMC2-DP-V2 Revision 1 carrier board with TE0820-02-03EG-1EA module
-- Link to SDSoC Environment Platform Development Guide: https://www.xilinx.com/support/documentation/sw_manuals/xilinx2017_4/ug1146-sdsoc-platform-development.pdf
+## Tulipp-Platform renewal, change to new FPGA
+Since mid-2017 we are implementing our algorithms for obstacle detection using a stereo camera system on a new Tulipp platform with MPSoC module with Xilinx Zynq UltraScale + ZU3EG-1E from TRENZ-Electronic (TE0820) [4] on the carrier board EMC2-DV of Sundance Technology [1]. The hardware implementation on the FPGA has been adjusted accordingly in Vivado. Our stereo camera system is based on the hardware worked out for us by Synective Labs (Block Diagram). To process the two video streams on the FPGA, a Cameralink frame grabber FMC board [2] is used. An operating system (e.g. Hipperos or petalinux) on our board is currently not installed. Our algorithms have been implemented with SDSoC in C/C++ [5]. The FPGA runs in standalone mode. Activation of the serial interface is similar to Zynq-7030. 
 ## UAV Control
-Unmanned aerial vehicle
+Our UAV is equipped with a Pixhawk 4 autopilot. This flight controller is an open source autopilot. The APM / Pixhawk platform is extremely flexible in terms of functionality as well as in hardware enhancements, firmware, and add-on software (for various OS) developed by a large developer community. With APM it is possible to control any kind of model, the most important variants are APM: Copter for Multicopter, APM: Tarpaulin for Surface Models and APM: Rover for Vehicles (also suitable for boats). Incidentally, the old names are ArduCopter, ArduPlane and ArduRover [6].
+
+Our drone "speaks" MAVLink (messaging protocol).
+
+To communicate with the Tulipp-Drone, an intermediary (translator) is needed. The Tulipp Platform transfers the image coordinates from the obstacle to the mediator. The operator reads the current position of the drone (GPS) from the autopilot, calculates new waypoints (3D coordinates), encodes them in new Mavlink matches and sends Mavlink-Messages to the drone.
+
+A role of the mediator takes over a Raspberry Pi [8], single-board computer. The conversion algorithms are programmed in Python [9][10].
 ## Evaluation of the guideline in reference applications
-Will be added in the future.
+At present several tests are carried out.
+The evaluation should check whether the platform is suitable for use in the context of the project.
 
 ## References
-EMC2-DP Board: https://www.sundance.technology/som-cariers/pc104-boards/emc2-dp/
-FMC-CL Dual camera link LPC FMC: 
-https://www.sundance.technology/system-on-modules-som/fmc-modules/io-modules/fmc-cl/
+[1] EMC2-DP Board: https://www.sundance.technology/som-cariers/pc104-boards/emc2-dp/
+
+[2] FMC-CL Dual camera link LPC FMC: 
+ https://www.sundance.technology/system-on-modules-som/fmc-modules/io-modules/fmc-cl/
+
+[3] PCI-104 Power Supply: https://www.sundance.com/product-range/sundance-products/pc104/smt1024/
+
+[4] TRENZ TE0820 : https://wiki.trenz-electronic.de/display/PD/TE0820+SDSoC
+
+[5] Link to SDSoC Environment Platform Development Guide: https://www.xilinx.com/support/documentation/sw_manuals/xilinx2017_4/ug1146-sdsoc-platform-development.pdf
+
+[6] Ardupilot: http://ardupilot.org/copter/index.html
+
+[7] MAVLink Protocol: https://mavlink.io/en/
+
+[8] Raspberry Pi: https://www.raspberrypi.org/
+
+[9] Pymavlink Libraries: https://mavlink.io/en/mavgen_python/
+
+[10] Python: https://www.python.org/
+
+
 [Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%2317)  
 
 ## Related guidelines
