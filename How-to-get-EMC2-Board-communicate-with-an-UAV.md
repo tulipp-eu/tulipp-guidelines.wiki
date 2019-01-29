@@ -44,9 +44,10 @@ Place the 3 files in the Boot Folder of the sd card and power on the EMC2. While
 - Connect the EMC2 Board with the UART0 to USB connector and establish a serial connection. In linux the board can be found on the /dev/ttyUSB0 port and uses a baudrate of 115200.
 - mount the sd card and execute the application.
 
-## Tulipp-Platform renewal, change to new FPGA
+### Tulipp-Platform renewal, change to new FPGA
 Since mid-2017 we are implementing our algorithms for obstacle detection using a stereo camera system on a new Tulipp platform with MPSoC module with Xilinx Zynq UltraScale + ZU3EG-1E from TRENZ-Electronic (TE0820) [4] on the carrier board EMC2-DV of Sundance Technology [1]. The hardware implementation on the FPGA has been adjusted accordingly in Vivado. Our stereo camera system is based on the hardware worked out for us by Synective Labs (Block Diagram). To process the two video streams on the FPGA, a Cameralink frame grabber FMC board [2] is used. An operating system (e.g. Hipperos or petalinux) on our board is currently not installed. Our algorithms have been implemented with SDSoC in C/C++ [5]. The FPGA runs in standalone mode. Activation of the serial interface is similar to Zynq-7030. 
-## UAV Control
+
+### UAV Control
 Our UAV is equipped with a Pixhawk 4 autopilot. This flight controller is an open source autopilot. The APM / Pixhawk platform is extremely flexible in terms of functionality as well as in hardware enhancements, firmware, and add-on software (for various OS) developed by a large developer community. With APM it is possible to control any kind of model, the most important variants are APM: Copter for Multicopter, APM: Tarpaulin for Surface Models and APM: Rover for Vehicles (also suitable for boats). Incidentally, the old names are ArduCopter, ArduPlane and ArduRover [6].
 
 Our drone "speaks" MAVLink (messaging protocol).
@@ -58,8 +59,7 @@ A role of the mediator takes over a Raspberry Pi [8], single-board computer. The
 The autopilot is configured via Mission Planner [11] for communication with Raspberry Pi via the telemetry interface.
 
 ## Evaluation of the guideline in reference applications
-At present several tests are carried out.
-The evaluation should check whether the platform is suitable for use in the context of the project.
+This method was used to develop the UAV use case in the Tulipp project. It exhibits the basic interfaces required for the software stack used on top of the hardware platform.
 
 ## References
 [1] EMC2-DP Board: https://www.sundance.technology/som-cariers/pc104-boards/emc2-dp/
