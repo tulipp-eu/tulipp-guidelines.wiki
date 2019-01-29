@@ -48,3 +48,4 @@ No, but it should. The link to the UAV use case should be made more explicit. Wh
 ## Track changes:
 1. 30/07/2018: Made some formatting changes in the guidelines to cope with template.
 2. 23/08/2018: Guideline reviewed. 
+3. 25/01/2019: Guideline updated
