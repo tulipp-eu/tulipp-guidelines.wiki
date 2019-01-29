@@ -40,3 +40,4 @@ This part is missing.
 ## Track changes:
 1. 30/07/2018: Made some formatting changes in the guidelines to cope with template.
 2. 01/10/2018: guideline reviewed. 
+3. 06/12/2018: guideline updated
