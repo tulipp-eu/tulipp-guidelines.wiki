@@ -24,7 +24,8 @@ The reference platform ease the HIL methodology because the interfaces we select
 Among other, the HDMI and Ethernet interfaces are standards that opens the platform to the workstation or other equipments that use the same widely used standards. The collection of standards for embedded image processing of the Tulipp reference platform makes it easy to develop and test applications.  
 Connecting you embedded device to a simulation environment provides the device with the necessary stimuli and allows you to test the results on the workstation. 
 You can connect the sensors to the workstation to test that your algorithm works, develop it with your development tool chain and get the expected results. You can record the input from the sensors and inject this as a stimuli to the embedded device, collecting the results and comparing the results with the expected ones.  
-Using this methodology, you can develop the algorithm piece by piece and integrate it with the hardware at each step which is easier than doing a full integration of an application at once while it allows you to see bugs or adjust you code to the embedded constraints of the target.
+Using this methodology, you can develop the algorithm piece by piece and integrate it with the hardware at each step which is easier than doing a full integration of an application at once while it allows you to see bugs or adjust you code to the embedded constraints of the target.   
+This guideline would fit in D1.3, Chapter 6.1 (Generic development process).
 
 ## Evaluation of the guideline in reference applications
 The method described in this guideline has been used during the development of the drone use case of the Tulipp project by Fraunhofer.
