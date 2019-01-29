@@ -43,4 +43,5 @@ Yes
 
 ## Track changes:
 1. 30/07/2018: Made some formatting changes in the guidelines to cope with template.
-2. xx/xx/2018: guideline reviewed. 
+2. 23/11/2018: guideline reviewed. 
+3. 07/12/2018: guideline updated
