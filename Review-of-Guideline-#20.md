@@ -42,4 +42,5 @@ Well, it is generic in the sense that it deals with debugging, so it applies "al
 
 ## Track changes:
 1. 30/07/2018: Made some formatting changes in the guidelines to cope with template.
-2. xx/xx/2018: guideline reviewed. 
+2. 23/11/2018: guideline reviewed. 
+3. 29/01/2019: guildeine updated
