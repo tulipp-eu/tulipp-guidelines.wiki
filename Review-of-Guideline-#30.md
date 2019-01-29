@@ -59,3 +59,4 @@ Missing.
 ## Track changes:
 1. 30/07/2018: Made some formatting changes in the guidelines to cope with template.
 2. 02/10/2018: guideline reviewed. 
+3. 29/01/2019: update
