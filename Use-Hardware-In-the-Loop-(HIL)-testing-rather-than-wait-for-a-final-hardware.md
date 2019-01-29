@@ -9,7 +9,7 @@
 | Guideline Keywords (Category) | testing, drones, project management, time management |
 
 ## Guideline advice
-Use Hardware in the loop (HIL) testing with early prototypes rather then wait for an fully integrated hardware.
+Use Hardware in the loop (HIL) testing with early prototypes rather than waiting for a fully integrated piece of hardware, meaning the computing hardware platform integrated with the sensors and actuators in the end product.
 
 ## Insights that led to the guideline
 The emc2 board embeds an embedded processor and a lot of interfaces.
