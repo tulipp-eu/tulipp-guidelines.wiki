@@ -36,8 +36,8 @@ There was no evaluation done as part of the TULIPP project as the guideline is c
 ## References
 [1] [CUDA C Programming Guide](http://docs.nvidia.com/cuda/pdf/CUDA_C_Programming_Guide.pdf)  
 [2] [Efficient control flow restructuring for GPUs](https://ieeexplore.ieee.org/abstract/document/7568315/)  
-[Guidline Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%2326)  
 [3] [Benchmarking the Cost of Thread Divergence in CUDA](https://arxiv.org/pdf/1504.01650.pdf)
+[Guidline Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%2326)  
 
 ## Related guidelines
 none  
