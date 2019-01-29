@@ -19,11 +19,15 @@ Furthermore, each aggregation path only uses a locally constrained subset of dat
 ## Recommended implementation method of the guideline along with a solid motivation for the recommendation  
 Implement separate kernels for each path direction of the aggregation and instantiate each kernel with the number of paths which are to run for the given path direction.
 
+As a more generic view, this recommendation explains, through an example, how to modify an algorithm so that it will benefit from the underlying hardware. 
+
 ## Instantiation of the recommended implementation method in the reference platform  
-Instantiation as part of GPGPU implementation of the UAV-Use-Case.
+As a recommended implementation method, the algorithm is almost always develop without any knowledge of the final target used in the product. As the algorithm is often developed using high abstraction languages like Matlab or relying on state-of-the-art libraries like openCV, there is always a necessary step for the adaptation of that algorithm to the selected chip that will run it on the embedded system.
+
+During this implementation, it often occurs that the algorithm needs to be adapted to use the full performance offered by this embedded target, depending on the accelerators available on the target. Therefore the first step is to understand the architecture of the accelerator (in this example a GPGPU with SIMD behaviour) and to reshape the code to cope with the architecture. Here it was necessary to cut the dependency between the data to allow the GPGPU to execute several instances of the same thread in parallel on different data.
 
 ## Evaluation of the guideline in reference applications
-TBD
+The instantiation of this guideline was part of the GPGPU implementation of the UAV use case.
 
 ## References
 <a name="Hirschmueller2008">[1]</a> Hrischmueller, H., "Stereo Processing by Semi-Global Matching and Mutual Information",
