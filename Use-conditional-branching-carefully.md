@@ -28,10 +28,11 @@ Avoid conditional branching with possibly divergent branches. Use multiple loops
 When accelerating code with GPGPUs instantiate different kernels instead of using if-then-else statements for image areas which need specific processing. `
 
 ## Instantiation of the recommended implementation method in the reference platform  
-Instantiation as part of GPGPU implementation of the UAV-Use-Case.
+This method is actually true for almost all accelerators and particularly with GPGPUs and FPGAs. Accelerators are often based on long pipeline chains and can manage big chunks of data with less hardware involved than standard CPUs. 
+This must particularity be taken into account during the development of the algorithm as branches will cut the execution pipeline and will also have effects on the data to be served to the application and therefore their distribution in the system.
 
 ## Evaluation of the guideline in reference applications
-There was no evaluation done as part of the TULIPP project as the guideline is common practice when employing GPGPU. However, the authors of [3] did a through evaluation on the effect of divergent threads.
+There was no evaluation done as part of the Tulipp project as the guideline is common practice when employing GPGPU. However, the authors of [3] did a thorough evaluation on the effect of divergent threads. However, the Tulipp use case followed this method for the development of their application on GPGPU and FPGA.
 
 ## References
 [1] [CUDA C Programming Guide](http://docs.nvidia.com/cuda/pdf/CUDA_C_Programming_Guide.pdf)  
