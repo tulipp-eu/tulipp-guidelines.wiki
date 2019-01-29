@@ -18,7 +18,9 @@ Integration constraints from Thales Electron Devices (TED)
 
 ## Recommended implementation method of the guideline along with a solid motivation for the recommendation  
 
-OpenCV structures aren't a good fit for real-time image processing over RTSP protocol (definitely not for real time critical applications). The best approach that would provide better configuration is running a GStreamer library pipeline through OpenVX/CUDA (with zero-copy) processing pipe and outputting the stream using GStreamer again. More importantly, one can use circular buffers which can be flushed every time and request the latest frame in the best approach. RTSP or MJPEG is not particularly helpful for hard real-time applications such as for medical imaging.
+OpenCV structures aren't a good fit for real-time image processing over RTSP protocol (definitely not for real time critical applications). 
+The best approach that would provide better configuration is running a GStreamer library pipeline through OpenVX/CUDA (with zero-copy) processing pipe and outputting the stream using GStreamer again. 
+More importantly, one can use circular buffers which can be flushed every time and request the latest frame in the best approach. RTSP or MJPEG is not particularly helpful for hard real-time applications such as for medical imaging.
 
 ## Instantiation of the recommended implementation method in the reference platform  
 
