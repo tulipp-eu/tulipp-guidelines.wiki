@@ -10,10 +10,10 @@
 
 ## Guideline advice
 The most important step for getting the EMC2 Board to work with an UAV is to establish a connection. 
-There are different ways to do this:
+There are different steps to be achieved in order to get a proper running platform that can be used to develop the application and well connected to the development environment to get the best possible development experience.
 
 ## Insights that led to the guideline
-The TULIPP platform provides an environment for low power and high performance image processing. Especially users in the field of robotics can benefit from environments like this. Therefore it is really important to offer help for easy implementation of I/O ports.
+The TULIPP platform provides an environment for low power and high performance image processing. Especially users in the field of robotics can benefit from environments like this. Therefore it is important to describe the implementation of I/O ports through the whole stack of hardware and tools.
 
 ## Recommended implementation method of the guideline along with a solid motivation for the recommendation
 This guideline exhibits the need for standards to interconnect the hardware parts one to another but also to benefit from opensource software on top of well defined and widely used interfaces.
@@ -22,7 +22,7 @@ This guideline exhibits the need for standards to interconnect the hardware part
 This guideline is illustrated through the development of the UAV use case
 
 ### Setting up in Vivado
-First of all a new Hardware Platform has to be built in Vivado where all your in/- and outputs are defined. 
+First of all a Hardware Platform has to be built in Vivado where all the in/- and outputs are defined. 
 The Zynq 7030 uses different MIO Ports which can be made „external“ by changing to EMIO in Vivado.
 - By double clicking the "Zynq Processing System Block" you can make for example the UART1 Port EMIO. Right click on the UART1 Port in the Block Diagram and you can select "make external".
 - In this step you decide which output you prefer. You can use the UART as an RS232 output or you can choose an 1.8V TTL output. Unfortunately 3.3V is not possible because of the dependency to a High Performance Bank on the FPGA. These banks only support up to 1.8V on the Zynq 7030.
