@@ -29,9 +29,13 @@ The Zynq 7030 uses different MIO Ports which can be made „external“ by chang
 - Next you define the constraints by hand or you use the I/O Planning section after the synthesis to define the ports of the newly generated outputs with the help of Vivado. Run the implementation and generate the bitstream. To use the new hardware design you need to export the .hdf file including the bitstream.
 
 ### Building the distribution with Petalinux
-Petalinux is a tool which is based on „Yocto“ where you can fastly generate your own distribution for testing your hardware. Please be aware that this distribution is not fully recommended by TULIPP but since HIPPEROS is still in development it can be a good alternative for testing. Informations about how to setup a Petalinux Environment and how to use Petalinux can be found inside the [Xilinx Documentations](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2016_2/ug1157-petalinux-tools-command-line-guide.pdf).
+Petalinux is a tool which is based on „Yocto“ where you can fastly generate your own linux distribution for testing your hardware. 
+Please be aware that this distribution is not fully recommended for the UAV use case as it is not a real-time OS and will therefore not guaranty the deadline of the executed tasks. However, this operating system is widely used on the Zynq platform and it is valuable to describe it here. Note that the HIPPEROS operating system developed in Tulipp is also integrated in the SDSoC environment of Xilinx and will offer the same IO services as Petalinux.
+
+Informations about how to setup a Petalinux Environment and how to use Petalinux can be found inside the [Xilinx Documentations](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2016_2/ug1157-petalinux-tools-command-line-guide.pdf).
 - At first create a new project and get the hardware description file from Vivado to synchronize with the EMC2 Board. When this had been done the project can be configured.
-- Include the libraries you want to use from the Petalinux „Filesystem Package“. - After doing that you can build your project. Petalinux creates different files which you need to combine into an BOOT.bin file and an image.ub file. These files need to be included into the BOOT folder of the sd card.
+- Include the libraries you want to use from the Petalinux „Filesystem Package“. 
+- After doing that the project can be built. Petalinux creates different files which need to be combined into a BOOT.bin file and an image.ub file. These files need to be included into the BOOT folder of the SD-card that is connected to the Zynq and that contains the bootloader, the operating system and the applications. The SD-card can be used as a data storage device for the application.
 
 ### Generation of an executable file
 To compile your Application you need to use Xilinx SDSoc or SDK.
@@ -40,12 +44,10 @@ To compile your Application you need to use Xilinx SDSoc or SDK.
 - You are able to compile your main, if your program depends on libraries or files you need to define them inside the build configurations.
 
 ### Executing an Application
-Place the 3 files in the Boot Folder of the sd card and power on the EMC2. While flashing the FPGA the green LED should light half a second and then turn of. If this is not the case probably there is something wrong with the generated bootfiles in Petalinux or Vivado.
-- Connect the EMC2 Board with the UART0 to USB connector and establish a serial connection. In linux the board can be found on the /dev/ttyUSB0 port and uses a baudrate of 115200.
-- mount the sd card and execute the application.
-
-### Tulipp-Platform renewal, change to new FPGA
-Since mid-2017 we are implementing our algorithms for obstacle detection using a stereo camera system on a new Tulipp platform with MPSoC module with Xilinx Zynq UltraScale + ZU3EG-1E from TRENZ-Electronic (TE0820) [4] on the carrier board EMC2-DV of Sundance Technology [1]. The hardware implementation on the FPGA has been adjusted accordingly in Vivado. Our stereo camera system is based on the hardware worked out for us by Synective Labs (Block Diagram). To process the two video streams on the FPGA, a Cameralink frame grabber FMC board [2] is used. An operating system (e.g. Hipperos or petalinux) on our board is currently not installed. Our algorithms have been implemented with SDSoC in C/C++ [5]. The FPGA runs in standalone mode. Activation of the serial interface is similar to Zynq-7030. 
+Place the 3 files in the Boot Folder of the SD-card and power on the EMC2. While flashing the FPGA the green LED should light half a second and then turn off. If this is not the case probably there is something wrong with the generated boot files in Petalinux or Vivado.
+- unmount the SD-card from the workstation
+- plug it on the target board and switch the board on.
+- Connect the EMC2 Board with the UART0 to USB connector and establish a serial connection. In Linux the board can be found on the /dev/ttyUSB0 port and uses a baud rate of 115200. Note that depending on the workstation hardware and the Linux distribution, the USB might appear as another device name. To check that name, use "dmesg -w" command. When the USB is connected to the workstation, Linux puts a message that indicated that a new device is connected and gives the name of that device. 
 
 ### UAV Control
 Our UAV is equipped with a Pixhawk 4 autopilot. This flight controller is an open source autopilot. The APM / Pixhawk platform is extremely flexible in terms of functionality as well as in hardware enhancements, firmware, and add-on software (for various OS) developed by a large developer community. With APM it is possible to control any kind of model, the most important variants are APM: Copter for Multicopter, APM: Tarpaulin for Surface Models and APM: Rover for Vehicles (also suitable for boats). Incidentally, the old names are ArduCopter, ArduPlane and ArduRover [6].
@@ -60,6 +62,9 @@ The autopilot is configured via Mission Planner [11] for communication with Rasp
 
 ## Evaluation of the guideline in reference applications
 This method was used to develop the UAV use case in the Tulipp project. It exhibits the basic interfaces required for the software stack used on top of the hardware platform.
+
+### Tulipp-Platform renewal, change to new FPGA
+Since mid-2017 we are implementing our algorithms for obstacle detection using a stereo camera system on a new Tulipp platform with MPSoC module with Xilinx Zynq UltraScale + ZU3EG-1E from TRENZ-Electronic (TE0820) [4] on the carrier board EMC2-DV of Sundance Technology [1]. The hardware implementation on the FPGA has been adjusted accordingly in Vivado. Our stereo camera system is based on the hardware worked out for us by Synective Labs (Block Diagram). To process the two video streams on the FPGA, a Cameralink frame grabber FMC board [2] is used. An operating system (e.g. Hipperos or petalinux) on our board is currently not installed. Our algorithms have been implemented with SDSoC in C/C++ [5]. The FPGA runs in standalone mode. Activation of the serial interface is similar to Zynq-7030. 
 
 ## References
 [1] EMC2-DP Board: https://www.sundance.technology/som-cariers/pc104-boards/emc2-dp/
