@@ -5,7 +5,7 @@
 | Guideline Responsible (Name, Affiliation) | Sebastian Monka, Aleksej Buller, Fraunhofer IOSB|
 | Guideline Reviewer (Name, Affiliation) | Paul Rodriguez, HIPPEROS |
 | Guideline Audience (Category) | System architect |
-| Guideline Expertise (Category) | TBD |
+| Guideline Expertise (Category) | HW designers, System architect |
 | Guideline Keywords (Category) | UAV control, serial I/O, UART |
 
 ## Guideline advice
@@ -16,13 +16,14 @@ There are different ways to do this:
 The TULIPP platform provides an environment for low power and high performance image processing. Especially users in the field of robotics can benefit from environments like this. Therefore it is really important to offer help for easy implementation of I/O ports.
 
 ## Recommended implementation method of the guideline along with a solid motivation for the recommendation
+This guideline exhibits the need for standards to interconnect the hardware parts one to another but also to benefit from opensource software on top of well defined and widely used interfaces.
 
 ## Instantiation of the recommended implementation method in the reference platform
----
-## Access the UAV through the Serial Port
+This guideline is illustrated through the development of the UAV use case
 
 ### Setting up in Vivado
-First of all you need to build a new Hardware Platform in Vivado where you define all your in/- and outputs. The Zynq 7030 uses different MIO Ports which can be made „external“ by changing to EMIO in Vivado.
+First of all a new Hardware Platform has to be built in Vivado where all your in/- and outputs are defined. 
+The Zynq 7030 uses different MIO Ports which can be made „external“ by changing to EMIO in Vivado.
 - By double clicking the "Zynq Processing System Block" you can make for example the UART1 Port EMIO. Right click on the UART1 Port in the Block Diagram and you can select "make external".
 - In this step you decide which output you prefer. You can use the UART as an RS232 output or you can choose an 1.8V TTL output. Unfortunately 3.3V is not possible because of the dependency to a High Performance Bank on the FPGA. These banks only support up to 1.8V on the Zynq 7030.
 - Next you define the constraints by hand or you use the I/O Planning section after the synthesis to define the ports of the newly generated outputs with the help of Vivado. Run the implementation and generate the bitstream. To use the new hardware design you need to export the .hdf file including the bitstream.
