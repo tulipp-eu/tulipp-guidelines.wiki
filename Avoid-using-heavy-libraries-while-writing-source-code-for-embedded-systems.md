@@ -31,7 +31,7 @@ When testing the algorithm on a live image sensor, discard heavily openCV-depend
 
 ## Instantiation of the recommended implementation method in the reference platform
 
-The reference platform is opened and do not require any specific data format.
+The reference platform is opened, all the specifications are available, and do not require any specific data format.
 The application developer has to take care of the data format and data conversion.
 Since we deal with embedded systems, we did not include any libraries from the Linux world.
 Because the platform includes an FPGA, it is also highly recommended to stream the data in the FPGA rather than letting the FPGA access the data from an external memory bank.
