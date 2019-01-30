@@ -61,4 +61,4 @@ The C++ code could compile on the Tegra X2 tool chain, but the performances were
 [Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%2339)  
 
 ## Related guidelines
-
+none
