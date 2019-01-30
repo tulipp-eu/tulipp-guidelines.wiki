@@ -43,4 +43,5 @@ No.
 
 ## Track changes:
 1. 06/08/2018: Guideline created
-2. xx/xx/2018: guideline reviewed. 
+2. 11/01/2019: guideline reviewed. 
+3. 30/01/2019: guideline updated
