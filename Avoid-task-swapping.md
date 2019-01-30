@@ -3,7 +3,7 @@
 | --- | --- | 
 | Guideline Number | 42 |
 | Guideline Responsible (Name, Affiliation) | Philippe Millet, Thales |
-| Guideline Reviewer (Name, Affiliation) | TBD, TBD |
+| Guideline Reviewer (Name, Affiliation) | Bjorn Gottschall, NTNU |
 | Guideline Audience (Category) | OS designers, Application developers |
 | Guideline Expertise (Category) | OS designers, Application developers |
 | Guideline Keywords (Category) | optimisation |
@@ -35,10 +35,12 @@ While task-swapping already causes a performance issue while it takes CPU time f
 
 ## Instantiation of the recommended implementation method in the reference platform
 
-The operating system allows the user to define his own scheduling policies.
-The tool chain helps the user to define the right scheduling for the application to run efficiently.
+The Maestro operating system of Hipperos developed in Tulipp allows the user to define his own scheduling policies.
+The tool chain developed by NTNU helps the user to define the right mapping and scheduling for the application to run efficiently.
 
 ## Evaluation of the guideline in reference applications
+
+Such a mechanism allows tasks to be segregated over time and never execute at the same time on the same processor. This removes the need for the operating system to swap the tasks. The swapping being defined at design time.
 
 On the medical use case the application is hard real-time continuously taking X-ray images to produce a video stream that allows the surgeon to see inside the body of a patient during surgery.
 The picture is taken by sending radiation through the body of a patient.
@@ -47,10 +49,12 @@ The purpose of the device is to take X-ray images.
 So each photo that went through the patient must be used to deliver a picture for the medical staff.
 Therefore, it is not allowed to lose any frame.
 
-This constraint have been given to the operating system to schedule the tasks.
+This constraint have been given to the operating system to schedule the tasks. The operating system allows the user to define the tasks periodicity and their deadlines. For the medical application we defined a the periodicity equal to the frame rate and the deadline equal to the maximum allowed latency of 70ms.
+With this configuration we know the system are always deliver the result on time.
+If, for some reason, the task would last more than the given 70ms, then we would be informed by the operating system and we could investigate that particular case, which most likely would be resulting from a bug in the task itself. 
 
 ## References
 [Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%2342)  
 
 ## Related guidelines
-
+none
