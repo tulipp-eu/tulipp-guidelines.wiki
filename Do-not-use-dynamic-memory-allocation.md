@@ -6,7 +6,7 @@
 | Guideline Reviewer (Name, Affiliation) | Habib ul hasan Khan, TUD |
 | Guideline Audience (Category) | Application developers |
 | Guideline Expertise (Category) | Application developers |
-| Guideline Keywords (Category) | optimisation |
+| Guideline Keywords (Category) | application development optimization |
 
 ## Guideline advice
 
