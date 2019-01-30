@@ -12,6 +12,7 @@
 
 All members of the development team shall use the same tools and hardware versions.
 For each tool, the version must be selected depending on all the constraints of all members.
+For the HW, on a given application e.g. the same version of FPGA must be used (for instance zynq 7000, zu3 or zu4), else several versions of hardware has to be taken into account for the development, which will be difficult to maintain over time.
 
 ## Insights that led to the guideline
 
@@ -31,9 +32,11 @@ Without this decision the integration might not be possible and there is a high 
 The reference platform is now using a set of tools for which the version is referenced.
 For SDSoC we selected 17.4.
 
+For the hardware, we selected zu4 but since it was not available at the time we needed them, we started with zynq 7000 and zu3 and we got difficulties when the zu4 became available to have the operating system fully operational on this new platform. Which show how critical it is to select a configuration of the whole development environment and to share that configuration with all members of the team.
+
 ## Evaluation of the guideline in reference applications
 
-Since the medical application was developed with 17.4 and because the Tulipp platform is now using it, we have been able to implement the whole medical use case on the Zynq platform.
+Since the medical application was developed with 17.4 and because the Tulipp platform is now using it, we have been able to implement the whole medical use case on the Zynq 7000 platform, a porting is foreseen on the zu4 after the end of the Tulipp project.
 
 ## References
 [Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%2336)  
