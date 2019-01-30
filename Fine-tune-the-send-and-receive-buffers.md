@@ -4,9 +4,9 @@
 | Guideline Number | 44 |
 | Guideline Responsible (Name, Affiliation) | Philippe Millet, Thales |
 | Guideline Reviewer (Name, Affiliation) | Boitumelo Ruf, FHG |
-| Guideline Audience (Category) | Application developers |
-| Guideline Expertise (Category) | Application developers |
-| Guideline Keywords (Category) | optimisation |
+| Guideline Audience (Category) | Application developers, System architects |
+| Guideline Expertise (Category) | Application developers, System architects |
+| Guideline Keywords (Category) | optimising the communication |
 
 ## Guideline advice
 
