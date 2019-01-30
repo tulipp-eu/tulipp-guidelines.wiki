@@ -37,3 +37,4 @@ A Evaluation or link to the Handbook/Deliverable would be good or Appendix A.
 ## Track changes:
 1. 30/07/2018: Made some formatting changes in the guidelines to cope with template.
 2. 29/08/2018: guideline reviewed. 
+3. 31/08/2018: guideline updated
