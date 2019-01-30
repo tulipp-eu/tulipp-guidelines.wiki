@@ -29,7 +29,8 @@ This guideline has to be followed before implementation. It is recommended to ma
 The choice of RTOS for the reference platform (HIPPEROS) was made based on this recommendation taking into account the requirements for the Tulipp use cases.
 
 ## Evaluation of the guideline in reference applications
-Evaluation of the guideline in the reference application is planned during the Tulipp project.
+The operating system is tested on the medical use case and necessary to copy with the requirement to never lose any frame. The RTOS ensure that the tasks are always executed the way it is defined at design time.
+
 
 ## References
 [Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%232)  
