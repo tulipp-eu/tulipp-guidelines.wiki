@@ -26,21 +26,20 @@ For all these reasons, it will be better to build a in-house library. But pay at
 
 Common libraries are often open source and the API is largely available and documented. It is always worth to understand how the API and the structure of the library was build and the underlying reasons that pushed people to produce that API. Some of the tricks that one may wonder why they have bin made the way it is become obvious when one tries to actually propose such an API and implement the library.
 
+## Recommended implementation method of the guideline along with a solid motivation for the recommendation
+
 Because a consistent, useful and documented API is not obvious to produce, it is better to understand the existing ones, to select a subset that is actually needed for the application domain and to implement the optimised version of this subset in the product. 
 It will save a lot of time, bugs and will allow optimisation. At the same time, it will limit the size of the library to the minimal size actually needed by the application.
 
-## Recommended implementation method of the guideline along with a solid motivation for the recommendation
+## Instantiation of the recommended implementation method in the reference platform
 
 During the Tulipp development of the operating system we also discussed the best way to implement libraries on top of the operating system so that the libraries can be optimised for both the hardware and the operating system.
 Since the application developers already had in mind a set of library they are used to, we selected a subset of these libraries - i.e. the main functions mostly used - and we chose to implement them while keeping the API.
 
-## Instantiation of the recommended implementation method in the reference platform
-
-!!! I NEED HELP FROM HIPPEROS guys to write this part !!! 
-
 ## Evaluation of the guideline in reference applications
 
-!!! I ALSO NEED HELP HERE !!!
+A subpart of OpenCV has been developed on top of Hipperos. A demo application has been developed by Hipperos.
+Even though the use case application do not use OpenCV, it is actively used by the ecosystem developed around the project. After the tutorial we gave them during the Hipeac conference, they will start developing their application on top of our software stack.
 
 ## References
 [Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%2337)  
