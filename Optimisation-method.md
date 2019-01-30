@@ -6,7 +6,7 @@
 | Guideline Reviewer (Name, Affiliation) | Boitumelo Ruf, FHG |
 | Guideline Audience (Category) | Application developers |
 | Guideline Expertise (Category) | Application developers |
-| Guideline Keywords (Category) | optimisation |
+| Guideline Keywords (Category) | Code optimisation strategy |
 
 ## Guideline advice
 
@@ -14,7 +14,7 @@ Define and use metrics before any optimisation and focus on the most impacting p
 
 ## Insights that led to the guideline
 
-When you port an application on a target and optimise it to get higher performance you often face a dilemma: "what part of the code to start with?".
+When you port an application on a target and optimise if to get higher performance you often face a dilemma: "what part of the code to start with?".
 
 Since the first implementation of the application if often developed on a desktop PC and written with high abstraction level languages, it is difficult to figure out what part of this code is the most demanding for resources (memory, CPU time...).
 
@@ -55,3 +55,4 @@ For the medical use case we used 2 main KPIs:
 [Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%2340)  
 
 ## Related guidelines
+1. [Adjust Your Algorithm to the Underlying Architecture](Adjust-Your-Algorithm-to-the-Underlying-Architecture)
