@@ -3,14 +3,14 @@
 | --- | --- | 
 | Guideline Number | 36 |
 | Guideline Responsible (Name, Affiliation) | Philippe Millet, Thales |
-| Guideline Reviewer (Name, Affiliation) | TBD, TBD |
+| Guideline Reviewer (Name, Affiliation) | Antonio Paolillo, Hipperos |
 | Guideline Audience (Category) | Application developers |
 | Guideline Expertise (Category) | Application developers |
-| Guideline Keywords (Category) | optimisation |
+| Guideline Keywords (Category) | reduction of development risks |
 
 ## Guideline advice
 
-All members of the development team shall use the same tool versions.
+All members of the development team shall use the same tools and hardware versions.
 For each tool, the version must be selected depending on all the constraints of all members.
 
 ## Insights that led to the guideline
@@ -39,4 +39,4 @@ Since the medical application was developed with 17.4 and because the Tulipp pla
 [Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%2336)  
 
 ## Related guidelines
-
+none
