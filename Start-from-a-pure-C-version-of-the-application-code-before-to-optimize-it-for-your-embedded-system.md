@@ -21,7 +21,7 @@ Because the code was based on image format and C++ classes that manipulated the 
 ## Recommended implementation method of the guideline along with a solid motivation for the recommendation
 
 Because optimisation will add target dependency on the source code, it is necessary that the code you start from has low to no dependency on code that you cannot modify.
-We advice that you get ride of the libraries that you cannot modify or that are too complex, and we advice also to use C code rather than C++ as it will also make it simpler for optimisation and maintainability of the source code.
+We advice that you get rid of the libraries that you cannot modify or that are too complex, and we advice also to use C code rather than C++ as it will also make it simpler for optimisation and maintainability of the source code.
 
 When the application has to be ported on an operating system (OS) it might also not allow you to use C++ and, because each operating system has its own APIs, you will have to rewrite the parts of the code that have to rely on the OS libraries. These libraries might not be compatible with the libraries used on the PC that was used at first to develop the application.
 
