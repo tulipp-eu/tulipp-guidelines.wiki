@@ -45,4 +45,4 @@ This allowed us to fairly compare the targets.
 [Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%2338)  
 
 ## Related guidelines
-
+none
