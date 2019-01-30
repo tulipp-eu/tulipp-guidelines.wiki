@@ -51,4 +51,4 @@ The application is informed that data is available and starts to process it asyn
 [Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%2341)  
 
 ## Related guidelines
-
+none
