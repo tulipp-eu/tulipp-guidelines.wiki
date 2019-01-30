@@ -44,3 +44,4 @@ Yes, the guideline specifies the work in the project that can benefit.
 ## Track changes:
 1. 03/08/2018: Guideline created
 2. 30/11/2018: guideline reviewed. 
+3. 30/01/2019: guideline updated
