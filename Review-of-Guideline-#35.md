@@ -47,3 +47,4 @@ Some small typos:
 ## Track changes:
 1. 02/08/2018: Guideline created
 2. 14/12/2018: guideline reviewed. 
+3. 30/01/2019: guideline updated
