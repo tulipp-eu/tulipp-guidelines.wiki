@@ -45,4 +45,4 @@ I think that the word "opened" does not explain what the author wants to express
 ## Track changes:
 1. 02/08/2018: Guideline created
 2. 04/12/2018: guideline reviewed.
-3. 07/01/2019: guideline updated.
+3. 30/01/2019: guideline updated.
