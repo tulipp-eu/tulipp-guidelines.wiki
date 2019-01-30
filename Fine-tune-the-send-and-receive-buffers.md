@@ -22,20 +22,28 @@ To limit the impact of variability, input and output buffers are used to isolate
 
 ## Recommended implementation method of the guideline along with a solid motivation for the recommendation
 
-The basic implementation is to have a total of 4 buffers. 2 input buffers and 2 output buffers.
-One input buffer is used for the task to read data from, the other input buffer is used by the communication medium to write data in.
-One output buffer is used by the task to write the processed data, the other output buffer is used by the communication medium to read data from.
+The basic implementation is to have a total of 4 buffers. 2 input buffers and 2 output buffers:
+- One input buffer is used for the task to read data from, the other input buffer is used by the communication medium to write data in.
+- One output buffer is used by the task to write the processed data, the other output buffer is used by the communication medium to read data from.
+
+Having these buffers allows the processor to have two buffer reserved for its computation. It can freely work on the input data without locking the DMA that would have to wait for the processing to be finished before loading data again in the input buffer. This allows a simultaneous work of both the CPU and the DMA as they work on their own buffers.
+When the CPU has finished processing the data from the first input buffers, then it start processing the data from the second input buffer, while the DMA will load new data in the first input buffer.
+
+But in a pipeline of tasks, the execution of each task might be different from the execution of the other tasks. And their execution time might also vary over time. Therefore it is necessary to adapt the number of buffers to a number that allows the whole application to overcome the concertina effect. 
 
 Since the required number of buffers strongly depends on the scheduling of the application, it must be given the application developer a mean to configure the number and the size of these buffers.
 
 ## Instantiation of the recommended implementation method in the reference platform
 
-The operating system allows the user to configure the communication medium.
-To be checked with Antonio...
+The operating system allows the user to configure the communication medium and to adjust the number of buffers.
+One way to allow the user to define the number of buffers that are necessary for his application is to provide the user with an API to allocate the buffers.
+Another method is to let the user allocate memory and only ask the user to provide the communication medium with the proper pointers to these buffers.
+
+In Tulipp we selected the second way.
 
 ## Evaluation of the guideline in reference applications
 
-To be checked with Antonio...
+In the medical application we actually use 2 input buffers and 2 output buffers.
 
 ## References
 [Review](https://github.com/tulipp-eu/tulipp-guidelines/wiki/Review-of-Guideline-%2344)  
