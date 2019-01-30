@@ -49,3 +49,4 @@ The guideline was evaluated for the medical use case. In order to improve the pe
 ## Track changes:
 1. 03/08/2018: Guideline created
 2. 10/12/2018: guideline reviewed. 
+3. 30/01/2019: guideline updated
