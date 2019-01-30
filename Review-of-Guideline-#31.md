@@ -47,3 +47,4 @@ No information available in this section.
 ## Track changes:
 1. 30/07/2018: Made some formatting changes in the guidelines to cope with the template.
 2. 25/09/2018: Guideline reviewed. Pedro Machado 
+3. 29/01/2019: guideline Updated
