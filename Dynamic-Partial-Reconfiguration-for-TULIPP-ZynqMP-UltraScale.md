@@ -3,7 +3,7 @@
 | --- | --- | 
 | Guideline Number | 48 |
 | Guideline Responsible (Name, Affiliation) | Ahmed Kamal, TUD |
-| Guideline Reviewer (Name, Affiliation) | TBD |
+| Guideline Reviewer (Name, Affiliation) | Fatima Kishwar, SUN |
 | Guideline Audience (Category) | HW Designers , Application developers |
 | Guideline Expertise (Category) | HW Designers |
 | Guideline Keywords (Category) | Dynamic Partial Reconfiguration ZynqMP UltraScale+ |
